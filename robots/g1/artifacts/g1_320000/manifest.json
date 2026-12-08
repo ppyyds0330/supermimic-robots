@@ -1,0 +1,47 @@
+{
+  "files": {
+    "arm_opening_idle_packed.npz": {
+      "bytes": 1813,
+      "sha256": "0f4fcb6861ebc63bef6e3b04c2f439fcbf8497ae9de8c53106e1cf7893808aaa"
+    },
+    "arm_opening_packed.npz": {
+      "bytes": 14221,
+      "sha256": "a772a7defcbb6aee29b1ed422b8ba4decc2caca430d3ace1dba2e8e45d0c073a"
+    },
+    "arm_opening_reference.npz": {
+      "bytes": 10166,
+      "sha256": "e3d9ef22ca8b20e3651a7889f8f6bdcf0b9d23d1a1b0f6bfa71f1fd5a9bcc3c1"
+    },
+    "deploy_config.json": {
+      "bytes": 5082,
+      "sha256": "88a059873c770ba0fdc29f460ea5a677812a3308dd8793ee9c3c19e9cf7a8908"
+    },
+    "policy.onnx": {
+      "bytes": 35334991,
+      "sha256": "6d0be18b8cf702dbc7bff8db373c9df43c8cb642b26877c2a3e086859ba3f244"
+    },
+    "robot_contract.json": {
+      "bytes": 4103,
+      "sha256": "4a162620305b749c609e9f7d500340e6ef3e0ad5eee0e4f5e281f9662ef6b8d3"
+    }
+  },
+  "checkpoint_iterations": 320000,
+  "joints": 29,
+  "control_hz": 50,
+  "source_export_sha256": "646d377103b5238b7b6fdadfa96bc2be6eb148e0e2c1a641724df07b342e6990",
+  "actor_only_sha256": "6d0be18b8cf702dbc7bff8db373c9df43c8cb642b26877c2a3e086859ba3f244",
+  "action_parity_smoke_inputs": 64,
+  "action_parity_smoke_max_error": 0.0,
+  "recorded_rollout_parity": {
+    "samples": 326,
+    "max_action_abs_diff": 0.0,
+    "max_target_abs_diff_rad": 0.0,
+    "max_qpos_abs_diff": 0.0
+  },
+  "packaging_checks": {
+    "cpu_replay_frames": 436,
+    "nju_smoke_runs": 7,
+    "arm_preview_frames": 163,
+    "source_motion_graph_tensors_removed": 6
+  }
+}

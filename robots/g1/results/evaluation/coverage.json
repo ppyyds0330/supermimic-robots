@@ -1,0 +1,68 @@
+{
+  "training_subset": {
+    "complete": true,
+    "checkpoint_iteration": 320000,
+    "checkpoint_sha256": {
+      "actor": "65f629324f907e9a1e879606359d54b16ead95b2331100cee57df4ecbcb4f3f0",
+      "world_model": "a3fa0289c102395169bad7e40849261fee934d0c4dbfae7fe67f3b74dc3edb8a"
+    },
+    "requested_clips": 3,
+    "evaluated_clips": 3,
+    "completed_clips": 3,
+    "terminated_clips": 0,
+    "completion_rate": 1.0,
+    "reference_frames": 1543,
+    "recorded_frames": 1543,
+    "normalized_return_mean": 0.8838363687197367,
+    "normalized_return_frame_weighted": 0.8804832525787922,
+    "control_hz": 50,
+    "friction": 1.0,
+    "observation_noise": false,
+    "elapsed_s": 158.22798520885408,
+    "device": "NVIDIA RTX 6000D"
+  },
+  "bones_seed_g1": {
+    "complete": true,
+    "checkpoint_iteration": 320000,
+    "checkpoint_sha256": {
+      "actor": "65f629324f907e9a1e879606359d54b16ead95b2331100cee57df4ecbcb4f3f0",
+      "world_model": "a3fa0289c102395169bad7e40849261fee934d0c4dbfae7fe67f3b74dc3edb8a"
+    },
+    "requested_clips": 129491,
+    "evaluated_clips": 129491,
+    "completed_clips": 129436,
+    "terminated_clips": 55,
+    "completion_rate": 0.9995752600566835,
+    "reference_frames": 47345789,
+    "recorded_frames": 47338059,
+    "normalized_return_mean": 0.9003288288287746,
+    "normalized_return_frame_weighted": 0.8902384208796775,
+    "control_hz": 50,
+    "friction": 1.0,
+    "observation_noise": false,
+    "elapsed_s": 520.2190055884421,
+    "device": "NVIDIA RTX 6000D"
+  },
+  "lafan1_g1": {
+    "complete": true,
+    "checkpoint_iteration": 320000,
+    "checkpoint_sha256": {
+      "actor": "65f629324f907e9a1e879606359d54b16ead95b2331100cee57df4ecbcb4f3f0",
+      "world_model": "a3fa0289c102395169bad7e40849261fee934d0c4dbfae7fe67f3b74dc3edb8a"
+    },
+    "requested_clips": 40,
+    "evaluated_clips": 40,
+    "completed_clips": 25,
+    "terminated_clips": 15,
+    "completion_rate": 0.625,
+    "reference_frames": 441140,
+    "recorded_frames": 380617,
+    "normalized_return_mean": 0.6657475759275258,
+    "normalized_return_frame_weighted": 0.6947550445077345,
+    "control_hz": 50,
+    "friction": 1.0,
+    "observation_noise": false,
+    "elapsed_s": 255.60548000596464,
+    "device": "NVIDIA RTX 6000D"
+  }
+}

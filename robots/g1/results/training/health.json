@@ -1,0 +1,35 @@
+{
+  "gradient_stop_triggered": false,
+  "Loss/state": {
+    "samples": 31999,
+    "nonfinite": 0,
+    "min": 0.0035,
+    "median": 0.0042,
+    "max": 3.5816,
+    "last": 0.0042
+  },
+  "Policy/reward": {
+    "samples": 31999,
+    "nonfinite": 0,
+    "min": -0.542,
+    "median": 14.7925,
+    "max": 14.9322,
+    "last": 14.8272
+  },
+  "Policy/grad_norm": {
+    "samples": 31999,
+    "nonfinite": 0,
+    "min": 0.1325,
+    "median": 0.4035,
+    "max": 87.3084,
+    "last": 0.2491
+  },
+  "Policy/value_function": {
+    "samples": 31999,
+    "nonfinite": 0,
+    "min": 0.0031,
+    "median": 0.0049,
+    "max": 0.6782,
+    "last": 0.0061
+  }
+}

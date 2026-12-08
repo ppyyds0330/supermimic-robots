@@ -1,0 +1,57 @@
+{
+  "task": "SuperMimic-GenCoord-G1",
+  "control_hz": 50,
+  "friction": 1.0,
+  "observation_noise": false,
+  "sampling_scope": "Three preset complete training-library clips",
+  "results": [
+    {
+      "label": "walk_turn",
+      "source": "g1/csv/221130/neutral_walk_180_R_001__A083_M",
+      "index": 1271,
+      "recorded_frames": 436,
+      "reference_frames": 436,
+      "stop_reason": "clip_completed",
+      "termination_terms": {},
+      "mean_pelvis_xy_m": 0.15849356353282928,
+      "max_pelvis_xy_m": 0.2760067880153656,
+      "joint_rmse_rad": 0.09950093179941177,
+      "mean_heading_error_deg": 0.8977399468421936,
+      "path_length_ratio": 1.0328395366668701,
+      "minimum_pelvis_height_m": 0.7360270023345947
+    },
+    {
+      "label": "jog_stop_turn",
+      "source": "g1/csv/230216/jog_ff_stop_180_R_003__A201_M",
+      "index": 19146,
+      "recorded_frames": 556,
+      "reference_frames": 556,
+      "stop_reason": "clip_completed",
+      "termination_terms": {},
+      "mean_pelvis_xy_m": 0.3151102364063263,
+      "max_pelvis_xy_m": 0.5647334456443787,
+      "joint_rmse_rad": 0.17051401734352112,
+      "mean_heading_error_deg": 1.6576632261276245,
+      "path_length_ratio": 1.028618574142456,
+      "minimum_pelvis_height_m": 0.7113056778907776
+    },
+    {
+      "label": "dance",
+      "source": "g1/csv/231006/dance_dance_moves_002__A466",
+      "index": 10363,
+      "recorded_frames": 551,
+      "reference_frames": 551,
+      "stop_reason": "clip_completed",
+      "termination_terms": {},
+      "mean_pelvis_xy_m": 0.10812180489301682,
+      "max_pelvis_xy_m": 0.2792082726955414,
+      "joint_rmse_rad": 0.148080512881279,
+      "mean_heading_error_deg": 1.7083544731140137,
+      "path_length_ratio": 1.2868468761444092,
+      "minimum_pelvis_height_m": 0.7185457944869995
+    }
+  ],
+  "onnx_checks": 66,
+  "onnx_cpu_max_abs_error": 6.67572021484375e-06,
+  "gpu_cpu_actor_max_abs_error": 2.4437904357910156e-06
+}

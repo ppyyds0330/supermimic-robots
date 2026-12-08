@@ -1,0 +1,38 @@
+{
+  "fps.npy": {
+    "bytes": 136,
+    "sha256": "ad425c2842ce03d933be5b7b7b8c200342b14bb7409c7632f9d5cfc2097efb9e"
+  },
+  "joint_pos.npy": {
+    "bytes": 5486785048,
+    "sha256": "e652637c7733ede512d3138df62097073358afe26afb2b7e9c68db8b19ef236a"
+  },
+  "joint_vel.npy": {
+    "bytes": 5486785048,
+    "sha256": "41ce0c518313b60fc23b356eebc7bb92a285630cf9fceb988b47bd7a5fd8f190"
+  },
+  "motion_ends.npy": {
+    "bytes": 1034584,
+    "sha256": "6b1d6cf6b38d99aab25152df1575310c708385619876a976bd7f401d0bf062bb"
+  },
+  "root_ang_vel_w.npy": {
+    "bytes": 567598568,
+    "sha256": "fba1b219fdc5ba6b4d2441db27afa43ae0f70bd743bba189464703ec85e32f9c"
+  },
+  "root_lin_vel_w.npy": {
+    "bytes": 567598568,
+    "sha256": "3c5ff00a370bfe13a850e8ef99d1735abb9343bc63cc58285acedeea6f429e9e"
+  },
+  "root_pos_w.npy": {
+    "bytes": 567598568,
+    "sha256": "0471aae207810211dcf89cf37309116d2b92ad1629d641f94a3727608cfd17de"
+  },
+  "root_quat_w.npy": {
+    "bytes": 756798048,
+    "sha256": "3b4ad265bce6074d2d16b16ae2ff2dab7c184886cd034a5e5b9d06e90b64cb6f"
+  },
+  "selected_source_indices.npy": {
+    "bytes": 1034584,
+    "sha256": "cb896c147c0efb12c2ba3ffd5418d7a1e0278f62a3b735d9613929eeef356d6a"
+  }
+}

@@ -1,0 +1,251 @@
+diff --git a/src/supermimic/learners/learner_utils.py b/src/supermimic/learners/learner_utils.py
+index 5069a6a..2fdfe40 100644
+--- a/src/supermimic/learners/learner_utils.py
++++ b/src/supermimic/learners/learner_utils.py
+@@ -16,24 +16,13 @@ def build_optimizers(
+   betas: tuple[float, float] = (0.9, 0.999),
+   device: str = "cpu",
+ ) -> list[torch.optim.Optimizer]:
+-  """Muon on the Linear weights between the first and the last Linear of each
+-  ``nn.Sequential`` in ``modules``, fused capturable Adam on the rest, both at
+-  ``lr``. Muon's ``lr`` is a float, fixed once an update is captured."""
+-  hidden = [
+-    linear.weight
+-    for module in modules
+-    for seq in module.modules()
+-    if isinstance(seq, nn.Sequential)
+-    for linear in [m for m in seq if isinstance(m, nn.Linear)][1:-1]
+-  ]
+-  hidden_ids = {id(p) for p in hidden}
+-  rest = [p for m in modules for p in m.parameters() if id(p) not in hidden_ids]
++  """Fused Adam with an in-place learning rate for CUDA graph replay."""
++  parameters = [parameter for module in modules for parameter in module.parameters()]
+   adam = torch.optim.Adam(
+-    rest, lr=torch.tensor(lr, device=device), betas=betas, fused=True, capturable=True
++    parameters, lr=torch.tensor(lr, device=device), betas=betas, fused=True,
++    capturable=True,
+   )
+-  if not hidden:
+-    return [adam]
+-  return [adam, torch.optim.Muon(hidden, lr=lr, adjust_lr_fn="match_rms_adamw")]
++  return [adam]
+ 
+ 
+ def _optimize_step(
+diff --git a/src/supermimic/learners/policy_learner.py b/src/supermimic/learners/policy_learner.py
+index ecdd2b0..ca754a6 100644
+--- a/src/supermimic/learners/policy_learner.py
++++ b/src/supermimic/learners/policy_learner.py
+@@ -103,8 +103,7 @@ class BpttPolicyLearner:
+     ret, aux_loss, survival = 0.0, 0.0, 1.0
+     rollout: list[TensorDict] = []
+     for t in range(cfg.horizon):
+-      with torch.autocast("cuda", torch.bfloat16, enabled=obs.is_cuda):
+-        actions = self._rollout_actor(obs).float()
++      actions = self._rollout_actor(obs)
+       next_obs, reward, term_prob = self.wm_env.step(actions)
+       step = {"critic": obs["critic"], "reward": reward, "done": term_prob}
+       rollout.append(TensorDict(step, batch_size=reward.shape).detach())
+@@ -186,10 +185,10 @@ class ActorCriticPolicyLearner(BpttPolicyLearner):
+       self.cfg.lam,
+     ).clamp(max=self._v_max)
+     obs, returns = steps["critic"].flatten(0, 1), returns.flatten(0, 1)
+-    perm = torch.randperm(len(returns) // 4 * 4, device=returns.device)
+     self.critic.requires_grad_(True)
+     losses = []
+     for _ in range(5):
++      perm = torch.randperm(len(returns) // 4 * 4, device=returns.device)
+       for idx in perm.view(4, -1):
+         loss = (returns[idx] - self.critic(obs[idx])).pow(2).mean()
+         _optimize_step(
+diff --git a/src/supermimic/models.py b/src/supermimic/models.py
+index 533b078..fc45e94 100644
+--- a/src/supermimic/models.py
++++ b/src/supermimic/models.py
+@@ -93,8 +93,7 @@ class Dynamics(nn.Module):
+     state_norm = self.state_normalizer(rep_state)
+     action_norm = self.action_normalizer(self.proc(action))
+     x = torch.cat([state_norm, action_norm, sim_ctx], dim=-1)
+-    with torch.autocast("cuda", torch.bfloat16, enabled=x.is_cuda):
+-      prediction = self.mlp(x).float()
++    prediction = self.mlp(x)
+     return self._apply_prediction(aux_state, rep_state, prediction, self.dt)
+ 
+   def normalizers(self) -> list[_CudaGraphNormalization]:
+diff --git a/src/supermimic/runners/reset_sampling.py b/src/supermimic/runners/reset_sampling.py
+index 51787b4..44d37ea 100644
+--- a/src/supermimic/runners/reset_sampling.py
++++ b/src/supermimic/runners/reset_sampling.py
+@@ -31,7 +31,7 @@ class ReturnSamplerCfg:
+   """Share of resets spread uniformly over all bins."""
+   keep: float = 0.1
+   """Share of resets on bins in proportion to the summed square of the focus each
+-  received: concentrated focus earns keep, focus spread thin earns almost none."""
++  received: each bin's historical softmax weight accumulates here."""
+ 
+ 
+ class ReturnSampler:
+@@ -40,6 +40,7 @@ class ReturnSampler:
+     cfg: ReturnSamplerCfg,
+     bin_count: int,
+     frame_count: int,
++    frames_per_bin: int,
+     num_envs: int,
+     max_step_reward: float,
+     device: str = "cpu",
+@@ -49,6 +50,7 @@ class ReturnSampler:
+     self.cfg = cfg
+     self.bin_count = bin_count
+     self.frame_count = frame_count
++    self.frames_per_bin = frames_per_bin
+     self.v_max = max_step_reward / (1.0 - cfg.gamma)
+     # A bin reads v_max until it is first measured.
+     self.value = torch.full((bin_count,), self.v_max, device=device)
+@@ -65,7 +67,7 @@ class ReturnSampler:
+ 
+   def _bins(self, frames: torch.Tensor) -> torch.Tensor:
+     """Frame -> bin, as the motion command bins its adaptive-sampling failures."""
+-    return frames * self.bin_count // self.frame_count
++    return (frames // self.frames_per_bin).clamp(max=self.bin_count - 1)
+ 
+   def record(
+     self,
+@@ -147,7 +149,7 @@ class ReturnSampler:
+   def _distribution(self) -> torch.Tensor:
+     cfg = self.cfg
+     focus = torch.softmax(-cfg.steepness * self.value / self.v_max, dim=0)
+-    self.effort += focus.double().square()
++    self.effort += focus.double()
+     keep = (self.effort / self.effort.sum()).float()
+     explore = cfg.explore / self.bin_count
+     return explore + (1.0 - cfg.explore - cfg.keep) * focus + cfg.keep * keep
+diff --git a/src/supermimic/runners/supermimic_runner.py b/src/supermimic/runners/supermimic_runner.py
+index 82aef5a..3f1c253 100644
+--- a/src/supermimic/runners/supermimic_runner.py
++++ b/src/supermimic/runners/supermimic_runner.py
+@@ -1,5 +1,6 @@
+ from __future__ import annotations
+ 
++import math
+ import time
+ from concurrent.futures import Future, ThreadPoolExecutor
+ from dataclasses import asdict, dataclass, field
+@@ -55,14 +56,17 @@ class SuperMimicRunnerCfg:
+   headless: bool = True
+   buffer_size: int = 1000
+   representation: str = "gencoord"  # "gencoord" or "maxcoord"
+-  actor_obs: str = "rep_state"  # "rep_state" or "proprio"
++  actor_obs: str = "proprio"  # "rep_state" or "proprio"
+   log_interval: int = 10
+   save_interval: int = 1000
+-  history_length: int = 1
++  history_length: int = 10
+   termination_softness: float = 0.05
+   dynamics_hidden_dims: tuple[int, ...] = (2048, 2048, 2048)
+   wm: WorldModelLearnerCfg = field(default_factory=WorldModelLearnerCfg)
+-  max_iterations: int = 1000000
++  max_iterations: int = 320_000
++  cosine_decay_iterations: int = 250_000
++  cosine_min_ratio: float = 0.03
++  collection_action_noise: float = 0.1
+   replay_ratio: int = 16
+   latent_dim: int = 32
+   actor_hidden_dims: tuple[int, ...] = (2048, 1024, 512, 256)
+@@ -202,6 +206,11 @@ def load_wandb_checkpoint(wandb_run_path: str, wm: WorldModel, device: str) -> N
+   )
+ 
+ 
++def learning_rate_scale(step: int, decay_iterations: int, floor: float) -> float:
++  phase = min(max(step, 0), decay_iterations) / decay_iterations
++  return floor + (1.0 - floor) * (1.0 + math.cos(math.pi * phase)) / 2.0
++
++
+ class Ratio:
+   def __init__(self, ratio: float) -> None:
+     self._ratio = ratio
+@@ -267,6 +276,7 @@ class SuperMimicRunner:
+       load_wandb_checkpoint(self.cfg.wandb_run_path, wm, self.device)
+ 
+     self.action_manager = self.env.unwrapped.action_manager
++    self._previous_policy_action = torch.zeros_like(self.action_manager.action)
+     self.motion_cmd = self.env.unwrapped.command_manager.get_term("motion")
+     self.motion = self.motion_cmd.motion
+ 
+@@ -349,7 +359,7 @@ class SuperMimicRunner:
+     motion_times = motion_cmd.time_steps.clone()
+ 
+     raw_actions = actions.detach().clone()
+-    prev_action = self.action_manager.action.clone()
++    prev_action = self._previous_policy_action
+ 
+     next_obs, rewards, dones, extras = self.env.step(actions)
+ 
+@@ -511,6 +521,7 @@ class SuperMimicRunner:
+       cfg=self.cfg.return_sampler,
+       bin_count=self.motion_cmd.bin_count,
+       frame_count=self.motion.time_step_total,
++      frames_per_bin=self.motion_cmd.frames_per_bin,
+       num_envs=self.env.num_envs,
+       max_step_reward=self.wm_env.max_step_reward,
+       device=self.device,
+@@ -520,7 +531,8 @@ class SuperMimicRunner:
+     with torch.inference_mode():
+       obs = self.env.get_observations()
+       curr_states = obs["full_state"].to(self.device)
+-      sim_actor_obs = obs["actor"].to(self.device)
++      sim_actor_obs = obs["actor"].to(self.device).clone()
++      sim_actor_obs[:, -self._num_actions:] = self._previous_policy_action
+ 
+       # Pre-step frames; env.step() advances time_steps in place.
+       motion_times = self.motion_cmd.time_steps.to(self.device).clone()
+@@ -532,7 +544,8 @@ class SuperMimicRunner:
+         rep_state, aux_state, sim_actor_obs, motion_times, sim_ctx
+       )
+ 
+-      actions = self.policy_learner.actor(actor_td)
++      policy_actions = self.policy_learner.actor(actor_td)
++      actions = policy_actions + torch.randn_like(policy_actions) * self.cfg.collection_action_noise
+ 
+       extra_fields = {"sim_ctx": sim_ctx}
+       if self._stores_actor_obs:
+@@ -544,7 +557,10 @@ class SuperMimicRunner:
+         actor_td=actor_td,
+         extra_fields=extra_fields,
+       )
+-      self._advance_sim_history(next_obs["actor"].to(self.device), dones)
++      self._previous_policy_action = torch.where(dones.bool().reshape(-1, 1), 0.0, policy_actions)
++      next_sensor = next_obs["actor"].to(self.device).clone()
++      next_sensor[:, -self._num_actions:] = self._previous_policy_action
++      self._advance_sim_history(next_sensor, dones)
+       terminated = self.env.unwrapped.termination_manager.terminated
+       self.logger.process_env_step(rewards, terminated, extras)
+ 
+@@ -597,7 +613,16 @@ class SuperMimicRunner:
+     uploader = ThreadPoolExecutor(max_workers=1)
+     upload: Future | None = None
+ 
++    optimizer_sets = (
++      (self.world_model_learner.optimizers, self.cfg.wm.lr),
++      (self.policy_learner.actor_optimizers, self.cfg.policy.lr),
++      (getattr(self.policy_learner, "critic_optimizers", []), self.cfg.policy.lr),
++    )
++    rates = [(group["lr"], lr) for optimizers, lr in optimizer_sets
++             for optimizer in optimizers for group in optimizer.param_groups]
++
+     for step in range(self.cfg.max_iterations):
++      self._paper_iteration = step
+       num_collected_steps += self.step()
+ 
+       for _ in range(should_train(step)):
+@@ -615,6 +640,11 @@ class SuperMimicRunner:
+           for _ in range(self.cfg.policy.num_batches)
+         )
+ 
++        scale = learning_rate_scale(
++          step, self.cfg.cosine_decay_iterations, self.cfg.cosine_min_ratio
++        )
++        for rate, base_rate in rates:
++          rate.fill_(base_rate * scale)
+         start_wm_time = time.time()
+         wm_logs = self.world_model_learner.update(data)
+         wm_learn_time += time.time() - start_wm_time

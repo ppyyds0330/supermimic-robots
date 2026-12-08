@@ -1,0 +1,229 @@
+{
+  "status": "training_budget_completed",
+  "completed_vector_iterations": 320000,
+  "world_model_updates": 127997,
+  "policy_updates": 127997,
+  "wall_seconds_including_imports": 59931.424581,
+  "reported_training_seconds": 59906.94114656374,
+  "dataset": {
+    "raw_clips": 142220,
+    "after_name_filter": 129647,
+    "clips": 129307,
+    "total_frames": 47299870,
+    "hours": 262.77705555555553,
+    "counts": {
+      "name:50cm_box_": 3402,
+      "name:_sit_": 190,
+      "name:fence": 24,
+      "name:_box_": 126,
+      "name:cartwheel": 120,
+      "name:sitting": 3719,
+      "name:sit_": 1576,
+      "name:chair": 686,
+      "name:crutch": 930,
+      "name:jump_over_obstacle_": 136,
+      "name:stair": 70,
+      "name:table": 646,
+      "name:kozak_dance": 90,
+      "name:handstand": 162,
+      "name:jump_to_shoulder_roll": 46,
+      "name:monkey_jump": 24,
+      "name:safety_roll": 48,
+      "name:fall_from": 4,
+      "name:jump_off_50cm": 24,
+      "name:off_1m": 24,
+      "name:box_": 96,
+      "name:climb": 180,
+      "name:ladder": 48,
+      "name:on_1m": 12,
+      "name:push_obstacle": 72,
+      "name:seat": 8,
+      "name:_ride_": 30,
+      "name:walking_on_edge": 80,
+      "kept": 129307,
+      "ground_penetration": 228,
+      "elevated_support": 102,
+      "floating_feet": 10
+    },
+    "elapsed_seconds": 67.60504878871143,
+    "source": "data/packed/x2_bones_all_50hz",
+    "output": "data/packed/x2_bones_paper_50hz",
+    "paper_exact_dataset": false,
+    "x2_standing_height_band": [
+      0.45,
+      0.85
+    ],
+    "upright_z": 0.8,
+    "still_root_speed": 0.15,
+    "still_joint_rms": 0.5,
+    "name_filter_reference": "Previously retained public reproduction-derived G1 semantic exclusions mapped by date and clip stem; G1 feasibility exclusions are NOT reused."
+  },
+  "checkpoints": {
+    "world_model.pt": {
+      "bytes": 34990357,
+      "sha256": "8f072d320a500098ec73e16bf69f06205994a152fa9cb07f78beede28fe95b4f",
+      "cpu_readback_finite": true
+    },
+    "actor.pt": {
+      "bytes": 46439949,
+      "sha256": "2a9225e36a72d446826741ccce338031cd90fb0dc4cbb04c19e4ac264a32efd6",
+      "cpu_readback_finite": true
+    },
+    "critic.pt": {
+      "bytes": 929269,
+      "sha256": "835eedc92899e43c5f3073a957929d99e33ee8039664f42ca97eb186b86364bf",
+      "cpu_readback_finite": true
+    },
+    "optimizers_rng.pt": {
+      "bytes": 142475462,
+      "sha256": "a1e985fa355c88e0b84e3eb8f880464e8bf41e8889e86e1e077a6560255741e5",
+      "cpu_readback_finite": true
+    }
+  },
+  "evaluation_stages": [
+    {
+      "script": "scripts/evaluate_selected_x2.py",
+      "exit_code": 0,
+      "log": "records/final_evaluate_selected_x2.log"
+    },
+    {
+      "script": "scripts/evaluate_corpus.py",
+      "exit_code": 0,
+      "log": "records/final_evaluate_corpus.log"
+    },
+    {
+      "script": "scripts/x2_cpu_sim2sim.py",
+      "exit_code": 0,
+      "log": "records/final_x2_cpu_sim2sim.log"
+    },
+    {
+      "script": "scripts/render_x2_rollouts.py",
+      "exit_code": 0,
+      "log": "records/final_render_x2_rollouts.log"
+    }
+  ],
+  "metrics": {
+    "wm_records": 127997,
+    "policy_records": 127997,
+    "all_update_metrics_finite": true,
+    "first_wm_loss": 33.15679931640625,
+    "final_wm_loss": 0.001546381157822907,
+    "final_critic_loss": 0.0051358542405068874,
+    "final_actor_gradient": 0.24022254347801208,
+    "max_actor_gradient": 508.48046875
+  },
+  "training_not_real_robot_validation": true,
+  "old_weights_modified": false,
+  "selected_evaluation": {
+    "task": "SuperMimic-GenCoord-X2-Paper-NoPos",
+    "control_hz": 50,
+    "friction": 1.0,
+    "observation_noise": false,
+    "sampling_scope": "Three preset complete training-library clips",
+    "results": [
+      {
+        "label": "walk_turn",
+        "source": "soma_uniform/bvh/221118/walk_arc_cw_loop_004__A072.bvh",
+        "index": 150,
+        "recorded_frames": 564,
+        "reference_frames": 564,
+        "stop_reason": "clip_completed",
+        "termination_terms": {},
+        "mean_pelvis_xy_m": 0.055654868483543396,
+        "max_pelvis_xy_m": 0.10681186616420746,
+        "joint_rmse_rad": 0.12397371977567673,
+        "mean_heading_error_deg": 0.8884187340736389,
+        "path_length_ratio": 0.995343029499054,
+        "minimum_pelvis_height_m": 0.6320165395736694
+      },
+      {
+        "label": "jog_stop_turn",
+        "source": "soma_uniform/bvh/221118/jog_arc_cw_loop_001__A072.bvh",
+        "index": 366,
+        "recorded_frames": 346,
+        "reference_frames": 346,
+        "stop_reason": "clip_completed",
+        "termination_terms": {},
+        "mean_pelvis_xy_m": 0.034423548728227615,
+        "max_pelvis_xy_m": 0.08384936302900314,
+        "joint_rmse_rad": 0.16792906820774078,
+        "mean_heading_error_deg": 1.0118694305419922,
+        "path_length_ratio": 0.9914596080780029,
+        "minimum_pelvis_height_m": 0.5894333124160767
+      },
+      {
+        "label": "dance",
+        "source": "soma_uniform/bvh/230315/egypt_dance_R_002__A276.bvh",
+        "index": 224,
+        "recorded_frames": 428,
+        "reference_frames": 428,
+        "stop_reason": "clip_completed",
+        "termination_terms": {},
+        "mean_pelvis_xy_m": 0.0200341884046793,
+        "max_pelvis_xy_m": 0.0587257444858551,
+        "joint_rmse_rad": 0.11820793896913528,
+        "mean_heading_error_deg": 0.6438462734222412,
+        "path_length_ratio": 1.0160151720046997,
+        "minimum_pelvis_height_m": 0.6170116066932678
+      }
+    ],
+    "onnx_checks": 58,
+    "onnx_cpu_max_abs_error": 2.6702880859375e-05,
+    "gpu_cpu_actor_max_abs_error": 7.62939453125e-06
+  },
+  "corpus_evaluation": {
+    "status": "completed",
+    "clips_completed": 129307,
+    "total_clips": 129307,
+    "complete_without_physical_termination": 129301,
+    "tracked_transitions": 47168925,
+    "elapsed_seconds": 1001.0827305037528,
+    "scope": "Retained training-library clips; nominal physics; exact reference starts; no held-out claim",
+    "success_rate": 0.9999535987997556,
+    "expected_reference_transitions": 47170563,
+    "mean_root_xy_m": 0.056887341880754096,
+    "joint_rmse_rad": 0.14766947572591596,
+    "global_body_mpjpe_m": 0.0663118517908981,
+    "root_relative_body_mpjpe_m": 0.025970627036600327
+  },
+  "cpu_sim2sim": {
+    "runtime": "Independent CPU MuJoCo + ONNX Runtime",
+    "clip": "walk_turn",
+    "frames": 564,
+    "reference_frames": 564,
+    "stop_reason": "clip_completed",
+    "sensor_input_max_abs_error": 1.4901161193847656e-08,
+    "goal_input_max_abs_error": 1.0803341865539551e-07,
+    "mean_pelvis_xy_m": 0.055657787545400315,
+    "joint_rmse_rad": 0.12397441763115914,
+    "elapsed_s": 0.540828799828887
+  },
+  "video": {
+    "file": "x2_final_rollouts.mp4",
+    "frames": 1338,
+    "fps": 50,
+    "width": 1280,
+    "height": 720,
+    "duration_seconds": 26.76,
+    "full_stream_decode_passed": true,
+    "sha256": "329f0af35d3a3817b0cd2910a0656e74cac130f488bf51ce2a5ae829721219a3",
+    "segments": [
+      {
+        "label": "walk_turn",
+        "start_frame": 0,
+        "frames": 564
+      },
+      {
+        "label": "jog_stop_turn",
+        "start_frame": 564,
+        "frames": 346
+      },
+      {
+        "label": "dance",
+        "start_frame": 910,
+        "frames": 428
+      }
+    ],
+    "playback_speed": 1.0
+  }
+}

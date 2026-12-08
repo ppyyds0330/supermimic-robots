@@ -1,0 +1,5 @@
+# Successful cloud CPU Sim2Sim versions; training uses third_party/supermimic/uv.lock.
+mujoco-core==4.0.1
+numpy==2.4.2
+scipy==1.17.0
+onnxruntime==1.32.0

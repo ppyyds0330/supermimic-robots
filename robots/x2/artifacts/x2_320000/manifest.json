@@ -1,0 +1,91 @@
+{
+  "status": "local_results_verified",
+  "new_policy_real_robot_tested": false,
+  "complete_training_data_local": false,
+  "git_binary_artifacts_included": false,
+  "files": [
+    {
+      "path": "local_artifacts/runs/paper_full_320k/final/actor.pt",
+      "bytes": 46439949,
+      "sha256": "2a9225e36a72d446826741ccce338031cd90fb0dc4cbb04c19e4ac264a32efd6"
+    },
+    {
+      "path": "artifacts/x2_320000/policy.onnx",
+      "bytes": 35328249,
+      "sha256": "d2dd75a861b5c19635b12945c42dd898e97a6707e33c5424c6fc1cf3bb786a12"
+    },
+    {
+      "path": "local_artifacts/runs/paper_full_320k/final/clip_catalog.json",
+      "bytes": 1602,
+      "sha256": "4946d7821a429c4c41064b55eb04d06ba941a9a902898b51fec37df09de5ab79"
+    },
+    {
+      "path": "local_artifacts/runs/paper_full_320k/final/critic.pt",
+      "bytes": 929269,
+      "sha256": "835eedc92899e43c5f3073a957929d99e33ee8039664f42ca97eb186b86364bf"
+    },
+    {
+      "path": "local_artifacts/runs/paper_full_320k/final/manifest.json",
+      "bytes": 436,
+      "sha256": "fc273b4b7694d7b09262762e6d77921d9fc6c1e02e365468ee590b691c45b0c2"
+    },
+    {
+      "path": "local_artifacts/runs/paper_full_320k/final/optimizers_rng.pt",
+      "bytes": 142475462,
+      "sha256": "a1e985fa355c88e0b84e3eb8f880464e8bf41e8889e86e1e077a6560255741e5"
+    },
+    {
+      "path": "local_artifacts/runs/paper_full_320k/final/policy_motion.onnx",
+      "bytes": 36620654,
+      "sha256": "6f4969e9d003f98f366d8e659a675b6bd09e2499eb3169a742d9f9b2c1cb10a8"
+    },
+    {
+      "path": "local_artifacts/runs/paper_full_320k/final/world_model.pt",
+      "bytes": 34990357,
+      "sha256": "8f072d320a500098ec73e16bf69f06205994a152fa9cb07f78beede28fe95b4f"
+    },
+    {
+      "path": "local_artifacts/runs/paper_full_320k/videos/dance_preview.png",
+      "bytes": 407047,
+      "sha256": "0fd45f897f94388fc228f1862b41ff623aa04eda6daaf6d99f31b6f507f488a9"
+    },
+    {
+      "path": "local_artifacts/runs/paper_full_320k/videos/ffmpeg_encode.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "local_artifacts/runs/paper_full_320k/videos/jog_stop_turn_preview.png",
+      "bytes": 278173,
+      "sha256": "a3776dd8d3aefbd287c92b6a09dde102454f73a0c7f5acdf0014b12335562a43"
+    },
+    {
+      "path": "local_artifacts/runs/paper_full_320k/videos/video_manifest.json",
+      "bytes": 553,
+      "sha256": "65896c5cd0605f62b441e46234dd19f6d1f48e8db27559d2ae2da2406865df91"
+    },
+    {
+      "path": "local_artifacts/runs/paper_full_320k/videos/walk_turn_preview.png",
+      "bytes": 408031,
+      "sha256": "0307e97d8c87e5afaab68ae0c94b041799a34f4b441b32ed260104e83035e9ad"
+    },
+    {
+      "path": "local_artifacts/runs/paper_full_320k/videos/x2_final_rollouts.mp4",
+      "bytes": 10947018,
+      "sha256": "329f0af35d3a3817b0cd2910a0656e74cac130f488bf51ce2a5ae829721219a3"
+    }
+  ],
+  "checkpoint_iterations": 320000,
+  "inputs": {
+    "obs": [
+      1,
+      1570
+    ]
+  },
+  "outputs": {
+    "actions": [
+      1,
+      29
+    ]
+  }
+}

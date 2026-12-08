@@ -1,0 +1,1 @@
+Historical source and recipe for the inherited SOMA -> X2 data. Copied for provenance, not re-executed during this training run. Raw archive and packed numeric arrays remain in the cloud; they are not copied into the local result archive.

@@ -1,0 +1,19 @@
+{
+  "selection": [
+    [
+      "walk_turn",
+      150
+    ],
+    [
+      "jog_stop_turn",
+      366
+    ],
+    [
+      "dance",
+      224
+    ]
+  ],
+  "scope": "Fixed training-library samples, not held-out generalization",
+  "selected_before_evaluating_any_formal_checkpoint": true,
+  "recorded_formal_progress": 1997
+}

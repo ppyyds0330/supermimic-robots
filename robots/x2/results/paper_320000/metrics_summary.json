@@ -1,0 +1,10 @@
+{
+  "wm_records": 127997,
+  "policy_records": 127997,
+  "all_update_metrics_finite": true,
+  "first_wm_loss": 33.15679931640625,
+  "final_wm_loss": 0.001546381157822907,
+  "final_critic_loss": 0.0051358542405068874,
+  "final_actor_gradient": 0.24022254347801208,
+  "max_actor_gradient": 508.48046875
+}

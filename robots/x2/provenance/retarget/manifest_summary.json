@@ -1,0 +1,19 @@
+{
+  "state": "completed",
+  "full_archive": true,
+  "source_motions": 142220,
+  "retargeted_motions": 142220,
+  "failed_motions": 0,
+  "training_candidates": 50396,
+  "frames_50hz": 51915358,
+  "duration_hours": 288.4186555555556,
+  "session_seconds": 29575.32552933693,
+  "status_counts": {
+    "retargeted": 142220
+  },
+  "qc_flag_counts": {
+    "joint_velocity_limit": 66512,
+    "foot_penetration": 52158
+  },
+  "scope": "kinematic retargeting only; no RL training or physical tracking validation"
+}

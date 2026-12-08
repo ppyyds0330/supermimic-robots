@@ -1,0 +1,28 @@
+{
+  "file": "x2_final_rollouts.mp4",
+  "frames": 1338,
+  "fps": 50,
+  "width": 1280,
+  "height": 720,
+  "duration_seconds": 26.76,
+  "full_stream_decode_passed": true,
+  "sha256": "329f0af35d3a3817b0cd2910a0656e74cac130f488bf51ce2a5ae829721219a3",
+  "segments": [
+    {
+      "label": "walk_turn",
+      "start_frame": 0,
+      "frames": 564
+    },
+    {
+      "label": "jog_stop_turn",
+      "start_frame": 564,
+      "frames": 346
+    },
+    {
+      "label": "dance",
+      "start_frame": 910,
+      "frames": 428
+    }
+  ],
+  "playback_speed": 1.0
+}

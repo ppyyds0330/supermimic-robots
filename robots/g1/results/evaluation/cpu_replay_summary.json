@@ -1,0 +1,12 @@
+{
+  "runtime": "Independent CPU MuJoCo + ONNX Runtime",
+  "clip": "walk_turn",
+  "frames": 436,
+  "reference_frames": 436,
+  "stop_reason": "clip_completed",
+  "sensor_input_max_abs_error": 3.725290298461914e-09,
+  "goal_input_max_abs_error": 1.098815118893981e-07,
+  "mean_pelvis_xy_m": 0.15848816188339826,
+  "joint_rmse_rad": 0.09950198422570573,
+  "elapsed_s": 0.38538170605897903
+}

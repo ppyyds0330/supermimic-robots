@@ -1,0 +1,44 @@
+{
+  "test_date": "2026-12-08",
+  "air": {
+    "interp_seconds": 4.021,
+    "hold_seconds": 13.777,
+    "joint_error_at_hold_rad": 0.067,
+    "mode_machine": 5,
+    "policy_calls": 0,
+    "damp_reason": "remote L2+B",
+    "log_sha256": "10eb8333b40449917e554b4863a16a57b202ca069b4f820bfda4d8da0c05d817"
+  },
+  "feet": {
+    "checkpoint_iterations": 320000,
+    "policy_sha256": "646d377103b5238b7b6fdadfa96bc2be6eb148e0e2c1a641724df07b342e6990",
+    "stage": "feet",
+    "control_hz": 50,
+    "policy_initial_reference": "stationary frame 0",
+    "policy_calls": 1461,
+    "standby_seconds": 29.22,
+    "tilt_max_deg": 2.728,
+    "inference_loop_p99_ms": 9.6,
+    "arm_motion_started": false,
+    "right_ankle_roll_at_takeover_c": [
+      38.0,
+      38.0
+    ],
+    "right_ankle_roll_peak_c": [
+      41.0,
+      81.0
+    ],
+    "damp_reason": "motor temperature 81 C on right_ankle_roll_joint sensor 1 > 80 C",
+    "rt_scheduler_granted": false,
+    "crc_failures": 0,
+    "write_failures": 0,
+    "log_sha256": "efcaeebf1b249c3acb3687de316909c3016e14b909b5881830c075be3a672c4c"
+  },
+  "watchdog": {
+    "initial_state": "PASSIVE",
+    "all_frames_only_damping": true,
+    "frames_after_runner_exit": 4931,
+    "last_damping_s": 10.012,
+    "bridge_exited": true
+  }
+}

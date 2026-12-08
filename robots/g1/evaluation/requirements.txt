@@ -1,0 +1,7 @@
+mujoco-core==4.0.1
+numpy==2.3.5
+onnxruntime==1.29.0
+scipy==1.16.3
+imageio==2.37.2
+imageio-ffmpeg==0.6.0
+pillow==12.0.0

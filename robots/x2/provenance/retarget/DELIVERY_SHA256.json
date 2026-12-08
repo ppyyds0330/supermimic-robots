@@ -1,0 +1,3118 @@
+{
+  "created_utc": "2026-11-29T15:58:28.277138+00:00",
+  "files": {
+    "README_zh.md": {
+      "bytes": 2845,
+      "sha256": "8cd9ba453a099260df8ef2459caa043786d5b80a41cb5b95da7e76ba80748518"
+    },
+    "assets/X2_URDF-v1.3.0/README.md": {
+      "bytes": 821,
+      "sha256": "d6e9b64f82367866ab1789245b56ec3cc96876121c811ac1072dc09f60672312"
+    },
+    "assets/X2_URDF-v1.3.0/README_CN.md": {
+      "bytes": 823,
+      "sha256": "43813f2c3fdc3310274392bb541acf64e703f268eed09d09ea390b5756d8bdfa"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/head_pitch_link.STL": {
+      "bytes": 3466234,
+      "sha256": "765cd7690f861bba7bae520e7ba7be04234bc9ef423fa6679ef9fbf17de646ca"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/head_yaw_link.STL": {
+      "bytes": 481484,
+      "sha256": "65fa0bb64c61e57de2f263f800500870094fec58b715f92eb89fa35c77acb578"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/imu_in_head_link.STL": {
+      "bytes": 2454684,
+      "sha256": "6fe3dd993bec739596e58dcf2570a2c69c271692b13562491bfe412670d33f36"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/imu_in_pelvis_link.STL": {
+      "bytes": 2454684,
+      "sha256": "026069215f433d76235234a6d5b408db90f29570048c280d3ba5c144905ca947"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/imu_in_torso_link.STL": {
+      "bytes": 2454684,
+      "sha256": "58ca0996b0334f692c5357db55c66ace3cc7f315d1519867cccaf8e21efeaa0f"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/left_ankle_pitch_link.STL": {
+      "bytes": 965884,
+      "sha256": "74b49844186ddf6480a6688e1b8e86ec403c5ab954ca364516c4ebb10ea62e29"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/left_ankle_roll_link.STL": {
+      "bytes": 3574584,
+      "sha256": "47a3b755fc7c3bd4c61f7b26fd75bff2046601d64491709f6f5f62334ee310f8"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/left_elbow_link.STL": {
+      "bytes": 1367484,
+      "sha256": "e82bfa1184c8b769895cdd433b48a5df0e064ffce62646fee3e6f66e4cb50dd5"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/left_hip_pitch_link.STL": {
+      "bytes": 2171684,
+      "sha256": "579f9223f575779b697379655052ce6c9864fe976b11652844fd4a6d31be370b"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/left_hip_roll_link.STL": {
+      "bytes": 4169384,
+      "sha256": "02ae153f4e2e1bac9916a332b1188efe42f8aabf67de923902469422978d097c"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/left_hip_yaw_link.STL": {
+      "bytes": 4306384,
+      "sha256": "0734abbe510959d2dfa0616d0fa8f7d713cc572204bdf9413cddde8445b43a4f"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/left_knee_link.STL": {
+      "bytes": 4795984,
+      "sha256": "3bbe9bfcb7a26948748f5875f6aa79b6984f12f20eb1f76b8129de7d0ed52fc2"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/left_shoulder_pitch_link.STL": {
+      "bytes": 900484,
+      "sha256": "491259031bc2894f7bc2eeea47dcff57158ddba28261ca2ec28eede34f83042f"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/left_shoulder_roll_link.STL": {
+      "bytes": 2411584,
+      "sha256": "656348cd02ae0dafd683aabe443c23a7a5af807c28518519150fca3959380c26"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/left_shoulder_yaw_link.STL": {
+      "bytes": 1891984,
+      "sha256": "980ce837e785a49df41cb470351ae6124329b309fb0f05da03b992f443687fef"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/left_wrist_fist_link.STL": {
+      "bytes": 4398484,
+      "sha256": "e0f74bf9a1a47949926454464772fff8ac38c995e432458ce6e9d8d8834df7ce"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/left_wrist_pitch_link.STL": {
+      "bytes": 2256634,
+      "sha256": "732f2881aa05e9cef01e451193d7094ccf74cf730ec18864711b8bf8c77e8a43"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/left_wrist_roll_link.STL": {
+      "bytes": 1910184,
+      "sha256": "dcf18915b8874853de1086b90ffa2680582e22f84ec25820bef48d8d25290678"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/left_wrist_yaw_link.STL": {
+      "bytes": 1840184,
+      "sha256": "1fb206c94806f813fe26dcef7238dc458d049cd86767d11f52542ea11e09844e"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/meshes": {
+      "bytes": 1,
+      "sha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/pelvis.STL": {
+      "bytes": 2889984,
+      "sha256": "a068b0024f2e2db4f743369184d868db5273ce37c26bdc8f44344dabb36a3595"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/rgb_head_center_link.STL": {
+      "bytes": 1146834,
+      "sha256": "592597458fd03133b683e13878924fa91ff8a1e84d9cc94fc38c67b34199211e"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/rgb_head_rear_link.STL": {
+      "bytes": 673434,
+      "sha256": "fe6f31ce89484648c8ac4c8358eeabe417aba45891841db762055e06f72cdd83"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/rgbd_head_front_link.STL": {
+      "bytes": 24084,
+      "sha256": "91dd61db6d4db074502e9c50d9cd1b23f33fdbd9786a08e18328ec3ffca7fa78"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/right_ankle_pitch_link.STL": {
+      "bytes": 965884,
+      "sha256": "6a31d4adb16a1fb7e4bb2de1f8ffa962e9d8cc74337ff8a56f8c7fd97d8c9e37"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/right_ankle_roll_link.STL": {
+      "bytes": 3574584,
+      "sha256": "8f5d26addecdbd6fff8bef111a9f50d1c220421096a97e9f217fa7d00c8582e3"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/right_elbow_link.STL": {
+      "bytes": 1403184,
+      "sha256": "07f9fac6dcd14bd349e803a266153639543d0f68c5a6d6652d5b0c093de57ac8"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/right_hip_pitch_link.STL": {
+      "bytes": 2164084,
+      "sha256": "5d9a7be650e73899e312c7b3e34bf65c6064bfc94e85422eb3e513c011970379"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/right_hip_roll_link.STL": {
+      "bytes": 4187784,
+      "sha256": "f34d70535a16aa02280dde697fdff4ad9901a57e9a1ff21f47ffb374e319b3e4"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/right_hip_yaw_link.STL": {
+      "bytes": 4296684,
+      "sha256": "9cde24c04b2262b77efb52a887d2991234bbef12b704026ed46b6c661b0ee0fe"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/right_knee_link.STL": {
+      "bytes": 4786984,
+      "sha256": "d9839e23940315f91d41f8b91e28dc979901678560ea178d153867d7dac0680e"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/right_shoulder_pitch_link.STL": {
+      "bytes": 904084,
+      "sha256": "0931e176158a408171d13def0b3779f366fcf658ab9066fb6cc65061aa8bfa47"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/right_shoulder_roll_link.STL": {
+      "bytes": 2433284,
+      "sha256": "948f9625cc09aded578f2f29a33d4e1fedbe8db2f7cd89e5c9d45c1028a8ad18"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/right_shoulder_yaw_link.STL": {
+      "bytes": 1411684,
+      "sha256": "e144ca3d076753122b0b27dc2d81d06fdb28294fd898f7b82fd71552bb9988f3"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/right_wrist_fist_link.STL": {
+      "bytes": 4399684,
+      "sha256": "55e9d81fe0fe48701eb91de4ac4e5295f67e4423f0bfe613224717cb08dd77d7"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/right_wrist_pitch_link.STL": {
+      "bytes": 2255084,
+      "sha256": "35ec085c532cbb5e8e761625bb3efb9b121089c16fe2519933038925984ad24a"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/right_wrist_roll_link.STL": {
+      "bytes": 1800784,
+      "sha256": "86ff42a11fd2bb4c00f8bd652ee030042cd1ed3e35651c5e9d91dec44f2f83e6"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/right_wrist_yaw_link.STL": {
+      "bytes": 1848084,
+      "sha256": "3be4f79da120a73d8ecc9d1cd6d41d667024a9f8a1664765ecc424a01bcd1a01"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/stereo_head_front_link.STL": {
+      "bytes": 1742584,
+      "sha256": "9a6a9374416161bef4064ae891e06e7d2cef540ef328faf6de3db90d1ffbe2ad"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/torso_plus_link.STL": {
+      "bytes": 8530384,
+      "sha256": "af1c9f2e57bb9f3e54e895ff309d8990ed54c0a6a77c5617d319304267cec0d0"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/waist_pitch_link.STL": {
+      "bytes": 963484,
+      "sha256": "81b36f476a27cd6bc5aa83870ad126183292ce40e73de9fd3c556b609f5a5a2e"
+    },
+    "assets/X2_URDF-v1.3.0/meshes/waist_yaw_link.STL": {
+      "bytes": 1395484,
+      "sha256": "cb7c9813f358fb563b812c386cad49db12c36b569b671976a84fb6f556e594f2"
+    },
+    "assets/X2_URDF-v1.3.0/scene.xml": {
+      "bytes": 804,
+      "sha256": "7e067253f0e4b0e023614d63a6f15b9c7b9108d7a4bf63bb9cee5cf2b5f24439"
+    },
+    "assets/X2_URDF-v1.3.0/visual/x2_fist.png": {
+      "bytes": 82855,
+      "sha256": "d3cd3ed2aa8dfdeecc38820f890f3ba7cd2e64057fca8eebd7112274af5b1da2"
+    },
+    "assets/X2_URDF-v1.3.0/visual/x2_ultra.png": {
+      "bytes": 98615,
+      "sha256": "8209e02cdfbef0b6739d5aa156e5d339ad0edfd7933875c973facbc3e2638e31"
+    },
+    "assets/X2_URDF-v1.3.0/x2_fist.urdf": {
+      "bytes": 34118,
+      "sha256": "cd4e090736e08318659223194d56c6394bf54859ddafb3f4f1e361a60b46db09"
+    },
+    "assets/X2_URDF-v1.3.0/x2_fist.xml": {
+      "bytes": 33424,
+      "sha256": "3d32945e32d36442bc25fef44e4d96ae37fb79355beb8bca327287fbd983d050"
+    },
+    "assets/X2_URDF-v1.3.0/x2_ultra.urdf": {
+      "bytes": 36191,
+      "sha256": "f628a969aaf3d5785b8c8901611a85f358d7eb62a8b06b1216dc42291a72944e"
+    },
+    "assets/X2_URDF-v1.3.0/x2_ultra.xml": {
+      "bytes": 36884,
+      "sha256": "5e36752b38118ed62272a7559afba73dc189212aad788423b179ff2214ef883a"
+    },
+    "assets/X2_URDF-v1.3.0/x2_ultra_simple_collision.urdf": {
+      "bytes": 38834,
+      "sha256": "73c381fad82ef55e481208c6a6c42ad2d74e1b24fca126e25031d93e69001c0f"
+    },
+    "assets/robotics/x2_ultra_v13/configs/agibot_x2ultra_post_processing_config.json": {
+      "bytes": 1771,
+      "sha256": "6c83581f8b2cab34bc93d443d31ad5d62c8821080e05bb97ef5b188a6335c457"
+    },
+    "assets/robotics/x2_ultra_v13/configs/soma_to_agibot_x2ultra_retargeter_config.json": {
+      "bytes": 2977,
+      "sha256": "316175b2798a2cf5f65fc9e95c94c5ce3ea40d783302e524614f58862d644a34"
+    },
+    "assets/robotics/x2_ultra_v13/configs/soma_to_agibot_x2ultra_scaler_config.json": {
+      "bytes": 3023,
+      "sha256": "0b6c10a3a53a8c64c913573a5c1dc47b8cd9498c90f6b469bd806a6461758963"
+    },
+    "assets/robotics/x2_ultra_v13/desc/x2_ultra_v13_29.urdf": {
+      "bytes": 40545,
+      "sha256": "59814dcc785a4d940c4a549be464a927500440ba0a71105dc88f706ffdf2dd2f"
+    },
+    "assets/robotics/x2_ultra_v13/manifest.json": {
+      "bytes": 187,
+      "sha256": "50454005ce12e5a3423e4657628504000e86818381350e0460cd9dc7d3f325a5"
+    },
+    "assets/x2_ultra_v13_29_scene.xml": {
+      "bytes": 36309,
+      "sha256": "ff3d5d00a1fde133fd1b494831e0a4fb2f7400fdb31c36ba774b93a6f90085e7"
+    },
+    "configs/pilot.json": {
+      "bytes": 453,
+      "sha256": "7d5dd385c143f9d099c089ec444cf512b3528475b599e6704131fbe7c67a6c85"
+    },
+    "configs/x2_model_profile.json": {
+      "bytes": 5199,
+      "sha256": "48f455c78f8a7dfd037e0f2040197a55052fa121b9d2b6325c7a8a4a12b0e151"
+    },
+    "data/packed/x2_bones_all_50hz/fps.npy": {
+      "bytes": 132,
+      "sha256": "05181f302761e54e627955ae82c91aa664eb16891895b5500fb5ff2d8e0a2eeb"
+    },
+    "data/packed/x2_bones_all_50hz/joint_names.json": {
+      "bytes": 769,
+      "sha256": "7fb3e49d86b2fed8edc54ac33437ed451fd0da347a68311a19ebaaa60342302f"
+    },
+    "data/packed/x2_bones_all_50hz/joint_pos.npy": {
+      "bytes": 6022185624,
+      "sha256": "3394038e3f40c5ed3acf53aba604193143e28174a735ae791cf7032ee3b6d13e"
+    },
+    "data/packed/x2_bones_all_50hz/joint_vel.npy": {
+      "bytes": 6022185624,
+      "sha256": "5f57ac28f724c01e47339aa9d3c93185aaf86f619e8ff5056fce9772d4129dbd"
+    },
+    "data/packed/x2_bones_all_50hz/manifest_summary.json": {
+      "bytes": 503,
+      "sha256": "1b9951607762aa7c3528801e5360bd64f30fc060c6e193e1f51e315807a3614d"
+    },
+    "data/packed/x2_bones_all_50hz/motion_ends.npy": {
+      "bytes": 1137888,
+      "sha256": "2d1edaba3b675c5c25fa4df1563e1132b25bb4bd3af4df928630ecf7c5f1990d"
+    },
+    "data/packed/x2_bones_all_50hz/motion_metadata.jsonl": {
+      "bytes": 60058836,
+      "sha256": "9abcc9eee90f83472f5b32086201149c45aff4467ce1b3318856f75312ef861c"
+    },
+    "data/packed/x2_bones_all_50hz/motion_names.json": {
+      "bytes": 9290643,
+      "sha256": "d1acbb47401a7d16c6e560e0ee0d38ba7ba13e83150099d416401dfc8730469d"
+    },
+    "data/packed/x2_bones_all_50hz/motions.jsonl": {
+      "bytes": 104082594,
+      "sha256": "f85d50aac0292dea893e8ef68a44520ce62b9f351e675b39b81d42ad46976a60"
+    },
+    "data/packed/x2_bones_all_50hz/progress.json": {
+      "bytes": 97,
+      "sha256": "d1f3b64c3a49eeb32a7f0990af86599afc0bc391d0c5470851266d81e03ae2b0"
+    },
+    "data/packed/x2_bones_all_50hz/recipe.json": {
+      "bytes": 6367,
+      "sha256": "162f46a9326be13b355b8ee067bef4bb4fdc205f40078090e57ddc9bb500e551"
+    },
+    "data/packed/x2_bones_all_50hz/root_ang_vel_w.npy": {
+      "bytes": 622988392,
+      "sha256": "43eede3c301e22ec76e2eaaeb20202be7bf18c9aeb1b52feb96fb8b2a4116052"
+    },
+    "data/packed/x2_bones_all_50hz/root_lin_vel_w.npy": {
+      "bytes": 622988392,
+      "sha256": "62e8b01ae03d997016a42e2f7b02b1f2d3c9d57d93f6c4680074091f9f104f99"
+    },
+    "data/packed/x2_bones_all_50hz/root_pos_w.npy": {
+      "bytes": 622988392,
+      "sha256": "5c37430aa79c3a57efffe5b09befb847d78ae4995f0aee1b3f998531c590580d"
+    },
+    "data/packed/x2_bones_all_50hz/root_quat_w.npy": {
+      "bytes": 830649824,
+      "sha256": "2f419ff856c2fd07d8cde6215c695119ddfca4bb363209e88d624dfbe734dd31"
+    },
+    "data/packed/x2_bones_all_50hz/status.json": {
+      "bytes": 503,
+      "sha256": "1b9951607762aa7c3528801e5360bd64f30fc060c6e193e1f51e315807a3614d"
+    },
+    "data/packed/x2_bones_all_50hz/training_candidate_indices.npy": {
+      "bytes": 403296,
+      "sha256": "e109263381163b45de68b026d1ffd80f7418188aed1057f4b6c40cddf4ee89c3"
+    },
+    "data/packed/x2_bones_all_50hz_stack.log": {
+      "bytes": 1506,
+      "sha256": "44b05456b9623ec3e832dee752329ecf1efea2792f50e079e296a4483b220389"
+    },
+    "data/raw/seed/LICENSE.md": {
+      "bytes": 21781,
+      "sha256": "eb9b70b084e0a5dcda8465a4be2ba2f5b81e3c3800305c727777a3176defbc5f"
+    },
+    "data/raw/seed/README.md": {
+      "bytes": 16901,
+      "sha256": "1a97246f811199ecd8193ff57d603a4f5229974ed874d99a930806c6a107747a"
+    },
+    "data/raw/seed/metadata/seed_metadata_v002_temporal_labels.jsonl": {
+      "bytes": 58447630,
+      "sha256": "302da3c319bbed4f712fa22a4d71b5288493911140cd72579e29de2ac324d634"
+    },
+    "data/raw/seed/metadata/seed_metadata_v004.csv": {
+      "bytes": 146411608,
+      "sha256": "71d09422034946d17dbb0db027d569408c486545bdb12f7979d55e6ffd9bbc39"
+    },
+    "data/raw/seed/metadata/seed_metadata_v004.parquet": {
+      "bytes": 4499876,
+      "sha256": "7cbe5624f91ae19af3feee69cff74b2cf553fb26367c8edc4b674c3d8ea97e7d"
+    },
+    "data/raw/seed/soma_uniform.tar.gz": {
+      "bytes": 45188088297,
+      "sha256": "0c1fd91628d2644d0d7c0b735ae64faa5fa79834280bc1ce7860a871e55f912c"
+    },
+    "data/retargeted/source128_stack.log": {
+      "bytes": 2013,
+      "sha256": "6a4f7f26a7783b0269448c2d5db869adbb46c0e309cd360aa68a9f1fdad77ddd"
+    },
+    "data/retargeted/source2048_stack.log": {
+      "bytes": 1273,
+      "sha256": "d4ce6c912e96032a9fbdf3109e6f7c8a7dcf06e23164f989d0e7d9e45b7736df"
+    },
+    "data/retargeted/source512_stack.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "data/samples/000200_injured_R_leg_walk_ff_loop_270_002__A072.npz": {
+      "bytes": 115498,
+      "sha256": "093684cd68d975a37edada09551c54018b826b96ad79695ba8cc21482b2ac188"
+    },
+    "data/samples/000224_egypt_dance_R_002__A276.npz": {
+      "bytes": 107346,
+      "sha256": "85e3d56fde5daa0baf684d24a3306dcdc0ed9b5b492a3b9c51cfad2c2aa7f369"
+    },
+    "data/samples/005124_body_check_005__A135_M.npz": {
+      "bytes": 355341,
+      "sha256": "6fb98801d9c640e6aaad78567b3e86e87eaf97510e4b7ef5741d3b20e32eed62"
+    },
+    "data/samples/010809_walk_arc_cw_loop_R_wave_right_hand_270_R_turn_walk_270_R_003__A495.npz": {
+      "bytes": 101226,
+      "sha256": "b407eee16ad53dddb750b7c30874a4771d8b3e03e785f4ebcab51029ec2e4576"
+    },
+    "data/samples/x2_bones_reference_preview.mp4": {
+      "bytes": 2308420,
+      "sha256": "1332a1be50302d23303e6aa8d8bdd0f16133d24dff13e7256095594ac3309ee3"
+    },
+    "data/source_probe/egypt_dance_R_003__A275.bvh": {
+      "bytes": 1436255,
+      "sha256": "a81ff5609be1bd6f1733059740a4116f7c630326331141335f42b1e1544e93b2"
+    },
+    "data/source_probe/on_the_edge_003__A273_M.bvh": {
+      "bytes": 1869438,
+      "sha256": "428d4bc9ec6838cfe8d451b8c1548b72767cc7450ff674b2dd1857ef796a5f8d"
+    },
+    "data/source_probe/reach_jump_R_002__A274_M.bvh": {
+      "bytes": 2588823,
+      "sha256": "45f7ffbe58bf21a4f97cc3e944b579fb15a5e2a6fe88ebd8e68eff9b4096ea8e"
+    },
+    "records/aria_download.log": {
+      "bytes": 60039,
+      "sha256": "e3fbc73bb59ce6bf6a2808f8abe7f1aa747df6fa2cce75dccf4ffe0fe363f1e9"
+    },
+    "records/batched_recording.log": {
+      "bytes": 939,
+      "sha256": "f294ba7ef10b6deca2087ba396f839a5d019644f7090393d46754575e69b27fe"
+    },
+    "records/batched_recording_validation.json": {
+      "bytes": 396,
+      "sha256": "57507e711a1f9265d961209a3a77f056fd4fc973f244328cdbbf5096e6378771"
+    },
+    "records/bones_source_files.json": {
+      "bytes": 1003,
+      "sha256": "362ff21e4519c65d0456584ff9c0525a43d324813577f9165cc15cc050753012"
+    },
+    "records/container.json": {
+      "bytes": 207,
+      "sha256": "ba9ef78b5c058c05022d0258ad51b8ee33edd4cb49041e088efcc9f97ffa3e5a"
+    },
+    "records/contract_validation.json": {
+      "bytes": 593,
+      "sha256": "98dac666cdcc545f2baa98a89db98cd8988514bc49391ee087816ca5b79147b4"
+    },
+    "records/dataset_sha256.json": {
+      "bytes": 983,
+      "sha256": "10eb9422485f134d0b5ae1ebea2e8b8fc79d8c7a799ab810c80f5d6cbf25d78b"
+    },
+    "records/delivery_cleanup.json": {
+      "bytes": 350,
+      "sha256": "2e174e5b255198fdb0168d027dc1f7540dd6698c3795dfc6342c4084e32910a7"
+    },
+    "records/download_wrapper.log": {
+      "bytes": 572,
+      "sha256": "52ed9ecc0a41ed22d231cab7fa5c2d254054fbcfcde34e5ffa25217629065d5f"
+    },
+    "records/early_source_mapping.json": {
+      "bytes": 95,
+      "sha256": "dfbafbc19ee9658454bf2fbf41dfaa436cb27e176554585fbe230de8f782badd"
+    },
+    "records/env_setup.log": {
+      "bytes": 750,
+      "sha256": "e14f45d16ebaf70b32eb1af9058b77a35debe70d25897d9bd7946d5d150dd31f"
+    },
+    "records/environment_freeze.txt": {
+      "bytes": 577,
+      "sha256": "dbd757e8983e0faac9eef45bb5c17702919709cbb724dbf5a4c602572e2705d3"
+    },
+    "records/expected_source_summary.json": {
+      "bytes": 428,
+      "sha256": "d3f72efe47adda0cb2f1509d17f7088715223a021b7809c80e5004bd1185f02f"
+    },
+    "records/fast_bvh_validation.json": {
+      "bytes": 2790,
+      "sha256": "413fd74460b9b755e0626f70252247af5ddbffa455b0b81defced8132e58c28b"
+    },
+    "records/fetch_x2_original.log": {
+      "bytes": 21,
+      "sha256": "0adc0b4ad1ea5a42bbb0195dd438da69180ba67544153c805e65739069242404"
+    },
+    "records/ffmpeg_setup.log": {
+      "bytes": 278,
+      "sha256": "138292d63948df6d36c148eb733bd51bec83335b942d6efd423294cb6f2fb4f6"
+    },
+    "records/finalize_source.log": {
+      "bytes": 21,
+      "sha256": "4a8636e0bdc47db475dda6ebda87fb3918cdd8498cf16b3df32d31a457e4f9fc"
+    },
+    "records/fk_validation.json": {
+      "bytes": 456,
+      "sha256": "7316fce253d31c6fc345731daff9a79d3650d10d207c9ccb6435e92116ecc2cf"
+    },
+    "records/full_process.pid": {
+      "bytes": 4,
+      "sha256": "d308ddc557e774187ad6c7da81b39db990def9a39e6c88e79cb163b6bdd6e8e5"
+    },
+    "records/full_retarget.log": {
+      "bytes": 505398,
+      "sha256": "2201548ee527fefaa5ff7a87886e704ee99d11f44825e5e5ef89db5a5b08fab4"
+    },
+    "records/full_validation.json": {
+      "bytes": 1879,
+      "sha256": "efb257f388e47699b35643cafb67054bdfb0f4c4424259971f4264958e5856f6"
+    },
+    "records/g1_backup_check.json": {
+      "bytes": 441,
+      "sha256": "46bde113264059dbd47a8fed9dc880e0bce3209f98ce0b4c81a3b03c7d5ed202"
+    },
+    "records/g1_cleanup.json": {
+      "bytes": 702,
+      "sha256": "4ca5f17c21225166dfe5d85c361c22d76e7584802a091de92e6f202e7cc87d4b"
+    },
+    "records/g1_reference/joint_names.json": {
+      "bytes": 709,
+      "sha256": "30355b480e4f89c97a693c72f8baf23902fd458d25e49b5df4741dd47aefce0d"
+    },
+    "records/g1_reference/manifest_summary.json": {
+      "bytes": 1338,
+      "sha256": "0f1871b1498f23be22546473e19dcbab94841942d2269af8f32d6a2889fb9fa4"
+    },
+    "records/g1_reference/prepare_bones_g1.py": {
+      "bytes": 9373,
+      "sha256": "b51fc195558e89ecd956e07294311f033305eabe910b1b923c53bc731959a9e7"
+    },
+    "records/metadata_download.log": {
+      "bytes": 25,
+      "sha256": "8dee1340b7eda524d3726b8180738a891fce72500fe8c792152af9590b2754cf"
+    },
+    "records/model_fetch.log": {
+      "bytes": 21,
+      "sha256": "b101f408660d7692457b9614b9da6c420559344e9ee0d9e0dec8540916d42712"
+    },
+    "records/mujoco_setup.log": {
+      "bytes": 325,
+      "sha256": "5e6e6984007224fdd9337ef857634640cdf9174ea973778556923fde724672fd"
+    },
+    "records/nvidia_x2_default.urdf": {
+      "bytes": 39172,
+      "sha256": "a760c7642d03ee96ad9b3e8c8e286c7a93347012e62ae4e7a1994072117a5002"
+    },
+    "records/pilot.log": {
+      "bytes": 11381,
+      "sha256": "15eca0c83a6ae214d6bd158d1a4f77528c71805f89ff8a5f74b1309bd0898321"
+    },
+    "records/pilot_inputs.json": {
+      "bytes": 1647,
+      "sha256": "bd597b5a4c4ec634ab69d8d172576b1f1368c30a20f58e1424ac0a24b4ce19aa"
+    },
+    "records/preview_smoke.json": {
+      "bytes": 662,
+      "sha256": "0df8e90f717c46b06a2d451d228780b5672db5d779b414a61c8cba15dbcdf80c"
+    },
+    "records/preview_smoke.log": {
+      "bytes": 24,
+      "sha256": "d496a6166989dad5f483c54b349360b29a3e8b68e7c62f2f25d3ca328ad485fd"
+    },
+    "records/probe_nvidia.urdf": {
+      "bytes": 23172,
+      "sha256": "bb26943eb7c7482cd0313593517513ea7954420435bc809c6b6926722408c9cb"
+    },
+    "records/probe_x2.urdf": {
+      "bytes": 21125,
+      "sha256": "d77a558f9210bf5357a6c1dfe99dc3ec0bf4fc4a07240008d51baff0be6907a1"
+    },
+    "records/render_preview.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "records/sample_exports.json": {
+      "bytes": 1060,
+      "sha256": "864357f3f8d862a7e22463752a5163a08da30fed8f96c4c2dd58df0c3f58232c"
+    },
+    "records/seed_legal_metadata.json": {
+      "bytes": 273,
+      "sha256": "0d0e36e1fb43938b34365f1d250c667600c2808ad5da79f7093d7c3a856deb3b"
+    },
+    "records/seed_metadata.log": {
+      "bytes": 184,
+      "sha256": "506a30982bbec47a1d68659459ab1d94308cf37540cd5c6b8ceb1b48f90c53d4"
+    },
+    "records/seed_metadata_catalog.json": {
+      "bytes": 1179,
+      "sha256": "70627f1feb8739f6288f93a190f73ad501916dfa572e8f40c5fc4a134158311f"
+    },
+    "records/seed_metadata_verified.json": {
+      "bytes": 504,
+      "sha256": "535ec2c4c80b254658530d7f18ecc4778e7bc5039d13a454112fea4dbaf78c49"
+    },
+    "records/soma_helper_inputs.json": {
+      "bytes": 358,
+      "sha256": "0d7f0e41631e429cff4ce9890174a98d610fd83847592f6a665b3a4c85ff2570"
+    },
+    "records/soma_source_code.tar.gz": {
+      "bytes": 6443459,
+      "sha256": "514feef3b3df7731a80215865fbf39e6082cdf66abede3cd9608add2bd4e291b"
+    },
+    "records/source128.log": {
+      "bytes": 1811,
+      "sha256": "3a7d03c92f2553e46047cdabdd57af1a2fed859b3dbcbf285ad1c7d88c1bbb23"
+    },
+    "records/source2048.log": {
+      "bytes": 513,
+      "sha256": "6925db1909719e1c386ff94e3c58680f98133c53c9bae04f5fa0da85b350f152"
+    },
+    "records/source512.log": {
+      "bytes": 1832,
+      "sha256": "058d9f3d35d3090c2df7839fbc750dab4ce3e8d98150d7ca22d02638ad76e84f"
+    },
+    "records/source_clone.log": {
+      "bytes": 235,
+      "sha256": "7b9f06162b4d4dad95603fb5357944281d7948fc3b24efd5a0293ca6b5a2ff4e"
+    },
+    "records/source_download.json": {
+      "bytes": 302,
+      "sha256": "b6fd885c6c4a57ede4a40b814149f161756b3031df0893b9066864576babdd34"
+    },
+    "records/source_metadata_summary.json": {
+      "bytes": 3931,
+      "sha256": "25f5827315208e05f77b755142a4efd607d204d41bcd12ee2f2665eff186fe4a"
+    },
+    "records/source_probe.json": {
+      "bytes": 294,
+      "sha256": "8ebbf959952b96b383b63413c29e464e1f09a18efe332c396e0ba9dd46aa9edf"
+    },
+    "records/source_version.json": {
+      "bytes": 197,
+      "sha256": "2e55d322861883f2767d54eb0276cfdafcf58a603084a1748d8fa277861b606f"
+    },
+    "records/staging_runtime_validation.json": {
+      "bytes": 210,
+      "sha256": "40610c62c2d81ce58c0df621f297ca59c23d9717b75f0e0fb0c9b43e9dad2a9e"
+    },
+    "records/warp_wheel_download.log": {
+      "bytes": 17195,
+      "sha256": "bd3146a1e6d4348bc5281dc7e568ad8f2bbabb37364265d1c996efcf80fd6319"
+    },
+    "records/x2_model_source.json": {
+      "bytes": 9836,
+      "sha256": "cfc82c59bcae0320407c8661bdf6b0e1707f05572de2c4a4173d827a3b301773"
+    },
+    "records/x2_model_source_current_main.json": {
+      "bytes": 10410,
+      "sha256": "0db46e34f42257853ef082f3bacd75bf1c7f261703450b72f11e719ae477ffb3"
+    },
+    "records/x2_original_v13.urdf": {
+      "bytes": 36191,
+      "sha256": "f628a969aaf3d5785b8c8901611a85f358d7eb62a8b06b1216dc42291a72944e"
+    },
+    "scripts/batched_recording.py": {
+      "bytes": 3683,
+      "sha256": "f9bd115b73864f1f2a8d1d99e9e11060ec111dc6e2a1d40a72b29c8b3a6bfa96"
+    },
+    "scripts/configure_x2.py": {
+      "bytes": 3470,
+      "sha256": "8a517087e0e48a5d393ac6c6c1a0b346f9dbc5ffe0fc51d72af7fc93dafb192a"
+    },
+    "scripts/download_seed_metadata.py": {
+      "bytes": 1114,
+      "sha256": "1ee2f954ab06bd5372f259cbaff081ee6c926536895809a9ed32a04c85993d62"
+    },
+    "scripts/download_soma.py": {
+      "bytes": 2150,
+      "sha256": "0706253dbe0b65e618376e0de4f157a9fab391ef15be178ac37a214b773680a6"
+    },
+    "scripts/export_motion.py": {
+      "bytes": 1069,
+      "sha256": "524d25b797f5b8660b653d9b0ae8a8526131b6058e61393f290e8bd9a60a8a9e"
+    },
+    "scripts/fast_bvh.py": {
+      "bytes": 2726,
+      "sha256": "c174d74653438d9278f9d0f8f48a2c85514d42c0c7f4615a8e6a4bee86b3ced4"
+    },
+    "scripts/fetch_seed_metadata.py": {
+      "bytes": 1046,
+      "sha256": "69bb618008a7073b1ebaa384d63c7df15edf4966cb44ae1535223075804f0f8f"
+    },
+    "scripts/fetch_soma_helpers.py": {
+      "bytes": 1008,
+      "sha256": "546bfffe2480a31d16f19f2c55941e31cd8d782ff7e4fd457acfb7abf8361a1e"
+    },
+    "scripts/fetch_x2_model.py": {
+      "bytes": 1281,
+      "sha256": "02a0ba8bfa62d11c9e30fdc248bad8d64d75ae0a6a7b58f5fc1398e8f612f641"
+    },
+    "scripts/finalize_project.py": {
+      "bytes": 3697,
+      "sha256": "eb8c15f8e8bf323e808b0b5ff3dd9bfe50e7d5141427c2642131e08b04c750b6"
+    },
+    "scripts/finalize_source.py": {
+      "bytes": 1028,
+      "sha256": "b3b0d53d8ffedf8f0c376806ca6c2cddf9231034d8e01fa832befd1648dfad71"
+    },
+    "scripts/finish_env.sh": {
+      "bytes": 453,
+      "sha256": "1a2d3d4e17da5095bd7b6b70834279a9ee6151f436e173ab6f6c382dc74454e7"
+    },
+    "scripts/launch_full.sh": {
+      "bytes": 306,
+      "sha256": "091633a3c2ec2a663e3ff1c822ce8bf362693c3ad5772ffea88db3a9ad9c7e69"
+    },
+    "scripts/probe_status.py": {
+      "bytes": 1517,
+      "sha256": "49a8a5a6341374fdfa9d90a92a33abae6a94297104be97e6d61c9fea1d1a4140"
+    },
+    "scripts/render_samples.py": {
+      "bytes": 3155,
+      "sha256": "4a704e5bcfb686e809367070412c7f3a1b185613c5170e63801ba3a542799684"
+    },
+    "scripts/retarget_bones_x2.py": {
+      "bytes": 8669,
+      "sha256": "4dca7c81b847b0fe202b0ff26e48df90fb8c670a7671fa6fd7c9d71924c3e317"
+    },
+    "scripts/setup_retarget.sh": {
+      "bytes": 443,
+      "sha256": "e8c87858408cadb18555e1f32e8d1896b396ce1a5be96823be5c55cef0ae0b86"
+    },
+    "scripts/validate_batched_recording.py": {
+      "bytes": 1548,
+      "sha256": "2508f6a82ea96ad20a3b11fc8c459364332862ddd7d5355c07f42e675f8b1d16"
+    },
+    "scripts/validate_contract.py": {
+      "bytes": 1657,
+      "sha256": "891ccbcd857fbeca4616268baccea3d06d84b0d8eecac08fc315ae49a07fc422"
+    },
+    "scripts/validate_fast_bvh.py": {
+      "bytes": 1208,
+      "sha256": "ee7d016c2a3484a5ec5630a96eb4191e830304c5a8876b336033bc995cbb8a7d"
+    },
+    "scripts/validate_full_dataset.py": {
+      "bytes": 4176,
+      "sha256": "d04fae411bf7793f6f2dd0238f4908edc049e00c18028ddcdea36d0591de687f"
+    },
+    "scripts/validate_x2_fk.py": {
+      "bytes": 2443,
+      "sha256": "45b37b5965f703d0da69b44cd74300744495fc745a1df01b458e28da1b66d1cf"
+    },
+    "scripts/watch_completion.py": {
+      "bytes": 2142,
+      "sha256": "c24fdf11738d8d797d9ddb825f86ff0bfd27b66c267af119fa3b08e3ffbf28ff"
+    },
+    "scripts/x2_data_contract.py": {
+      "bytes": 7893,
+      "sha256": "d9c6d76d2e467350c1d5330061092c2fc73afc7b8e5ec955f5f656c159817227"
+    },
+    "vendor/soma-retargeter/.gitattributes": {
+      "bytes": 471,
+      "sha256": "6ad84b40bae5b87a580c3954b2e967540c4ccf2563c689020a5ee66d087dc19c"
+    },
+    "vendor/soma-retargeter/.gitignore": {
+      "bytes": 171,
+      "sha256": "8746fdbb368cbc4dab32ed9607424112ef1695ae2b7287dc7f24203635957b68"
+    },
+    "vendor/soma-retargeter/.python-version": {
+      "bytes": 5,
+      "sha256": "7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d"
+    },
+    "vendor/soma-retargeter/.vscode/launch.json": {
+      "bytes": 1730,
+      "sha256": "be9a3965e79c5eb6c2cf2ff1e115958f18fb0c3c7e4ea3c6fb816d760340665d"
+    },
+    "vendor/soma-retargeter/CHANGELOG.md": {
+      "bytes": 1434,
+      "sha256": "5c2d7fe4fc33f862e6315c4df792f540846597aa7c5121c98005a7346cb7440e"
+    },
+    "vendor/soma-retargeter/CONTRIBUTING.md": {
+      "bytes": 3150,
+      "sha256": "649fdff921b7687f19fb8599ce46701c49122a18e78600c540522ecf0553b4bb"
+    },
+    "vendor/soma-retargeter/LICENSE": {
+      "bytes": 22245,
+      "sha256": "1d262647120c72c814ed0a3f13ec2a4b2530492532bbdb543b95c031c76a056f"
+    },
+    "vendor/soma-retargeter/README.md": {
+      "bytes": 9057,
+      "sha256": "dc5c355b0ef845729464a64f54b99c2854ecdbde3615b0f45744acd20c0762e2"
+    },
+    "vendor/soma-retargeter/SECURITY.md": {
+      "bytes": 1917,
+      "sha256": "9b4fc75ece26b86b2bbb93a9f2abce9a853a35f74392dd8207224b274904b7f6"
+    },
+    "vendor/soma-retargeter/app/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "vendor/soma-retargeter/app/bvh_to_csv_converter.py": {
+      "bytes": 27453,
+      "sha256": "9e2f1ae76c4505920ec0e7f246c38ef3b70f2c0dc111378a85ecf7f64e4b27e5"
+    },
+    "vendor/soma-retargeter/app/tools/assets/ik_optimizer/ik_weight_optimizer_config.json": {
+      "bytes": 1262,
+      "sha256": "7aa30d2fcb938d5328dac322627d400c1cc5ee041f3258f5d60c6b1f12e76fdf"
+    },
+    "vendor/soma-retargeter/app/tools/assets/robot_configurator/robot_config_generator_config.json": {
+      "bytes": 1898,
+      "sha256": "93f47a2b8697106e34b26244c6bd8b729574cd282abbb0c829ecaebeaba2daeb"
+    },
+    "vendor/soma-retargeter/app/tools/ik_weight_optimizer.py": {
+      "bytes": 126731,
+      "sha256": "0c8055b257dc638346f01c6a30dbd9ac1e00e5938af4dfe4da3e1e97eee765ac"
+    },
+    "vendor/soma-retargeter/app/tools/robot_config_generator.py": {
+      "bytes": 79031,
+      "sha256": "5e00c1509a74953a72441472a3857a0d1ca55c6b54e56d92167643214236f85c"
+    },
+    "vendor/soma-retargeter/assets/default_bvh_to_csv_converter_config.json": {
+      "bytes": 288,
+      "sha256": "32ba9418f7a61c28c7eb2bc83458e1282b2265d12963388be4ad8d6e7e7f69b4"
+    },
+    "vendor/soma-retargeter/assets/docs/banner.gif": {
+      "bytes": 133,
+      "sha256": "91554c87b708d34717a38b8d69ed1f488a793c02d507195b230aab93fe3adea8"
+    },
+    "vendor/soma-retargeter/assets/docs/interactive-viewer-screenshot.png": {
+      "bytes": 131,
+      "sha256": "ef3591227cb0e041df7dbe5b297eb80df5acfb22ca5449b5f9f4775b81082eb9"
+    },
+    "vendor/soma-retargeter/assets/motions/LICENSE.txt": {
+      "bytes": 9468,
+      "sha256": "d38721d843680816a8f358f92a5d3dba75bf3256d72a80f3ec8827745cbd0123"
+    },
+    "vendor/soma-retargeter/assets/motions/bvh/Neutral_throw_ball_001__A057.bvh": {
+      "bytes": 833511,
+      "sha256": "3aeed3e7050753cb52f6b9fd52a930e47cedf2c28aba9b7c731d6f4e67bba2f2"
+    },
+    "vendor/soma-retargeter/assets/motions/bvh/Neutral_walk_forward_002__A057.bvh": {
+      "bytes": 2587387,
+      "sha256": "c0f4e63cec94c58196105a6d9f03a2ed1c94c8ff4fba15dd0a33cc512877904a"
+    },
+    "vendor/soma-retargeter/assets/motions/bvh/big_light_one_hand_pick_up_front_low_R_005__A508.bvh": {
+      "bytes": 2159756,
+      "sha256": "1a230bfeea5d13ba0823e24c8da5fab10a5c4af966aea11edcc1b32a8bd018de"
+    },
+    "vendor/soma-retargeter/assets/motions/bvh/body_stretch_1_004__A069.bvh": {
+      "bytes": 1783087,
+      "sha256": "ba931ba7899c9d61ef350ecdb565b4da64831efdcd19c9e0fdcab29df0e06b42"
+    },
+    "vendor/soma-retargeter/assets/motions/bvh/dance_basic_chaines_180_R_001__A306.bvh": {
+      "bytes": 1179013,
+      "sha256": "97a6857da98853471a6cbeeac0836e3c5399593c2335521afd409293782d0b85"
+    },
+    "vendor/soma-retargeter/assets/motions/bvh/dance_hiphop_shuffle_square_R_fast_002__A318.bvh": {
+      "bytes": 1653506,
+      "sha256": "3c89155ca3a0c7dda5d9613d54c832c9493fb2ec50a7b85826fb2dba949f3d34"
+    },
+    "vendor/soma-retargeter/assets/motions/bvh/high_jump_R_001__A277.bvh": {
+      "bytes": 768352,
+      "sha256": "ce035bdb695e7a4bd69f5d5957ec71bf7c627f8b190db1281ad908c8089bd4a2"
+    },
+    "vendor/soma-retargeter/assets/motions/bvh/item_pick_up_standing_R_001__A410.bvh": {
+      "bytes": 1014892,
+      "sha256": "9476ee1875b0afa3efa9708fd89ae530503a1b6c9ffcb1e357bcd447b383ece8"
+    },
+    "vendor/soma-retargeter/assets/motions/bvh/small_light_one_hand_pick_up_front_low_002__A507.bvh": {
+      "bytes": 2055933,
+      "sha256": "f44f30a96d6167dc0aeb6e254698a068eb9abafa57c953270bf07891a83a51e4"
+    },
+    "vendor/soma-retargeter/assets/motions/bvh/wave_R_001__A428.bvh": {
+      "bytes": 1255264,
+      "sha256": "63a425ea3aa5f62ac54a00e9cba584953fce47fda368510ddb0617358f19a723"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot-a3t3/Neutral_throw_ball_001__A057.csv": {
+      "bytes": 146483,
+      "sha256": "fe383dfab1b119b85f95349271280ebb3cbc9c9dfeae3243149042862b4ae320"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot-a3t3/Neutral_walk_forward_002__A057.csv": {
+      "bytes": 458474,
+      "sha256": "b919c7f2ef55901df58f93d21a5121c70787b1814312a391d5a84fb99c54a4b7"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot-a3t3/big_light_one_hand_pick_up_front_low_R_005__A508.csv": {
+      "bytes": 383788,
+      "sha256": "5e6f7ef6fc9782c29d49f2c69f9e7ba66751c04e9763ca1dbc2efbde6364905b"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot-a3t3/body_stretch_1_004__A069.csv": {
+      "bytes": 315445,
+      "sha256": "9a424b143ef470e56b88a0c0606b76afb99c8e880429af3eceb52daf37350e68"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot-a3t3/dance_basic_chaines_180_R_001__A306.csv": {
+      "bytes": 207438,
+      "sha256": "9ec923a8ecdddf66b50515a7123f69ce40a9187ba0b02de4ec7442fa9fb26a5a"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot-a3t3/dance_hiphop_shuffle_square_R_fast_002__A318.csv": {
+      "bytes": 289533,
+      "sha256": "820be930efd57b892d4dc59b827b263a963e45eed8043f208afdf55bc4e76180"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot-a3t3/high_jump_R_001__A277.csv": {
+      "bytes": 135478,
+      "sha256": "d9be3034267c1f5f4340ef5f69db82c8d360457529f1dc87b7e9e04879db8481"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot-a3t3/item_pick_up_standing_R_001__A410.csv": {
+      "bytes": 179142,
+      "sha256": "4a7622dc9c1ddc8dfb90fd5da29c8461cf15e06663ae714b45d6a86f384d6c14"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot-a3t3/small_light_one_hand_pick_up_front_low_002__A507.csv": {
+      "bytes": 366396,
+      "sha256": "6c65baf0789ede503bbea3a59d5f67a3cedfdb7027cb17cb80dd84df7109023d"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot-a3t3/wave_R_001__A428.csv": {
+      "bytes": 222771,
+      "sha256": "18c20126babe8d6b01b0daa05e1800f310615f33041595165bf12d880104e2b7"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot_x2ultra/Neutral_throw_ball_001__A057.csv": {
+      "bytes": 146549,
+      "sha256": "036737180c95920740d8db58c460040fa9a7df5af79f16145d868316a53df293"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot_x2ultra/Neutral_walk_forward_002__A057.csv": {
+      "bytes": 458759,
+      "sha256": "83f5210b05e473f87a373d9e4d1e8ee595863b089ef8b24415e69aa029ab4b78"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot_x2ultra/big_light_one_hand_pick_up_front_low_R_005__A508.csv": {
+      "bytes": 383790,
+      "sha256": "09c1b0d5bbc2aa4384715eb435d3c654b42f8c6c00c4b73a495512c60f675ec9"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot_x2ultra/body_stretch_1_004__A069.csv": {
+      "bytes": 315096,
+      "sha256": "be0344c33783510bc0771873cbe8b7946789d9088a69c2ab75af6ee0d9962172"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot_x2ultra/dance_basic_chaines_180_R_001__A306.csv": {
+      "bytes": 207670,
+      "sha256": "87d25aaa084d09a2b9bbb2e240ad9b427a5d3b1c608a3a4227e93e26a3655004"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot_x2ultra/dance_hiphop_shuffle_square_R_fast_002__A318.csv": {
+      "bytes": 290699,
+      "sha256": "2fd875782929587323b6187347bf7c40de30a5855fa80546a2ace4a0aa46d4cf"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot_x2ultra/high_jump_R_001__A277.csv": {
+      "bytes": 135603,
+      "sha256": "79f5e2dbf84802a207459f7d4a38bc3a2b4d15aa56be39bc261967ddc95ea1f5"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot_x2ultra/item_pick_up_standing_R_001__A410.csv": {
+      "bytes": 180238,
+      "sha256": "ee934d9d0141e9ab600450907f2978d1a03c25c8bfc60f09a43963446c42ffbe"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot_x2ultra/small_light_one_hand_pick_up_front_low_002__A507.csv": {
+      "bytes": 365955,
+      "sha256": "df91276c512af715905753855d4d54249c49976025ecd0046b6ed7ab6ae78c8d"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/agibot_x2ultra/wave_R_001__A428.csv": {
+      "bytes": 222924,
+      "sha256": "91b66f05b530658110775b76f11d3304eb2bf6e4aa82863d51b578a507e67659"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/booster_t1/Neutral_throw_ball_001__A057.csv": {
+      "bytes": 143161,
+      "sha256": "c82180a6f348d454c3292501cf6ed14e7e5a36aa875079d6663a2a82227843cc"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/booster_t1/Neutral_walk_forward_002__A057.csv": {
+      "bytes": 448381,
+      "sha256": "e8df7470dfa4aadb72e31d7788a2a584415a3f914450ff1a2fa53d49561e1ebb"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/booster_t1/big_light_one_hand_pick_up_front_low_R_005__A508.csv": {
+      "bytes": 376582,
+      "sha256": "33e6aec85db10d0770218e0a1138379e1bcab156fb9ae2b69856f964c07fbaf5"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/booster_t1/body_stretch_1_004__A069.csv": {
+      "bytes": 310468,
+      "sha256": "8c57e105bd44ef4c6348bdcd356265d082f056bc2f2c5981c201c03a3ac63ced"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/booster_t1/dance_basic_chaines_180_R_001__A306.csv": {
+      "bytes": 203632,
+      "sha256": "d0c315ef37ac2a6b1ad57b389f4f690662293db5bfb91e3694f2cc0e734ceb3d"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/booster_t1/dance_hiphop_shuffle_square_R_fast_002__A318.csv": {
+      "bytes": 283510,
+      "sha256": "52aa122354c9dbd1ea6c827605d86aad9eff9855cfe0d6b64f68bf62e43b5ad1"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/booster_t1/high_jump_R_001__A277.csv": {
+      "bytes": 131140,
+      "sha256": "5415796fa79c561c98bf0c2ada65f57415d04256af92c9055a37e20768dc6e96"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/booster_t1/item_pick_up_standing_R_001__A410.csv": {
+      "bytes": 174879,
+      "sha256": "8835b0ea29a2625738abd959852e4346207deed78299ff53413497021711d13c"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/booster_t1/small_light_one_hand_pick_up_front_low_002__A507.csv": {
+      "bytes": 359751,
+      "sha256": "89940331b0d9cf53ed2f1f56b40b11c5ec7a8521fe6f859adcd9d33d3448663a"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/booster_t1/wave_R_001__A428.csv": {
+      "bytes": 216238,
+      "sha256": "a2b9b24e7ba757b867e77c61d7b140673ae4db037ddcaf45b3285b18e6957049"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_g1/Neutral_throw_ball_001__A057.csv": {
+      "bytes": 143129,
+      "sha256": "218d0093973920ab4a375a8035cb07b38a09cadb29dbc16aa1fe83b2c56579d7"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_g1/Neutral_walk_forward_002__A057.csv": {
+      "bytes": 448934,
+      "sha256": "588cd1ce4aa55e1c0a7bc5df1dad8fe192cacca785b3cd97292941b2362a4dbd"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_g1/big_light_one_hand_pick_up_front_low_R_005__A508.csv": {
+      "bytes": 375862,
+      "sha256": "b0330e936583dbe5ec50a9d73948f8457b1d4dbb23215af4eb0c34844b5449d0"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_g1/body_stretch_1_004__A069.csv": {
+      "bytes": 306673,
+      "sha256": "82ef454c972cbe128a203258b212c6d75522c2efd47ed9eff030c6a09d73cae9"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_g1/dance_basic_chaines_180_R_001__A306.csv": {
+      "bytes": 204162,
+      "sha256": "79108e4b05f4e7eb9dc7d632122fad1e1cebdcfa0a9c815535d88720770f115e"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_g1/dance_hiphop_shuffle_square_R_fast_002__A318.csv": {
+      "bytes": 284042,
+      "sha256": "67c9806cd158127235ed34ff60a393a8b741d42410de3aaa607b01c85e0cd0f4"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_g1/high_jump_R_001__A277.csv": {
+      "bytes": 132775,
+      "sha256": "9cf30ae92b639257ed81bfe943a4c86d652ac11a3ec35a4519a0a22c03b1ce15"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_g1/item_pick_up_standing_R_001__A410.csv": {
+      "bytes": 175715,
+      "sha256": "9fb6b11b59997d8ce3c65df8ac5e9d165d1952af29419a81d4506b075bc60d34"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_g1/small_light_one_hand_pick_up_front_low_002__A507.csv": {
+      "bytes": 358993,
+      "sha256": "18b37366913ffab5facc931c3ea375ef8279d543c37a1fe24497961f00f2a0f2"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_g1/wave_R_001__A428.csv": {
+      "bytes": 217391,
+      "sha256": "65717417dffa583ba2efed7c01b6279f28e3a2eaf18877714cbc28d2f84f0fd9"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_h2/Neutral_throw_ball_001__A057.csv": {
+      "bytes": 151057,
+      "sha256": "f43008937101a3c5125e0c733a1f0869b763343562eed68d8e6b27d52eb4b592"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_h2/Neutral_walk_forward_002__A057.csv": {
+      "bytes": 471695,
+      "sha256": "abdb1099cb09f280b2acb3cf89ce87c7b794daad1b83cd83523c78ac6e1f59e3"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_h2/big_light_one_hand_pick_up_front_low_R_005__A508.csv": {
+      "bytes": 397681,
+      "sha256": "3e928f456848bfd114efaa7c1885c47124b731e03bbe70e00e12085bfdeeac61"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_h2/body_stretch_1_004__A069.csv": {
+      "bytes": 323908,
+      "sha256": "2e3ccef7ebce3d88a5c5352512246764e96931a7b08568b541d7860b45867f63"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_h2/dance_basic_chaines_180_R_001__A306.csv": {
+      "bytes": 214507,
+      "sha256": "6d11db900cdfafc4fc237e9beeb2577e97b13d1422ecd342a54ff4705476eafd"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_h2/dance_hiphop_shuffle_square_R_fast_002__A318.csv": {
+      "bytes": 298874,
+      "sha256": "42f7e0fb486744cda39b2cc3906b3d5c7c14f8417f8ccee4206800ed854f046c"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_h2/high_jump_R_001__A277.csv": {
+      "bytes": 139480,
+      "sha256": "09cec7f92c23b7c58309f721c08da5fd23f7667a6b484f97fca29752c832896f"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_h2/item_pick_up_standing_R_001__A410.csv": {
+      "bytes": 184660,
+      "sha256": "0977b96ef2e810ea6ce2ef09de3fed17f972fef944241dbd2bf740bfa1e55cb7"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_h2/small_light_one_hand_pick_up_front_low_002__A507.csv": {
+      "bytes": 379598,
+      "sha256": "1418c9c6b49be947fd9f25ce66c579fd25c61d3b6162c0626bd1f8e46f44b129"
+    },
+    "vendor/soma-retargeter/assets/motions/csv/unitree_h2/wave_R_001__A428.csv": {
+      "bytes": 229708,
+      "sha256": "587ee6b733207e2a40ecb4411b9087face1fac5d01dd0f182a157b4847a76257"
+    },
+    "vendor/soma-retargeter/assets/motions/optimizer/Relaxed_throw_ball_001__A057.bvh": {
+      "bytes": 132,
+      "sha256": "01f880dcd7e2fa61d8c684b17bf853d55c0517d7dbfe7f7cea9ed901603f8917"
+    },
+    "vendor/soma-retargeter/assets/motions/optimizer/big_light_one_hand_pick_up_front_low_R_005__A508.bvh": {
+      "bytes": 132,
+      "sha256": "6fbf17820dd516c9d36f0bb60cee02181032feab6b594e51f3aa1b983d0a7158"
+    },
+    "vendor/soma-retargeter/assets/motions/optimizer/body_stretch_3_003__A037.bvh": {
+      "bytes": 132,
+      "sha256": "4da469df21cc3fbe03ae2a564a9e6526507b643db4fd6df83a85ec946dd0db5a"
+    },
+    "vendor/soma-retargeter/assets/motions/optimizer/bump_into_small_obstacle_kick_walk_look_back_180_R_003__A461.bvh": {
+      "bytes": 132,
+      "sha256": "58df9d6cf6cd130fef5a79f5d8f1d84bcc36bdb285add37989a0862e64687bee"
+    },
+    "vendor/soma-retargeter/assets/motions/optimizer/dance_basic_chaines_180_R_001__A306.bvh": {
+      "bytes": 132,
+      "sha256": "031c24b21ff1a5c42d674ea369d58a56578e7be6373b520357c6f008bafd6169"
+    },
+    "vendor/soma-retargeter/assets/motions/optimizer/dance_basic_slide_270_R_loop_fast_001__A323.bvh": {
+      "bytes": 132,
+      "sha256": "31e7423ca4ab1630a340811134a17742bc77e40e4a9d850f82a2c64ef0ee2e96"
+    },
+    "vendor/soma-retargeter/assets/motions/optimizer/dance_retro_swing_step_variation_R_fast_001__A312.bvh": {
+      "bytes": 132,
+      "sha256": "6ecb84a2c99b0f57e11554a933918a9317e8c3419d8d6cbdc7015de4bb2652d5"
+    },
+    "vendor/soma-retargeter/assets/motions/optimizer/dance_retro_up_down_step_R_004__A315.bvh": {
+      "bytes": 132,
+      "sha256": "0e0e152e113ba6ae577b5c377dc3f4fbc24b899b4898c816b61005a9cf063fc1"
+    },
+    "vendor/soma-retargeter/assets/motions/optimizer/dance_vouge_papper_rain_fly_180_R_002__A320.bvh": {
+      "bytes": 132,
+      "sha256": "c42c65a2750c43ba495c7c989bc34b436f40685c71a00748567f8d7b60ac4411"
+    },
+    "vendor/soma-retargeter/assets/motions/optimizer/high_jump_full_turn_R_opt_1_001__A479.bvh": {
+      "bytes": 131,
+      "sha256": "cf11f028d95dd83bd0d7b6857f718d2f5116212b2acca3022221f704ff58159b"
+    },
+    "vendor/soma-retargeter/assets/motions/optimizer/ib_combat_turn_jog_start_360_R_001__A437.bvh": {
+      "bytes": 132,
+      "sha256": "6ae2a71032a85f443c0afe4b3eb3f66b123179c650da5238e89ed10f1f9fbd9c"
+    },
+    "vendor/soma-retargeter/assets/motions/optimizer/pickaxe_digging_wall_R_001__A356.bvh": {
+      "bytes": 132,
+      "sha256": "2188fe29f04bd939e36434ab76fd1c7917f8cf0f9ead3022a61c68bfde992eb4"
+    },
+    "vendor/soma-retargeter/assets/motions/optimizer/sledgehammering_wall_from_side_R_001__A357.bvh": {
+      "bytes": 132,
+      "sha256": "660a844584de9f060fb5695a98496b9e9b762ba2c84a01f901f9bf5c22e50b60"
+    },
+    "vendor/soma-retargeter/assets/motions/optimizer/walk_big_dog_ff_225_start_R_001__A495_M.bvh": {
+      "bytes": 132,
+      "sha256": "287330d84e6467abe5b825fd389977b8f350e74caa8168d896cc711fac11dd86"
+    },
+    "vendor/soma-retargeter/assets/motions/optimizer/walk_forward_exaggerated_impro_003__A001.bvh": {
+      "bytes": 132,
+      "sha256": "fd5df25770849d920126b198e38d0f9e0e8ef861a1d501bbeeb6b5b75a2ea770"
+    },
+    "vendor/soma-retargeter/documentation/batch-retargeting.md": {
+      "bytes": 5916,
+      "sha256": "4c9dc5f4c25c8ff4ab4440d967aaeb87bc1c6c97fa4bc9bc5a2fd6ca8f88566d"
+    },
+    "vendor/soma-retargeter/documentation/code-overview.md": {
+      "bytes": 6719,
+      "sha256": "d7f49cb2b500cfa33c86e207d66bcdf3036a8e17fa5949c27dc48d6b14488303"
+    },
+    "vendor/soma-retargeter/documentation/compare-and-tune.md": {
+      "bytes": 5850,
+      "sha256": "290a8f1c245a8c49a8fce9c0435487b876f59ce90ed2028151b7f7be1dce1db9"
+    },
+    "vendor/soma-retargeter/documentation/first-retarget.md": {
+      "bytes": 8882,
+      "sha256": "9868104312cb33fa19fd4eb1a1123f9b559b408cc6c8a1a8f68429a72eb9fbbc"
+    },
+    "vendor/soma-retargeter/documentation/foot-contact.md": {
+      "bytes": 5686,
+      "sha256": "b0db57b4c1aa5aa88a5e7d2e88ede160769f0248e9e308a7d8c45d6c421f3524"
+    },
+    "vendor/soma-retargeter/documentation/ik-weight-optimizer.md": {
+      "bytes": 14611,
+      "sha256": "2ad09bc45b4df16f101319c34d23270f555d56c7f3aca34960e62b5f9af5300b"
+    },
+    "vendor/soma-retargeter/documentation/images/banner_allrobots.gif": {
+      "bytes": 132,
+      "sha256": "def7f8f99bd61d09033bcfff54d935f62983ae1ea713119b51ec11399487644f"
+    },
+    "vendor/soma-retargeter/documentation/images/converter-bvh-load.png": {
+      "bytes": 129,
+      "sha256": "e567b146fd715a7566a954f5ce564fa5bbb9f818a8a2126dbf937d09d1a84ee6"
+    },
+    "vendor/soma-retargeter/documentation/images/converter-bvh-playback.png": {
+      "bytes": 131,
+      "sha256": "82285923f66d02707c9c89d4ceecc09afa6f446ad46d30be032cc94097a8d446"
+    },
+    "vendor/soma-retargeter/documentation/images/converter-bvh-retargeted.png": {
+      "bytes": 131,
+      "sha256": "064822e5d4ac42c5455bc9a562ade14ef90f327495f8ae79880662684ee4b1dc"
+    },
+    "vendor/soma-retargeter/documentation/images/converter-csv-load-button.png": {
+      "bytes": 129,
+      "sha256": "3af95e84da60e263731d82edc40fa9e91f6a58d16bd4a9e82aa1e215c92d5a5d"
+    },
+    "vendor/soma-retargeter/documentation/images/converter-playback-controls.png": {
+      "bytes": 129,
+      "sha256": "c20ae017540b24ac24056e7fceba642625796ff44100df384843dbe82346e7c9"
+    },
+    "vendor/soma-retargeter/documentation/images/converter-retarget-button.png": {
+      "bytes": 129,
+      "sha256": "728a6b7840e306091bda2baf423bbd795b0901a0d4c3814e685bbd5997350a68"
+    },
+    "vendor/soma-retargeter/documentation/images/converter-save-csv.png": {
+      "bytes": 129,
+      "sha256": "6ed19302c9fefa132641e3310f173e4d9a5c6665b0829d292edaca462e133109"
+    },
+    "vendor/soma-retargeter/documentation/images/converter-unitree-h2.png": {
+      "bytes": 131,
+      "sha256": "6f393be10945dbb438b716e3b65c4261b29a78d5902fc164953585a9d54467a0"
+    },
+    "vendor/soma-retargeter/documentation/images/converter-viewer-opened.png": {
+      "bytes": 131,
+      "sha256": "2c64dc239b7aaab00548e2369c0f2c5a995bd6481811288ae8bb41ce195ba858"
+    },
+    "vendor/soma-retargeter/documentation/images/converter-visibility-options.png": {
+      "bytes": 129,
+      "sha256": "08e5bc325c6b6491c56dcb486fd79c647526e18e1b158a8668eedc60b361b499"
+    },
+    "vendor/soma-retargeter/documentation/images/ik-optimizer-dashboard-example.png": {
+      "bytes": 131,
+      "sha256": "72b51fc632ab255833fa4bf2be69e38e134cd5d30ac950d11581ec88de6a9a08"
+    },
+    "vendor/soma-retargeter/documentation/images/interactive-viewer.png": {
+      "bytes": 131,
+      "sha256": "82112b15d3ba151a0d22f4ef6aa9a8e3e82f8881fa31ed36f9f94cc91a055d6c"
+    },
+    "vendor/soma-retargeter/documentation/images/retargeting-pipeline.png": {
+      "bytes": 130,
+      "sha256": "57f009ff72bb5e4df9ab3cde6081fd8f0ae2f6f2d254dd8972ab8ba0b298b4d6"
+    },
+    "vendor/soma-retargeter/documentation/images/robot-configurator-add-robot.png": {
+      "bytes": 129,
+      "sha256": "123704d809eb4e725e889931bc0333e93507490a63f61a7e2898d699400091aa"
+    },
+    "vendor/soma-retargeter/documentation/images/robot-configurator-add-smoothfilter.png": {
+      "bytes": 129,
+      "sha256": "640eb19c335a4986f8e1a9bc3661ab965432f05f3ff5ccbc8a490a4830f4ddfd"
+    },
+    "vendor/soma-retargeter/documentation/images/robot-configurator-blend.gif": {
+      "bytes": 130,
+      "sha256": "4ab448b3a46e2f8f93a887f7dd68e31254ec8f164c42ac67e81850bfed117b09"
+    },
+    "vendor/soma-retargeter/documentation/images/robot-configurator-extreme-scale.png": {
+      "bytes": 131,
+      "sha256": "e3b86633b47dbf735fb1cffa83f6d08ba1af7ee4e2698bfccbeef9b8c16c4518"
+    },
+    "vendor/soma-retargeter/documentation/images/robot-configurator-h1-registered.png": {
+      "bytes": 131,
+      "sha256": "504a0b7330e5cb4f6dcdea90681ff371defd328a10d51c5f44d0bbff0a759778"
+    },
+    "vendor/soma-retargeter/documentation/images/robot-configurator-link-highlight-elbow.png": {
+      "bytes": 131,
+      "sha256": "bb8b955464f96f752bdaa713c0bd1e2571488e47fbf61128ad592938df2cb1e5"
+    },
+    "vendor/soma-retargeter/documentation/images/robot-configurator-manual-edit.png": {
+      "bytes": 129,
+      "sha256": "ef968c5d8e07e8569f07c394d4f0c1c3388279696822e2c792edd7f3307cdc1a"
+    },
+    "vendor/soma-retargeter/documentation/images/robot-configurator-mapping-tab.png": {
+      "bytes": 129,
+      "sha256": "3b95f7b2cc0b157ec95d5dc4e173bb4e488e88f9099cbcb7575949ee1856a3eb"
+    },
+    "vendor/soma-retargeter/documentation/images/robot-configurator-scale-done.png": {
+      "bytes": 129,
+      "sha256": "324c186d415e1cba685101f46b1566541f6382d22fbfca855854923a1cfa6c17"
+    },
+    "vendor/soma-retargeter/documentation/images/robot-configurator-scale-to-boundingbox.png": {
+      "bytes": 129,
+      "sha256": "14b4cf4d771ddb6aba2a7706242e6302bd59bf9ef358edbf52a78c2437dea98d"
+    },
+    "vendor/soma-retargeter/documentation/images/robot-configurator-smoothfilter-values.png": {
+      "bytes": 129,
+      "sha256": "3078a14f7aab0dfb092494454a55c69dcb87b322fa6cccd2ae6616bba5cd18e7"
+    },
+    "vendor/soma-retargeter/documentation/images/robot-configurator-soma-mesh-display-scale.png": {
+      "bytes": 131,
+      "sha256": "92770d0d40dfbf3c09825ba6504ff4d1597ef252b22d8e23ca38ec6a0a805241"
+    },
+    "vendor/soma-retargeter/documentation/images/robot-configurator-transformgizmo.png": {
+      "bytes": 130,
+      "sha256": "c39accbc3190b1482dd64f72743885143392aa0afa4e81255f279dc3c87e7726"
+    },
+    "vendor/soma-retargeter/documentation/images/robot-configurator-visibiliy.png": {
+      "bytes": 129,
+      "sha256": "e11a1d7321c922abfce933f9a4b8df6b377fb238c4fb84da68676ab093535524"
+    },
+    "vendor/soma-retargeter/documentation/images/robot-configurator-zeropose-buttons.png": {
+      "bytes": 129,
+      "sha256": "7371a03084474a255f209898152e82170e58a04e2ae3e2f31f29b700b538f3d4"
+    },
+    "vendor/soma-retargeter/documentation/images/robot-configurator-zeropose-tab.png": {
+      "bytes": 129,
+      "sha256": "46af99c748c32619dececd44e084167f1a53bfef25a79e8ed9a11c84b85dbd84"
+    },
+    "vendor/soma-retargeter/documentation/images/robot-configurator.png": {
+      "bytes": 131,
+      "sha256": "c9830d17e779ed4dee41de3605e392f7852d4e379d6393c9d8a02d91e7d26b94"
+    },
+    "vendor/soma-retargeter/documentation/images/scene-options-loadBVH.png": {
+      "bytes": 129,
+      "sha256": "6dd588cb8f63b9aed01406d49e9698b4629637ff91dc8b08f9302c836e7ce117"
+    },
+    "vendor/soma-retargeter/documentation/images/smooth-joint-limit-moving-limits.gif": {
+      "bytes": 132,
+      "sha256": "d0aa9311e2cb94316e660c7705362cc7d7b88631c04f8d0499b954e81ae0618c"
+    },
+    "vendor/soma-retargeter/documentation/images/viewer-BVH-loaded.png": {
+      "bytes": 131,
+      "sha256": "ba81ee8596d0cfe5e8b1e680113a4fd6919bb54963acad3daf1af223a5513228"
+    },
+    "vendor/soma-retargeter/documentation/images/viewer-csv-loaded.png": {
+      "bytes": 130,
+      "sha256": "44b999e5c6587fbf022972342a63b118f6b9e7c263d5984dfaf84a9164db7fd6"
+    },
+    "vendor/soma-retargeter/documentation/images/viewer-load-csv.png": {
+      "bytes": 128,
+      "sha256": "569f9d091fcd6367735fb7ea0de2198c837fe24ac1ceca4909449c4f7807d16b"
+    },
+    "vendor/soma-retargeter/documentation/images/viewer-retarget-button.png": {
+      "bytes": 128,
+      "sha256": "29387a4ed03adece03ce3d7dfd802e01d43d1af08b20ef7b7a38c1ef7072b786"
+    },
+    "vendor/soma-retargeter/documentation/images/viewer-retargeted.png": {
+      "bytes": 131,
+      "sha256": "49e37dfca1d872191b9a1af24add22a68884a0edb138e8523b5ed528f71b4459"
+    },
+    "vendor/soma-retargeter/documentation/images/viewer-robot-options-h1.png": {
+      "bytes": 129,
+      "sha256": "33f8ea71c16fa2d57496dfb9da6e1437174f1d9707b106d9d5c72345dc4cc93d"
+    },
+    "vendor/soma-retargeter/documentation/images/viewer-visibility.png": {
+      "bytes": 129,
+      "sha256": "b2a8004136582b9d3159b4e32e9107f58d191af91b565ec0854e73d6d58c4093"
+    },
+    "vendor/soma-retargeter/documentation/images/workflow-overview.png": {
+      "bytes": 130,
+      "sha256": "f2e75227fbb402ff6d63fd705d4cf952e89739be5c87f5a0398894f9a77d2f06"
+    },
+    "vendor/soma-retargeter/documentation/installation.md": {
+      "bytes": 8185,
+      "sha256": "660704df1f0bdfbec2a687f61c8675e43ff90180432c071b6fb2f98e4bfea195"
+    },
+    "vendor/soma-retargeter/documentation/interactive-retargeting.md": {
+      "bytes": 6782,
+      "sha256": "43eb8dd6733faff89ba5da4d2907b8464bbca50495512b6570c88ab4b4f50667"
+    },
+    "vendor/soma-retargeter/documentation/robot-configuration-reference.md": {
+      "bytes": 28155,
+      "sha256": "12ebe8765db6395d5841466fb1bea8145afb7f9d446cb7da1766af2147d4292c"
+    },
+    "vendor/soma-retargeter/documentation/robot-configurator.md": {
+      "bytes": 20255,
+      "sha256": "3d2266b77d8b8402be6fba1cea78a34ef478b7cd5fbb7b0be2e7f6bb4db872f0"
+    },
+    "vendor/soma-retargeter/documentation/troubleshooting.md": {
+      "bytes": 8936,
+      "sha256": "e092eeefea660b18624e1b160279feea357817d368626826e47fde20b8cf5f72"
+    },
+    "vendor/soma-retargeter/licenses/agibot-LICENSE.txt": {
+      "bytes": 6752,
+      "sha256": "d5777bea50dc2cd111845d8a9c51ab990d188ce343b843e5ad3e653b5fa8fdab"
+    },
+    "vendor/soma-retargeter/licenses/booster-LICENSE.txt": {
+      "bytes": 1502,
+      "sha256": "056db8cc7dcb21feae042d97185d4689c21bb1ba7fe59cefdc7ef5917c0ea77f"
+    },
+    "vendor/soma-retargeter/licenses/defusedxml-LICENSE.txt": {
+      "bytes": 2409,
+      "sha256": "b80ce9da8c42a1f91079627fbbe2bf27210ae108a0ffe5f077d5b08e076c24c8"
+    },
+    "vendor/soma-retargeter/licenses/imgui_bundle-LICENSE.txt": {
+      "bytes": 1084,
+      "sha256": "3569e9c5d11fc9d0576df840611cb51cff14dd3ff222054656d18f478e24c1ca"
+    },
+    "vendor/soma-retargeter/licenses/newton-LICENSE.txt": {
+      "bytes": 10172,
+      "sha256": "59899c6091b540582ed617e8eeaac4919dc985ccfc35459ee9752b699be5205b"
+    },
+    "vendor/soma-retargeter/licenses/numpy-LICENSE.txt": {
+      "bytes": 1542,
+      "sha256": "97e5a9e306ee7a866919dfe20c07b23fc021369913241ec3b8708e3bcb2d7fc3"
+    },
+    "vendor/soma-retargeter/licenses/pycollada-LICENSE.txt": {
+      "bytes": 1627,
+      "sha256": "2d66c14cfc29bb1f6be0969c70c8328fca6961f83e9e05534a42dff0177bbf9e"
+    },
+    "vendor/soma-retargeter/licenses/pyglet-LICENSE.txt": {
+      "bytes": 1545,
+      "sha256": "05a1ea12cf272fd40eb7f67d122f3fb9c814ca2305a35309d9951c6856629d7d"
+    },
+    "vendor/soma-retargeter/licenses/scipy-LICENSE.txt": {
+      "bytes": 1530,
+      "sha256": "82c16efd3c8cdc70b0ee7f6f2376346d1ceeff3f44b8a8440e17ec0dbddf4a5d"
+    },
+    "vendor/soma-retargeter/licenses/tqdm-LICENSE.txt": {
+      "bytes": 1984,
+      "sha256": "c56d57b2d50f4786412277199993d1f96a5f53d69a29aaf3bc4b8345e1dfc5a1"
+    },
+    "vendor/soma-retargeter/licenses/trimesh-LICENSE.txt": {
+      "bytes": 1089,
+      "sha256": "6ad8bbc9af4959338c0fa9590a1b54984a32b7e2b07dda11a9ed1f4fabbe850f"
+    },
+    "vendor/soma-retargeter/licenses/typing_extensions-LICENSE.txt": {
+      "bytes": 13935,
+      "sha256": "0e700f6605c5b82ecda8eba25e24577f7ea7a9842266777093f8756216cabe1e"
+    },
+    "vendor/soma-retargeter/licenses/unitree-LICENSE.txt": {
+      "bytes": 1558,
+      "sha256": "84aac59fd3246e3ddc49d1387644e8fcf43b0def4f0b9fe687f372e90446df2d"
+    },
+    "vendor/soma-retargeter/licenses/usd-core-LICENSE.txt": {
+      "bytes": 49826,
+      "sha256": "869654e0707b494aea5852324462203a649851d95c622c3c7cb42c0900343c58"
+    },
+    "vendor/soma-retargeter/licenses/warp-LICENSE.txt": {
+      "bytes": 10172,
+      "sha256": "59899c6091b540582ed617e8eeaac4919dc985ccfc35459ee9752b699be5205b"
+    },
+    "vendor/soma-retargeter/pyproject.toml": {
+      "bytes": 898,
+      "sha256": "e352c0061d8901d3a6b76c99e0096249c4353340599410b10ccebeaa4587821b"
+    },
+    "vendor/soma-retargeter/soma_retargeter/__init__.py": {
+      "bytes": 186,
+      "sha256": "8378f195c55e70c3ca32724fca02c2d821ec1cecba1f3324c1458e2c708a1a58"
+    },
+    "vendor/soma-retargeter/soma_retargeter/_version.py": {
+      "bytes": 160,
+      "sha256": "0fa56698f6ba92b9b67f4cd3ccaf5f0056bc6d060d3af20e47b9b1ba5788738b"
+    },
+    "vendor/soma-retargeter/soma_retargeter/animation/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "vendor/soma-retargeter/soma_retargeter/animation/animation_buffer.py": {
+      "bytes": 5908,
+      "sha256": "52b28290638c347bd126f4d715eaeae57e8f8e2b638d38e531e536dff6013378"
+    },
+    "vendor/soma-retargeter/soma_retargeter/animation/contact_detection.py": {
+      "bytes": 24639,
+      "sha256": "6b9ca6901e6b28e252b66394fc14f632f8ba4bb8fe9b84169be9e9c744ea17f9"
+    },
+    "vendor/soma-retargeter/soma_retargeter/animation/contact_phase.py": {
+      "bytes": 24463,
+      "sha256": "989edf40b6a7580bac3ac96154e4bcfc4a7995ad095c71ed91743ed72648099c"
+    },
+    "vendor/soma-retargeter/soma_retargeter/animation/ik.py": {
+      "bytes": 4960,
+      "sha256": "df373c7e55aaaafe662ae181010baca9822a4a749a44e1711ec1ea4ca33ff61f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/animation/mesh.py": {
+      "bytes": 4632,
+      "sha256": "25c64cf5eb31f062ef4cc6b8c4a2e724b90cc579c405d5bb4a067aaf4e6aa61e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/animation/skeleton.py": {
+      "bytes": 12147,
+      "sha256": "70088337648c3b39c72b9d71e9d0589dd46419507043c43f937b67008484b40a"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/configs/agibot-a3t3_post_processing_config.json": {
+      "bytes": 1778,
+      "sha256": "15ef1885e4877aa81d45ea6499444132ba8d3230742054e29596a6babe6f1b1f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/configs/soma_to_agibot-a3t3_retargeter_config.json": {
+      "bytes": 3760,
+      "sha256": "6f15c7b0caca8b6786a5fcab74fe8ab825048cfb9bde007bc97bec45e4f3f1be"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/configs/soma_to_agibot-a3t3_scaler_config.json": {
+      "bytes": 4586,
+      "sha256": "36cb6a3d842a000c79af801d483b95c539ac1d81d4faa82d67c6c75605aadc38"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/agibot-a3t3.urdf": {
+      "bytes": 130,
+      "sha256": "ca83e83cfcc98be07c08b87a6feff57ccc9e01f49fe9e917367e136a04bb827a"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/head_pitch_Link.STL": {
+      "bytes": 131,
+      "sha256": "b798ca46a594c7d5d5233161f3ec3c7c719df70836d8b9f8fd154ee6267625ae"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/head_yaw_Link.STL": {
+      "bytes": 131,
+      "sha256": "a7deba345cdff681731d208fa2888308b0a422c0a2f4427098b5e038ef1fc4aa"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/imu_in_pelvis_Link.STL": {
+      "bytes": 131,
+      "sha256": "5f2626d6ef3766cb24b3983efeb7bd2a0e02de704235b01ea05f02019479416f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/imu_in_torso_Link.STL": {
+      "bytes": 131,
+      "sha256": "8a115d803dc450dbb5d7caa56cda8f9ccef7abcf0ef9fb1038c520c18602b48f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/left_ankle_pitch_Link.STL": {
+      "bytes": 131,
+      "sha256": "4414ced7b97d6ff0fc7a868031eff27e640e0cba27c4e77538a1ba4826086453"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/left_ankle_roll_Link.STL": {
+      "bytes": 131,
+      "sha256": "2d736088e415c73a8ce1f7a76ee4beb05381e8525c0e8c7d44216262bc777ef9"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/left_elbow_Link.STL": {
+      "bytes": 131,
+      "sha256": "188df566d8d6224f5e6fb535c4b578cd7ac7cf3827fc83182eb0e384b41ef3b1"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/left_hand_Link.STL": {
+      "bytes": 131,
+      "sha256": "e474a42f7cff26ff6e4675d27549192591b9ab6efba2106ca94492fe5e474428"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/left_hip_pitch_Link.STL": {
+      "bytes": 131,
+      "sha256": "e8a4270bc207162fe8afb047a28f18740f610a43d2a8c9cddb76b46700c48f6b"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/left_hip_roll_Link.STL": {
+      "bytes": 131,
+      "sha256": "cb1f75a4a07af4a1d78c3333aca402258a0812d0aef84e8b9facf82518259b43"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/left_hip_yaw_Link.STL": {
+      "bytes": 131,
+      "sha256": "fe37ee0bc2edf9670ca73a3523eae0ce357b5ffe45dd0c44905ebb43e5543b03"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/left_knee_Link.STL": {
+      "bytes": 131,
+      "sha256": "6bfad0dffd1b6816e7f6a4fe9e2d362a72a1e71727ecf93e2e316023a607fc60"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/left_knee_shell_Link.STL": {
+      "bytes": 130,
+      "sha256": "a17f31b84134303bfdd60c70a11e7cc38fe9506bab9b0767d43aa3cbfbb4190c"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/left_shoulder_pitch_Link.STL": {
+      "bytes": 131,
+      "sha256": "842e7f78a9ff6f2a4dcf0e5610ba7fe6047f7047ddd7de3ff92a77479a38ffa1"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/left_shoulder_roll_Link.STL": {
+      "bytes": 131,
+      "sha256": "7bda3e0a22a286317f13556c925ba4d67da35ac4e641ee83d02886282cf1d0ed"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/left_shoulder_yaw_Link.STL": {
+      "bytes": 131,
+      "sha256": "6b28ae64cd0882e993b4bae9e9846a47baf96801fa97a781abde7c7596e906ee"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/left_wrist_pitch_Link.STL": {
+      "bytes": 131,
+      "sha256": "89d60d799f2d21f91fa506e40de57f92fc7ecb9c8adaa4a0a16a323056d9ab17"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/left_wrist_roll_Link.STL": {
+      "bytes": 131,
+      "sha256": "d99ec60565018bde042890539c97f2e9ebb2d199f72ead6b65df971ed9193083"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/left_wrist_yaw_Link.STL": {
+      "bytes": 131,
+      "sha256": "c03d3a0e57d1a17ad6af4b98ca43b275700ca8384b48f386bdeb9e0d9b23c13a"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/pelvis_link.STL": {
+      "bytes": 131,
+      "sha256": "534236da6228a439591a34491bbf7f433b34e3dcac04c6413c1f32fcf4bcf618"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/right_ankle_pitch_Link.STL": {
+      "bytes": 131,
+      "sha256": "c20b6fd31a95c1258ec38171b08fe768796ff28a2c47c112aac5d347355e2536"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/right_ankle_roll_Link.STL": {
+      "bytes": 131,
+      "sha256": "e50f1a2e640f9e16eef7b8ad3bf3ffaaaa7973a5730e1e153fce4968dd8ee6c7"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/right_elbow_Link.STL": {
+      "bytes": 131,
+      "sha256": "958f5760bef2653168143cb46443d498ed9091679cf458677951d2f08654e64c"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/right_hand_Link.STL": {
+      "bytes": 131,
+      "sha256": "98211cb63ce3dc2b0b632d41e48699f10c9ee8136d225bf516784ade1b9a83d0"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/right_hip_pitch_Link.STL": {
+      "bytes": 131,
+      "sha256": "c5821714ee2e4a52df6bcbda27586ca311ee80f5430bc22b7f6cdf82911570d1"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/right_hip_roll_Link.STL": {
+      "bytes": 131,
+      "sha256": "29afa7e11ad3621c298a2762405fe4f3b87f5973b59510d445dcebe5b0fae08b"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/right_hip_yaw_Link.STL": {
+      "bytes": 131,
+      "sha256": "ae3ae8304938110b79b6658afa2d2a6fe0d141ca2d2be397e893456b3617dd78"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/right_knee_Link.STL": {
+      "bytes": 131,
+      "sha256": "0cf35822018b887d2144a472dbea2715ae42a44fddcb216421fb184954608fe2"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/right_knee_shell_Link.STL": {
+      "bytes": 130,
+      "sha256": "5ce55e59a10a3424aab1e42a0d57d44a182395bf9c70172b47651da01e249638"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/right_shoulder_pitch_Link.STL": {
+      "bytes": 131,
+      "sha256": "3d63e0645e6ec8b98efb758f86386cbea392578f2f42189ede4684ed4568c7bb"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/right_shoulder_roll_Link.STL": {
+      "bytes": 131,
+      "sha256": "3b3ba00163267dc0d086bd90676a06a9f17055e94d0702d2fcb2d524c3aa4084"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/right_shoulder_yaw_Link.STL": {
+      "bytes": 131,
+      "sha256": "b2d4ba57a35e7728cb349be24d2a55244ff34fb3386e49d63a9cb6f67be5f711"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/right_wrist_pitch_Link.STL": {
+      "bytes": 131,
+      "sha256": "2c85d827b17f21062f09f16a287478aee619754ba1aeb69a5e4233231b2b8087"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/right_wrist_roll_Link.STL": {
+      "bytes": 131,
+      "sha256": "5799c321e89c3e58cf5af04d1c1dcf2d395c0f9842ecad6287fb1884bed52a91"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/right_wrist_yaw_Link.STL": {
+      "bytes": 131,
+      "sha256": "6fe6b4d1a8475b599d58efdfd870301bf5f1491de62f28519bc1120ef780a709"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/std_head_stereo_camera_Link.STL": {
+      "bytes": 132,
+      "sha256": "2bd75c64b0885e3c8612229563f6de76402478d404b7223fd10dea50950ed35d"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/torso_Link.STL": {
+      "bytes": 131,
+      "sha256": "6d9f4451a00e1963499c9f76fed07681b138125528c34786b070ed2458b25e24"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/torso_shell_Link.STL": {
+      "bytes": 131,
+      "sha256": "4bf56e4fe8110f8d413f819436321b68901097b8ce276c583745c235345bfcda"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/waist_roll_Link.STL": {
+      "bytes": 132,
+      "sha256": "5e783fe9033c78e51eb0d2a11a5cd451a6e37d91f7c1b723a931999125540afb"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/desc/meshes/waist_yaw_Link.STL": {
+      "bytes": 132,
+      "sha256": "785caacf52fed03a8ffdb695a02f7767c01e96cfcb4c1b5118098df7bfc17047"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/a3/manifest.json": {
+      "bytes": 198,
+      "sha256": "c12fca37c59a18888b06d11ce2c95eaee79b0405e5703d5e316103d074f4de55"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/configs/agibot_x2ultra_post_processing_config.json": {
+      "bytes": 1771,
+      "sha256": "6c83581f8b2cab34bc93d443d31ad5d62c8821080e05bb97ef5b188a6335c457"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/configs/soma_to_agibot_x2ultra_retargeter_config.json": {
+      "bytes": 3782,
+      "sha256": "318bc06d34b18644f08e01c1f02e311f1d217f8a170e8634d80b7fd481b04bd8"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/configs/soma_to_agibot_x2ultra_scaler_config.json": {
+      "bytes": 4702,
+      "sha256": "f05650146ca779026db37079625e0a65539b04c56ef046ff2238dd2678a8561f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/agibot_x2ultra.urdf": {
+      "bytes": 130,
+      "sha256": "cd67b22a25f98ee258125d6296384a66541abc71fcfa6315f5c0527708bea50b"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/agibot.stl": {
+      "bytes": 131,
+      "sha256": "4a4254c0d653c909bc146d57bbb75bba5814178b190d10166c4eb94fb4a0938c"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/head_pitch_link.stl": {
+      "bytes": 132,
+      "sha256": "cdbbb2405bf9f807d4d4400b3ab915087f435f3dd941c5a852c02c10bf94b3f5"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/head_pitch_link_1.stl": {
+      "bytes": 132,
+      "sha256": "cdbbb2405bf9f807d4d4400b3ab915087f435f3dd941c5a852c02c10bf94b3f5"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/head_yaw_link.stl": {
+      "bytes": 132,
+      "sha256": "db02066526f8e1aed26ff3a8a34b1ac5378d2354cca1d2c763a45e3f08778b67"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/head_yaw_link_1.stl": {
+      "bytes": 132,
+      "sha256": "db02066526f8e1aed26ff3a8a34b1ac5378d2354cca1d2c763a45e3f08778b67"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/imu_in_pelvis_link.stl": {
+      "bytes": 132,
+      "sha256": "49287a21e9b796a257930b7faa5b8fe19bfe883b1c161da6931d1702ad2d13f4"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/imu_in_torso_link.stl": {
+      "bytes": 132,
+      "sha256": "ef21d5293c44a7d2af313973d052fcf7e2aaaad18ef6a06e3f643862970d503e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_ankle_pitch_link.stl": {
+      "bytes": 131,
+      "sha256": "ec8a7527a8c356fde30e447e02b53af29c55c2b8193608148d70db24ae7ebb5e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_ankle_pitch_link_1.stl": {
+      "bytes": 131,
+      "sha256": "ec8a7527a8c356fde30e447e02b53af29c55c2b8193608148d70db24ae7ebb5e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_ankle_roll_link.stl": {
+      "bytes": 132,
+      "sha256": "bd828e34d5f72ae4aa4d84c01e147151fafd5a02bb78f4c2061630206433fb48"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_ankle_roll_link_1.stl": {
+      "bytes": 132,
+      "sha256": "bd828e34d5f72ae4aa4d84c01e147151fafd5a02bb78f4c2061630206433fb48"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_elbow_link.stl": {
+      "bytes": 131,
+      "sha256": "98aac6eb4605c084c89dc451a9991452f3a53e505722bcaee2751c749db0f551"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_elbow_link_1.stl": {
+      "bytes": 131,
+      "sha256": "98aac6eb4605c084c89dc451a9991452f3a53e505722bcaee2751c749db0f551"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_hip_pitch_link.stl": {
+      "bytes": 132,
+      "sha256": "a46d5131bb5343a526ef9eaf953e2f9bec3c7822b82d93f8e42ae7a62836e0e4"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_hip_pitch_link_1.stl": {
+      "bytes": 132,
+      "sha256": "a46d5131bb5343a526ef9eaf953e2f9bec3c7822b82d93f8e42ae7a62836e0e4"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_hip_roll_link.stl": {
+      "bytes": 132,
+      "sha256": "e4e55b53fd24965271f22cf5b342617433b1949376ed0983215e00570eb78e9d"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_hip_roll_link_1.stl": {
+      "bytes": 132,
+      "sha256": "e4e55b53fd24965271f22cf5b342617433b1949376ed0983215e00570eb78e9d"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_hip_yaw_link.stl": {
+      "bytes": 132,
+      "sha256": "2f6ae53a0a408d15ea49f9649edc0e71e2887be3930fac483253574f3ff07109"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_hip_yaw_link_1.stl": {
+      "bytes": 132,
+      "sha256": "2f6ae53a0a408d15ea49f9649edc0e71e2887be3930fac483253574f3ff07109"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_knee_link.stl": {
+      "bytes": 132,
+      "sha256": "5a06be421dfba96f96715b74b5878b5bcf80cf2d287f47adf5e747a133e82a83"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_knee_link_1.stl": {
+      "bytes": 132,
+      "sha256": "5a06be421dfba96f96715b74b5878b5bcf80cf2d287f47adf5e747a133e82a83"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_shoulder_pitch_link.stl": {
+      "bytes": 131,
+      "sha256": "9c2998ab5ad281462d84e4e7f2de5e49284733bd281f0b2dcbf552a471578fa2"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_shoulder_pitch_link_1.stl": {
+      "bytes": 131,
+      "sha256": "9c2998ab5ad281462d84e4e7f2de5e49284733bd281f0b2dcbf552a471578fa2"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_shoulder_roll_link.stl": {
+      "bytes": 132,
+      "sha256": "efaca51d0cada42c80711d8175da4b6a484fc68e100bf7a8e00bc0383e15fd05"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_shoulder_roll_link_1.stl": {
+      "bytes": 132,
+      "sha256": "efaca51d0cada42c80711d8175da4b6a484fc68e100bf7a8e00bc0383e15fd05"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_shoulder_yaw_link.stl": {
+      "bytes": 132,
+      "sha256": "cfb3e78c134e4e50a0834af234233f65a48f6cee664248090209b3aa51182b00"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_shoulder_yaw_link_1.stl": {
+      "bytes": 132,
+      "sha256": "cfb3e78c134e4e50a0834af234233f65a48f6cee664248090209b3aa51182b00"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_wrist_pitch_link.stl": {
+      "bytes": 131,
+      "sha256": "d3cafa9247c77deee69a32d25b7fda774b213b082de86e28a4183bae679afeb2"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_wrist_pitch_link_1.stl": {
+      "bytes": 131,
+      "sha256": "d3cafa9247c77deee69a32d25b7fda774b213b082de86e28a4183bae679afeb2"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_wrist_roll_link.stl": {
+      "bytes": 132,
+      "sha256": "52dea8a0c51336ec91d47fe20a38cee84283def1f9405576a0aa96731efbd5f5"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_wrist_roll_link_1.stl": {
+      "bytes": 132,
+      "sha256": "52dea8a0c51336ec91d47fe20a38cee84283def1f9405576a0aa96731efbd5f5"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_wrist_yaw_link.stl": {
+      "bytes": 132,
+      "sha256": "a6fdf879c8720dc97dfc244541bbd7b56a605e7c6cbefe49b47eccdcc22f2b77"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/left_wrist_yaw_link_1.stl": {
+      "bytes": 132,
+      "sha256": "a6fdf879c8720dc97dfc244541bbd7b56a605e7c6cbefe49b47eccdcc22f2b77"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/lidar_chest_front_link.stl": {
+      "bytes": 132,
+      "sha256": "29a8f5360ebcd320ac616df11e93f153e16df1988d684b3baf6b5582f2fa4869"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/pelvis.stl": {
+      "bytes": 132,
+      "sha256": "3b5edd2afd28f4545fa9a4755d1f250e4dc481ce92c972c28c7a8a671c61caec"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/pelvis_1.stl": {
+      "bytes": 132,
+      "sha256": "3b5edd2afd28f4545fa9a4755d1f250e4dc481ce92c972c28c7a8a671c61caec"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/rgb_head_center_link.stl": {
+      "bytes": 132,
+      "sha256": "087a905fd4c4d48cf6ae58c2e82e9da93cdcb6b9c9f82a8996de3bee7b996f0c"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/rgb_head_rear_link.stl": {
+      "bytes": 131,
+      "sha256": "a812238e6a62e3bab15ab6f47c6234221c06bfd547cfc49a50dea1a4e2821d48"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/rgbd_head_front_link.stl": {
+      "bytes": 132,
+      "sha256": "167a1b856bc9d45008fa3f77c69be80bf2a1037136c75d541983cf8527cfd21f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_ankle_pitch_link.stl": {
+      "bytes": 131,
+      "sha256": "14e3e2f8ed1f8a1ce49a9f54d891e9eddcd9562b54617f8bcd1d23fc53354468"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_ankle_pitch_link_1.stl": {
+      "bytes": 131,
+      "sha256": "14e3e2f8ed1f8a1ce49a9f54d891e9eddcd9562b54617f8bcd1d23fc53354468"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_ankle_roll_link.stl": {
+      "bytes": 132,
+      "sha256": "ded8c3941b9111a5e7d1221ed21764aa51420d4e2437d155663dd11819e655ba"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_ankle_roll_link_1.stl": {
+      "bytes": 132,
+      "sha256": "ded8c3941b9111a5e7d1221ed21764aa51420d4e2437d155663dd11819e655ba"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_elbow_link.stl": {
+      "bytes": 131,
+      "sha256": "ffbdee7f91560d4341896acf2337f0e6d63e838ad604fd7d82609b1a622db539"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_elbow_link_1.stl": {
+      "bytes": 131,
+      "sha256": "ffbdee7f91560d4341896acf2337f0e6d63e838ad604fd7d82609b1a622db539"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_hip_pitch_link.stl": {
+      "bytes": 132,
+      "sha256": "e3f981d17b803fd6fbfb53a65981adbc1c33a5ffdd53d04da93e243d1a76172d"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_hip_pitch_link_1.stl": {
+      "bytes": 132,
+      "sha256": "e3f981d17b803fd6fbfb53a65981adbc1c33a5ffdd53d04da93e243d1a76172d"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_hip_roll_link.stl": {
+      "bytes": 132,
+      "sha256": "0c2725f63a8d0c9c78fefc280bd3279c390a458e8f804a3a5ec27262ca1d429e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_hip_roll_link_1.stl": {
+      "bytes": 132,
+      "sha256": "0c2725f63a8d0c9c78fefc280bd3279c390a458e8f804a3a5ec27262ca1d429e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_hip_yaw_link.stl": {
+      "bytes": 132,
+      "sha256": "67f9d08726b7fa9842f15a3cddac99d4f9d521c33c1bd85bd294530213965b5a"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_hip_yaw_link_1.stl": {
+      "bytes": 132,
+      "sha256": "67f9d08726b7fa9842f15a3cddac99d4f9d521c33c1bd85bd294530213965b5a"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_knee_link.stl": {
+      "bytes": 132,
+      "sha256": "30dc073d6e3fd13bc6798312c55176510575ef3420c5006fec04a5524a383cf5"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_knee_link_1.stl": {
+      "bytes": 132,
+      "sha256": "30dc073d6e3fd13bc6798312c55176510575ef3420c5006fec04a5524a383cf5"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_shoulder_pitch_link.stl": {
+      "bytes": 131,
+      "sha256": "c362706d460cad183a45190e3d32e6f74f5dc0ae0ca6817f8621be51135b6a89"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_shoulder_pitch_link_1.stl": {
+      "bytes": 131,
+      "sha256": "c362706d460cad183a45190e3d32e6f74f5dc0ae0ca6817f8621be51135b6a89"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_shoulder_roll_link.stl": {
+      "bytes": 132,
+      "sha256": "d293b37d6587c87c3a3548d490f8f3b861074f8c08d43755d79cd375151541bd"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_shoulder_roll_link_1.stl": {
+      "bytes": 132,
+      "sha256": "d293b37d6587c87c3a3548d490f8f3b861074f8c08d43755d79cd375151541bd"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_shoulder_yaw_link.stl": {
+      "bytes": 132,
+      "sha256": "44bddf2885c1c45efcbc8275a8ae2a9d4ace4a1c73c0dc652e462806f91f0192"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_shoulder_yaw_link_1.stl": {
+      "bytes": 132,
+      "sha256": "44bddf2885c1c45efcbc8275a8ae2a9d4ace4a1c73c0dc652e462806f91f0192"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_wrist_pitch_link.stl": {
+      "bytes": 131,
+      "sha256": "5f3467ff70c68d61dbc79e12ccc02bbcf173f4e3b5701b070cf78adcfab3dd3e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_wrist_pitch_link_1.stl": {
+      "bytes": 131,
+      "sha256": "5f3467ff70c68d61dbc79e12ccc02bbcf173f4e3b5701b070cf78adcfab3dd3e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_wrist_roll_link.stl": {
+      "bytes": 132,
+      "sha256": "fe57fe526a366f8553e456805a3c86090f410a12e88cda3c3243ac9bfebe1116"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_wrist_roll_link_1.stl": {
+      "bytes": 132,
+      "sha256": "fe57fe526a366f8553e456805a3c86090f410a12e88cda3c3243ac9bfebe1116"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_wrist_yaw_link.stl": {
+      "bytes": 132,
+      "sha256": "d5323e9e27a08f6254c4720e7f334e62b8645b665883a7959e9a9f30c2ba9943"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/right_wrist_yaw_link_1.stl": {
+      "bytes": 132,
+      "sha256": "d5323e9e27a08f6254c4720e7f334e62b8645b665883a7959e9a9f30c2ba9943"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/stereo_head_front_link.stl": {
+      "bytes": 132,
+      "sha256": "6eea547d1132cb252b8fa7c334b8cc42c13503436410b7f247d029eb37204a32"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/torso_link.stl": {
+      "bytes": 132,
+      "sha256": "bc5ef7f622e2f5c3ff70d8d14bde8ca1fa7dedc1eaab9b06d623d3f7507dade1"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/torso_link_1.stl": {
+      "bytes": 132,
+      "sha256": "bc5ef7f622e2f5c3ff70d8d14bde8ca1fa7dedc1eaab9b06d623d3f7507dade1"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/waist_pitch_link.stl": {
+      "bytes": 132,
+      "sha256": "51ee675ce60ce5674b354f2dfc75c7fb5cea8f181a38730f488727fb0fe35035"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/waist_pitch_link_1.stl": {
+      "bytes": 132,
+      "sha256": "51ee675ce60ce5674b354f2dfc75c7fb5cea8f181a38730f488727fb0fe35035"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/waist_yaw_link.stl": {
+      "bytes": 132,
+      "sha256": "6396536614f3b219bfab5e65a96dd8443666476fc697e45d89911afc18394f09"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/desc/meshes/waist_yaw_link_1.stl": {
+      "bytes": 132,
+      "sha256": "6396536614f3b219bfab5e65a96dd8443666476fc697e45d89911afc18394f09"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/agibot/x2/manifest.json": {
+      "bytes": 207,
+      "sha256": "c541eb392dae0695519c895ee6d82b47dc43f4d0975001e968c4e99169060708"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/configs/booster_t1_post_processing_config.json": {
+      "bytes": 1740,
+      "sha256": "ac795755c7c285bc81cb8c3e52f61169cf8c1b9539bbafe087222058a26f614c"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/configs/soma_to_booster_t1_retargeter_config.json": {
+      "bytes": 4517,
+      "sha256": "7f0e45d28052515125b2bc5db1d1bb6da64ffec28681b91ff2dbb881242b8892"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/configs/soma_to_booster_t1_scaler_config.json": {
+      "bytes": 4579,
+      "sha256": "d143ff1f3a6f141ac876cda0abbcfaa6ccc9fca03f6f4be7e8c7d4d8d829af58"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/T1_29dof.urdf": {
+      "bytes": 130,
+      "sha256": "f70b01ca709566d520c88f9bab1c1528914eb1be0659595d625f8e41fda00819"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/AL1.STL": {
+      "bytes": 131,
+      "sha256": "fe479a3418aa35dfc3c752ac643ff041d03a526657292d475eacb64a3e77bec7"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/AL2.STL": {
+      "bytes": 131,
+      "sha256": "0f65865ef6f4e5b1fec48f83276fff5e5618cfd5ac7486dd344c8d34393020ef"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/AL3.STL": {
+      "bytes": 131,
+      "sha256": "6a5ab7407f065877f468d93c6defb18f51b8eae8ce43b0c0027c6e381b8cb5d1"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/AL4.STL": {
+      "bytes": 131,
+      "sha256": "e6a44c4c94deaf9cb2a89deef60c96ec75d99bf9066a92851ede5ad31bb89025"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/AL5.STL": {
+      "bytes": 131,
+      "sha256": "d1f67460d5105a68af15872c5d4c8fe58002cb8f420e6e6e258bd67f4978b378"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/AL6.STL": {
+      "bytes": 131,
+      "sha256": "83c12a1e7b31677775089e44843b1c7931f72810cdf985c7121e1642d4040169"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/AL7.STL": {
+      "bytes": 131,
+      "sha256": "0a5d55d79facae52803501e88e3d72a3026544664ae7ba8cc51ef41b8ca77d93"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/AR1.STL": {
+      "bytes": 131,
+      "sha256": "02fadcee10a213e1e988e5a2e4e396fe4dc81fe9facb871b3bccd9d44396db6a"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/AR2.STL": {
+      "bytes": 131,
+      "sha256": "50b901ca112ef969336d7de3787501c05d1b55a04835c5daefa60e309a04b67c"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/AR3.STL": {
+      "bytes": 131,
+      "sha256": "a7a80b3e3857d8aaf994d23c126b0d9c24b214129001d85ec7e14a2e963896a4"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/AR4.STL": {
+      "bytes": 130,
+      "sha256": "6fe62ffcf812feac1a868a253c82a0ee5b3402f681016b04758dcdd33df05289"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/AR5.STL": {
+      "bytes": 130,
+      "sha256": "7797a56746b5cf7cfb97128331c40321f65c7afe5f1eb839425937c253896ab8"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/AR6.STL": {
+      "bytes": 130,
+      "sha256": "30c885ebe66344a0db54e61800e8c1f25f4c787c6dfdcaa855b64981e7238d85"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/AR7.STL": {
+      "bytes": 131,
+      "sha256": "e521e38bd9c9f4a32999d4e7a99db2d3041a77085caf84e21ed12e0aa0788275"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Ankle_Cross_Left.STL": {
+      "bytes": 130,
+      "sha256": "4b508056cb97ff23c1ec35e38eda2768710da993e195ceb1b9e120259ee511c7"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Ankle_Cross_Right.STL": {
+      "bytes": 130,
+      "sha256": "5d6e1b0cd1d1b02be40f10f5851e6c4fe3978dd65f86f6548d24121c3f4d0e19"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Crank_Down_Left.STL": {
+      "bytes": 131,
+      "sha256": "1e3abfb4fce97cd9bc7ab2dd9808c12cf9d5628a25a291069d4e8661f4716f88"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Crank_Down_Right.STL": {
+      "bytes": 131,
+      "sha256": "8e368cc5de71dbb37c0bb1bc13866561c3bf55014a06f5b8bbb6dc7dc86bb057"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Crank_Up_Left.STL": {
+      "bytes": 131,
+      "sha256": "c4539e9ca7317ac71cc0684ee8dacbd591a0cf3506dcfdab2e61c2f9934c52a6"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Crank_Up_Right.STL": {
+      "bytes": 131,
+      "sha256": "1a272cd64599705e44c3cc4c18f1d8f237148b2cfbb2690318ae9a0b99eb1f14"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Down_Left_XX_Ball.STL": {
+      "bytes": 131,
+      "sha256": "7d71cbcc185c603e5b3d91b1f46c993da14194d85c9b7d8d6312e6c47b2dd02a"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Down_Left_X_Ball.STL": {
+      "bytes": 131,
+      "sha256": "a5d40932535f50333bc908e2976f0ed2cdda2fbbc18068e28e6784fba5252cc1"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Down_Left_Y_Ball.STL": {
+      "bytes": 131,
+      "sha256": "a5d40932535f50333bc908e2976f0ed2cdda2fbbc18068e28e6784fba5252cc1"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Down_Right_XX_Ball.STL": {
+      "bytes": 131,
+      "sha256": "3f97ca96cde53055929a05c931bfca62d7fccefdc42692c23a0fe983c7a5f226"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Down_Right_X_Ball.STL": {
+      "bytes": 131,
+      "sha256": "197d7ec89edabaa85de18adf458fae84d38a491e7c1f20ecedb094c599c97a51"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Down_Right_Y_Ball.STL": {
+      "bytes": 131,
+      "sha256": "197d7ec89edabaa85de18adf458fae84d38a491e7c1f20ecedb094c599c97a51"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/H1.STL": {
+      "bytes": 131,
+      "sha256": "adead8aa4753e1cab93a3211f29fbcb22ba2e53abcea8bb12bcaa7cd5251c0bd"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/H2.STL": {
+      "bytes": 131,
+      "sha256": "82417084019ef7c47f8c8597d59a5a821a160f9ecce57cb9b40dc55ec5a80180"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Hip_Pitch_Left.STL": {
+      "bytes": 130,
+      "sha256": "78318d69adc964c294f63a43cccf939d6ce4bb310663c5a64f1a3e31dfb72234"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Hip_Pitch_Right.STL": {
+      "bytes": 130,
+      "sha256": "33ce86e3861b841bc3613e3219b4291319e347d33093c6c7c11641a0da4c3093"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Hip_Roll_Left.STL": {
+      "bytes": 130,
+      "sha256": "8812644be699d6a4927c88ec740bec4e427718a9b2b28cf9404e06452904549f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Hip_Roll_Right.STL": {
+      "bytes": 130,
+      "sha256": "0c7a048b5c38b617b4d9820131f3b530fed27dc106d5a78b63c4c6b12d274c89"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Hip_Yaw_Left.STL": {
+      "bytes": 131,
+      "sha256": "d5cf5853efd3a496cd8c8da6f53040cd58a62a6fe5843df953da8a2cba8e93fb"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Hip_Yaw_Right.STL": {
+      "bytes": 131,
+      "sha256": "f0eab5f180c41b4475178f12f5049f7c2e7a95fd305f3b4cc91d0c712d5b8d5a"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Link_Long_Left.STL": {
+      "bytes": 131,
+      "sha256": "1cbda7f063b0be02229da7112e841582d05fc2ccfaa91ab73b7da721e087cd3f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Link_Long_Right.STL": {
+      "bytes": 131,
+      "sha256": "a1b37b16580b583ec497286b53e4ef914d8271301eedb36446316c6a140502ab"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Link_Short_Left.STL": {
+      "bytes": 131,
+      "sha256": "9aadeed9941b167f60233552e3da0eb313e36476fd8f2b87a318b9d0ca935228"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Link_Short_Right.STL": {
+      "bytes": 131,
+      "sha256": "4fc77deac58923eecfa9e081e73808e642d2c4319f5200a7daba4e9cddcabe78"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Logo.STL": {
+      "bytes": 131,
+      "sha256": "4ff6f16dba61f09bbccf8e02f914bb9b428ba156c1279c77b0d27e211be4da8f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Shank_Left.STL": {
+      "bytes": 131,
+      "sha256": "65e042f2a89bcd3bc88c52e29db0aace50bed047f9f3f920456047a2c7f98d37"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Shank_Right.STL": {
+      "bytes": 131,
+      "sha256": "23bc0950f197d8b08308f7d72aea0ea107430beede60feae24d4768c42bb20bc"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Trunk.STL": {
+      "bytes": 131,
+      "sha256": "bcd202984a465c04d0347230cd23c140f1681187192abfaf4ac21c3152cf5266"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Up_Left_XX_Ball.STL": {
+      "bytes": 131,
+      "sha256": "2b78efbe39521a3acd098d9e25f2a94a827efd1a1613098564caa76a9f8175ba"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Up_Left_X_Ball.STL": {
+      "bytes": 131,
+      "sha256": "771ff0b083f49e0b5d27a465adcdba5258b8e8e931d76283e0a8342e425aedba"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Up_Left_Y_Ball.STL": {
+      "bytes": 131,
+      "sha256": "771ff0b083f49e0b5d27a465adcdba5258b8e8e931d76283e0a8342e425aedba"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Up_Right_XX_Ball.STL": {
+      "bytes": 131,
+      "sha256": "76d010ccb5b8693a85d3474560cc362b55cf4f8ca866d9cb154f5b618ce33674"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Up_Right_X_Ball.STL": {
+      "bytes": 131,
+      "sha256": "8f05596fdcbee1677592dc7ef75d39e938dcc1e9e730a5b9988c77d1a7e8184b"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Up_Right_Y_Ball.STL": {
+      "bytes": 131,
+      "sha256": "8f05596fdcbee1677592dc7ef75d39e938dcc1e9e730a5b9988c77d1a7e8184b"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/Waist.STL": {
+      "bytes": 131,
+      "sha256": "1187aeb518229949af6512c8dcf561c801fb4f18cca05ebd5213fc3fcff30947"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/left_Link1.STL": {
+      "bytes": 130,
+      "sha256": "23f30c5a19076b51d875536fd562ab91d5207f7df86340ad13826fe930bd2548"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/left_Link11.STL": {
+      "bytes": 130,
+      "sha256": "9284f6dbfd56144a09f852da718ddc76f7a3329599656f5676e0f286d54e0375"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/left_Link2.STL": {
+      "bytes": 130,
+      "sha256": "23f30c5a19076b51d875536fd562ab91d5207f7df86340ad13826fe930bd2548"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/left_Link22.STL": {
+      "bytes": 130,
+      "sha256": "8c6c720226a5f5b9782afab41d295e97e583aee25c229668172161c34e0b7847"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/left_base_link.STL": {
+      "bytes": 131,
+      "sha256": "f7f7470931054ffd121ba333ab8a6e61fc9a9c705fb87687294e024fd5b9c096"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/left_foot_link.STL": {
+      "bytes": 131,
+      "sha256": "c0359c437dc6fb1042cae51782abc27b6c9a3362caf8445a992c5c73f642374f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/left_hand_link.STL": {
+      "bytes": 131,
+      "sha256": "3e94a4e207aca185220023e32b94c237abb484618697e7181e0becb77c2bfe12"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/right_Link1.STL": {
+      "bytes": 130,
+      "sha256": "23f30c5a19076b51d875536fd562ab91d5207f7df86340ad13826fe930bd2548"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/right_Link11.STL": {
+      "bytes": 130,
+      "sha256": "9284f6dbfd56144a09f852da718ddc76f7a3329599656f5676e0f286d54e0375"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/right_Link2.STL": {
+      "bytes": 130,
+      "sha256": "23f30c5a19076b51d875536fd562ab91d5207f7df86340ad13826fe930bd2548"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/right_Link22.STL": {
+      "bytes": 130,
+      "sha256": "8c6c720226a5f5b9782afab41d295e97e583aee25c229668172161c34e0b7847"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/right_base_link.STL": {
+      "bytes": 131,
+      "sha256": "f7f7470931054ffd121ba333ab8a6e61fc9a9c705fb87687294e024fd5b9c096"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/right_foot_link.STL": {
+      "bytes": 131,
+      "sha256": "544e282c05405efb857d2a38869d1001777eedc57d56bde44c9fbeaa38aed846"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/desc/meshes/right_hand_link.STL": {
+      "bytes": 131,
+      "sha256": "922ee25acd10e040518f9ec14c71fc600d4beef7e2f2c4d1effe1a0ade09319f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/booster/t1/manifest.json": {
+      "bytes": 193,
+      "sha256": "0935d52662f2952d9201501bcc8ee62887949845fb09869a3a51c3f67f51a8c3"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/configs/g1_post_processing_config.json": {
+      "bytes": 1184,
+      "sha256": "37ab2cb4f5745e457bb5084c2df2aa39a8e3691cbf8cc0d429411adff4324f54"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/configs/soma_to_g1_retargeter_config.json": {
+      "bytes": 3390,
+      "sha256": "b6faca5f5ff079296a2a9b3349a36cb8779a0e280b436d1b2a98b366575f631e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/configs/soma_to_g1_scaler_config.json": {
+      "bytes": 5033,
+      "sha256": "3064ee79881c4cf99a3da847cfd337d8195052b501f091da5cd4c6ac8e46ec12"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/L_hand_base_link.STL": {
+      "bytes": 132,
+      "sha256": "beef83688bdf7d75c542d3690595f41c41c20da9ba273ec68a732dd09f4ec293"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link11_L.STL": {
+      "bytes": 130,
+      "sha256": "289ad140e7e3cc6e65581c3b2c74fe34aa99a532b30cc63086ac5664c61d0e53"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link11_R.STL": {
+      "bytes": 130,
+      "sha256": "571d6fd6e5ff5fd8423e2666dec9008348962c37afd7c02a34d37460e2bba5ae"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link12_L.STL": {
+      "bytes": 131,
+      "sha256": "1fbdd32e3f201bc225309cdb76f58017288f1a4d1d36b7f8d8e740618a0fcb3b"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link12_R.STL": {
+      "bytes": 131,
+      "sha256": "c967f739b109491351a3639e7b59a618f10c503c1960a4ad4a390604519a475d"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link13_L.STL": {
+      "bytes": 131,
+      "sha256": "d7fdf8db24baf036efd1be0bdd762b07f8134c199f9b6df2d7cd98de8b75f222"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link13_R.STL": {
+      "bytes": 131,
+      "sha256": "f8ce70df328f76f88d71cd2aca73827f86def3f4a0ca4d1c77dd8ad48bb03e67"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link14_L.STL": {
+      "bytes": 131,
+      "sha256": "c75a20e007b3781ba1fea33c997cac051903e9c3b05df062a99b7be2048ebe93"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link14_R.STL": {
+      "bytes": 131,
+      "sha256": "c29cac7cf7980b49bb01c228b1075c5ba95ebea25ca6a8ee4927ceb2cedde57f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link15_L.STL": {
+      "bytes": 131,
+      "sha256": "f317267cde8a2e1065c79962ddd6f6e72c35860167011fc7bef39598035780b5"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link15_R.STL": {
+      "bytes": 131,
+      "sha256": "beb98dd67b84de4e4404275f480d6c6eae324595a44e4f240354823792899674"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link16_L.STL": {
+      "bytes": 131,
+      "sha256": "66929b9163b63fc15bc084359952725b9b88db9d24f4f6025440de5b1e27e149"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link16_R.STL": {
+      "bytes": 131,
+      "sha256": "840bab4b474dcc3414f0382189ae5cd319e454ca75f0306254990f32a1246625"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link17_L.STL": {
+      "bytes": 131,
+      "sha256": "d72c6b79039843f38e85abbb6fbc8d7c6d1d07a27207c184ed6b27deda8ce425"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link17_R.STL": {
+      "bytes": 131,
+      "sha256": "197347015ad4a44ddb275e508e038452347053efd05632c500d13c4029102100"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link18_L.STL": {
+      "bytes": 131,
+      "sha256": "21266f93f92dfe0c599b5a58b3bb49f2398d9af30ab42058aac9584374814577"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link18_R.STL": {
+      "bytes": 131,
+      "sha256": "4ca1e5cb0f123992fe728f89845ec643513c3abcf469b9ac23e73e5d2bd7e424"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link19_L.STL": {
+      "bytes": 131,
+      "sha256": "b9dffccaecfb379049e83ea51106eda65a6d503a893beb7bd84253d12f105edb"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link19_R.STL": {
+      "bytes": 131,
+      "sha256": "bed43270539843b13d7d6216c350441ae16fb154410bb224ca3a238fbe376041"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link20_L.STL": {
+      "bytes": 131,
+      "sha256": "581f7e6f0a6eead18866cc159f78a8e5a74c58b9db8fcccd3fd31b47df6f85e8"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link20_R.STL": {
+      "bytes": 131,
+      "sha256": "e3d42378ba51a9b32c1bbc34737edca33efb695698359f1535c1a517c970c143"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link21_L.STL": {
+      "bytes": 131,
+      "sha256": "485ff161525017b761404963591a561ac16b4483c65d5f2e13722b7092b93c38"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link21_R.STL": {
+      "bytes": 131,
+      "sha256": "f6e6c488e1e5db703ee21c835358a4713bf9c37f90fd9e79fcb17393d13f6336"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link22_L.STL": {
+      "bytes": 131,
+      "sha256": "9966183accb6b48df653a30282a39b6b28f624664279727353341296245489f7"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/Link22_R.STL": {
+      "bytes": 131,
+      "sha256": "1cbcde8f8b79480136c726f6141eb531fd42026b2c2dcbaf5ed479cc5b1cb4e2"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/R_hand_base_link.STL": {
+      "bytes": 132,
+      "sha256": "c53323ae74166da181e849c78de7cbe23b9dfa2f7b24f46bafea2aaa15ef380e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/d455_link.STL": {
+      "bytes": 132,
+      "sha256": "4dfeeee0bf5f1f12827f93187bba282362336155cf40569b6a751c322ae1967e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/head_link.STL": {
+      "bytes": 131,
+      "sha256": "39789723dfa3a57bc69662d23f01707e80aa950031ad2533089d47c4ddf224f3"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/head_servo_link.STL": {
+      "bytes": 131,
+      "sha256": "6f2737e6398831fbe7a70adf0c3a2f4a6fa56470b2e28f65447e5bf6a7515e17"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_ankle_pitch_link.STL": {
+      "bytes": 130,
+      "sha256": "8a10af031bb3d928336bc9889255cf92312e755bd3b5da0a61160252a5135548"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_ankle_roll_link.STL": {
+      "bytes": 131,
+      "sha256": "477492d3e13909734022be45674325e18a1467e49195f0b20a03bdd8132c904e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_base_link.STL": {
+      "bytes": 132,
+      "sha256": "054dc4ab907ca291c949610bcc13e1b9337c7e80f06052d4fbc68a7946de0e72"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_elbow_link.STL": {
+      "bytes": 130,
+      "sha256": "b4686e59e0763c5756392bfd89d32a8013796655d0dda0a5c946b0a4a9d171cb"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_hand_index_0_link.STL": {
+      "bytes": 131,
+      "sha256": "8b70d2d3dcd4deec2d2483e8afca5c1e6d9f12f262c78688831358bcf892a73f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_hand_index_1_link.STL": {
+      "bytes": 132,
+      "sha256": "4b1278b1d44748564ef6e03c640a6106111c832472ebb2f4d50a75cf74be9653"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_hand_middle_0_link.STL": {
+      "bytes": 131,
+      "sha256": "8b70d2d3dcd4deec2d2483e8afca5c1e6d9f12f262c78688831358bcf892a73f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_hand_middle_1_link.STL": {
+      "bytes": 132,
+      "sha256": "4b1278b1d44748564ef6e03c640a6106111c832472ebb2f4d50a75cf74be9653"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_hand_palm_link.STL": {
+      "bytes": 132,
+      "sha256": "c8cfcb6cba205977a6294ca067eb8d7cf895b1101b43d66d70abe79d052adfab"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_hand_thumb_0_link.STL": {
+      "bytes": 129,
+      "sha256": "a24df845c2a15c0cab73780e0ff5e5c8c58f6278c528a140898db77dc8788c7d"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_hand_thumb_1_link.STL": {
+      "bytes": 131,
+      "sha256": "80a2b24b9b61d7ce0e45cd47bc4af73dc4920632bd849ad27914a7b4ecb6e082"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_hand_thumb_2_link.STL": {
+      "bytes": 132,
+      "sha256": "ec5a5183682298ded74789ebc38f3d8ee3e20cb84dc6e8afa8fdec967af369a1"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_hip_pitch_link.STL": {
+      "bytes": 131,
+      "sha256": "a96e085476c7a3e8f80842682114b2aa8c5dac8263be647dc5feca4f9a01a586"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_hip_roll_link.STL": {
+      "bytes": 131,
+      "sha256": "a8fe7aa9e3ed08f8e4c82ac24002dc67adb7da8a4d527d9228600049fc3db53d"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_hip_yaw_link.STL": {
+      "bytes": 131,
+      "sha256": "a18d0a9f3bf763eb17c5775074ba2b6f2a5223454ab168f2d2e49b4076c7f072"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_index_1.STL": {
+      "bytes": 131,
+      "sha256": "2e4a6262712aacd48e4301217bda7cd8b8e0f8194ef76240db7611840a2a80a7"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_index_2.STL": {
+      "bytes": 131,
+      "sha256": "3fc707e0ba938f43e4889c88c2459508980a6de05ff39e2e5ded7bfcdc3a83f4"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_index_force_sensor_1.STL": {
+      "bytes": 131,
+      "sha256": "0fd8547fbd3303d26484ce96c3b2e0ec0e25e96a0512c9d6d4dd3f6e34946741"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_index_force_sensor_2.STL": {
+      "bytes": 131,
+      "sha256": "9095d9b32d73bee4cc24878f13fa0749e320a9fe382b2e6ccb13b461cbbe6f6c"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_index_force_sensor_3.STL": {
+      "bytes": 130,
+      "sha256": "00c3b54a1edd5754d5965e56002b4349ee34dc8b0aecfc0844b5b81afd8615c4"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_knee_link.STL": {
+      "bytes": 131,
+      "sha256": "2b8badf405cea82ed863493eb49e41f472385f873c0f1b36ea728ac9fab71634"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_little_1.STL": {
+      "bytes": 131,
+      "sha256": "100a066c0a2a8c6fe187a2abd5e886eb3b2f9bbf64af0c2433bee2bf64031726"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_little_2.STL": {
+      "bytes": 131,
+      "sha256": "2939e487a12749fb296c82bc52ed540127b92ba953952e3b3518359804c86e73"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_little_force_sensor_1.STL": {
+      "bytes": 131,
+      "sha256": "8d25ea9e401ad11507cd164efd540221c305f8e3547c38f556ed0f1c74ff87a7"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_little_force_sensor_2.STL": {
+      "bytes": 131,
+      "sha256": "5add31f948f2e7b4cbee54e3ef859ece998b47249cffb8c27edbd67eed7f7635"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_little_force_sensor_3.STL": {
+      "bytes": 130,
+      "sha256": "668ee99429da2e901b0d28fd8748b85df8a8a48c48bc59a7c360347a633ed0cc"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_middle_1.STL": {
+      "bytes": 131,
+      "sha256": "b35a2ef7199c8043f87561f529941b07a5ae2106486245d2294cffca4e92c163"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_middle_2.STL": {
+      "bytes": 131,
+      "sha256": "494e57ef6ffbc3a387e50aa3473403a9b5f963a4bd215160c95fd2e8e0c4cece"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_middle_force_sensor_1.STL": {
+      "bytes": 131,
+      "sha256": "debaf143d8222bc5f6a0ddd8c0d0cae7faa7ad3e638fb451ca2ffbc62ba208bb"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_middle_force_sensor_2.STL": {
+      "bytes": 131,
+      "sha256": "35363328e6023df199eee9fdcabb1af854c71477e63a22b1342d781ff53bfe1a"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_middle_force_sensor_3.STL": {
+      "bytes": 130,
+      "sha256": "e08bcf85f3aff3bb28aa23b64cb629f92a3f4cf5366690eadfd585239077de15"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_palm_force_sensor.STL": {
+      "bytes": 132,
+      "sha256": "9ebe89845b76596e048db9b1a946f7c055dba4713edc8b17254f658af8c8874e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_ring_1.STL": {
+      "bytes": 131,
+      "sha256": "a6ac75f57412dcc8e3d3b42de563e70691e8e8667d878128bd741045d912b9dc"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_ring_2.STL": {
+      "bytes": 131,
+      "sha256": "1ea2aa169700d4b178888b8212635e4be941d071fe3af6b0ce7fa41eee0f7caa"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_ring_force_sensor_1.STL": {
+      "bytes": 131,
+      "sha256": "71dca0a6a0fea27937f867fa452535f8c2a97c3c250f937d8f9556d17dca496e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_ring_force_sensor_2.STL": {
+      "bytes": 131,
+      "sha256": "3ef9cb3f727eb1aac14cf0bc28263a357c226e999a4eb4c849a69e876f6ef011"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_ring_force_sensor_3.STL": {
+      "bytes": 130,
+      "sha256": "41eadb0fc265275cef80b46ae89d5333bedc441b4a75f414833cc29843cc3ea0"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_rubber_hand.STL": {
+      "bytes": 132,
+      "sha256": "964b6f9017a2e576a4fc2991241439a3b5baeb927d32c90284691c7069b6ca98"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_shoulder_pitch_link.STL": {
+      "bytes": 131,
+      "sha256": "91909152371f6d79572ef67f9b0975581f7d643a7ae06a57f61ee6b0179600ef"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_shoulder_roll_link.STL": {
+      "bytes": 131,
+      "sha256": "db5cb23ccc0b4f33d99b519538f74df048250cb857a6f68911f19399f532fe84"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_shoulder_yaw_link.STL": {
+      "bytes": 131,
+      "sha256": "af714dc241ef715d1e83d2362bdc573f49fcd7d188c6456d378a377f32874895"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_thumb_1.STL": {
+      "bytes": 130,
+      "sha256": "efd0f47c77747530000049f032d0027e91d74846e4aa7fe2ba970cc1919d84eb"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_thumb_2.STL": {
+      "bytes": 131,
+      "sha256": "d85e8bcbca444969683fd72ffb148cd8c1e45caa803982153328312d9bd6c202"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_thumb_3.STL": {
+      "bytes": 131,
+      "sha256": "3cb6cdf84da89b5559c18301b3561eed5f150fd2a681178a7eff2cbf02359a06"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_thumb_4.STL": {
+      "bytes": 131,
+      "sha256": "beff986e15e79cc15df90c397db3e5b1b48bee6c091c1789e9fc9d403bb81c2d"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_thumb_force_sensor_1.STL": {
+      "bytes": 131,
+      "sha256": "765ed78fde5f47f6b050ce27a2e750609439b3abcbb76bd3b408708af84a6a03"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_thumb_force_sensor_2.STL": {
+      "bytes": 131,
+      "sha256": "420484eda56117562aaa2312cedfdd39c165ce271804ca75256c20074bc50c16"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_thumb_force_sensor_3.STL": {
+      "bytes": 131,
+      "sha256": "da8d71650a9919740b67fce6cd1bc52cf6ee5e1afe19668e337780d862c40d2b"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_thumb_force_sensor_4.STL": {
+      "bytes": 130,
+      "sha256": "6c31de1f7cd908f96db72b85ba928bdeaf07bef03872f04ed7fcd2096fc9e06a"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_thumb_swing.STL": {
+      "bytes": 130,
+      "sha256": "52db076385163829074820157e46bae470626e34c805ba6d4dab97331cd5ca54"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_wrist_pitch_link.STL": {
+      "bytes": 130,
+      "sha256": "e4609612881af05025dcce6dc23b891dc3cc79d474689b166b7255c9f0dd66c9"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_wrist_roll_link.STL": {
+      "bytes": 131,
+      "sha256": "db46cf4eefce37f8a2f705925cd220493b609ac6e600d3f41ce5d0c9192763ac"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_wrist_roll_rubber_hand.STL": {
+      "bytes": 132,
+      "sha256": "80061f6076ec916a697fc9bf85e09999e4b680ededb3f723837722d2c4301040"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/left_wrist_yaw_link.STL": {
+      "bytes": 131,
+      "sha256": "18ae575d9c381faf20c12ea4f00d181334032d35d1d30d5fefc645864da4368d"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/logo_link.STL": {
+      "bytes": 131,
+      "sha256": "28fd481cd7b2b311be5a05e0e6c566c9d11bbb5d53b3a85f98b7b56cc5c6ae7f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/pelvis.STL": {
+      "bytes": 132,
+      "sha256": "5b0fa52861db3a162cdbe21f0f8e712202800fd439d31a9e2f877833339a581f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/pelvis_contour_link.STL": {
+      "bytes": 132,
+      "sha256": "465a663ce774f610221f42ffe3e8352c23aa95de6669ded7a1dca7f61009664d"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_ankle_pitch_link.STL": {
+      "bytes": 130,
+      "sha256": "5b7f45147d11e8e672890c99614fa49a569ffee2749ec326087d8e9d177999d1"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_ankle_roll_link.STL": {
+      "bytes": 131,
+      "sha256": "87d9711756c4f0bd8b76dc727baa86b264be38f2c269824ab810c4f7a4b1f0df"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_base_link.STL": {
+      "bytes": 132,
+      "sha256": "bb1dd835e0a33a401e5f75c30ecf4566604a80f4b18be0c9fc22f40eee9f9bed"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_elbow_link.STL": {
+      "bytes": 130,
+      "sha256": "b12219acef4cc1e5db1b7d89a546f625869d66df49afde4e59251d9b04566611"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_hand_index_0_link.STL": {
+      "bytes": 131,
+      "sha256": "df8eece93e6c8784ce202bfb34d124dc36b63f895dbc0831b8fb81779b260bb2"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_hand_index_1_link.STL": {
+      "bytes": 132,
+      "sha256": "9d87985a8556e02e20cedb43803ddc185b599710e46d0a09949f40b7e79852d3"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_hand_middle_0_link.STL": {
+      "bytes": 131,
+      "sha256": "df8eece93e6c8784ce202bfb34d124dc36b63f895dbc0831b8fb81779b260bb2"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_hand_middle_1_link.STL": {
+      "bytes": 132,
+      "sha256": "9d87985a8556e02e20cedb43803ddc185b599710e46d0a09949f40b7e79852d3"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_hand_palm_link.STL": {
+      "bytes": 132,
+      "sha256": "27ba9007bafb4727cab5294c553f7999d5aa2b7002ccd44057c33babdd979b5b"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_hand_thumb_0_link.STL": {
+      "bytes": 129,
+      "sha256": "d18a62652042c81f3fef721f3b19866a12eb75dcafe67e7a7348765593392a76"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_hand_thumb_1_link.STL": {
+      "bytes": 131,
+      "sha256": "4abc3c2764e5a4a8e5d7aa05b5ce0b6ce9ba9c4bcf08bbad22fb7856ddf7b986"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_hand_thumb_2_link.STL": {
+      "bytes": 132,
+      "sha256": "1f3b5b5b4350c035d1652e127274825ecc4c37e39a5f0282d6356e46c7a3ea0e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_hip_pitch_link.STL": {
+      "bytes": 131,
+      "sha256": "4cb249717d4502462de68774732ac4c8251b302a2694f4f8243e0488f529dbdd"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_hip_roll_link.STL": {
+      "bytes": 131,
+      "sha256": "08d90815b4d0cbe3a066f3f54bfc33b556cf9702b8e673c38a5bebb7a1ce31ca"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_hip_yaw_link.STL": {
+      "bytes": 131,
+      "sha256": "844f96e40af3176ce566e258792273cd15ef8ff06d673f13e87ebc17683f2615"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_index_1.STL": {
+      "bytes": 131,
+      "sha256": "077b27b49b635ee1db848d064b5ede2fe7cb21f50f74cca1ed60d29155c91415"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_index_2.STL": {
+      "bytes": 131,
+      "sha256": "116467119ef19fda3490fb3adb3efa30fe8a7b6b5530733a1d753683b17899c7"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_index_force_sensor_1.STL": {
+      "bytes": 131,
+      "sha256": "64ba1bb0387dbda525b3c430739e0fdb295c936fb543036853ffc8fc8b29e817"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_index_force_sensor_2.STL": {
+      "bytes": 131,
+      "sha256": "3ea909603d31b37c6884813c05bff50bf9bf51ac5b4fbfe10d6dca9ccb48cfc0"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_index_force_sensor_3.STL": {
+      "bytes": 130,
+      "sha256": "fc05024cd104da51c41612932e4013cd23aa4a92eaf6ee9fbfdb3f360c7c1b00"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_knee_link.STL": {
+      "bytes": 131,
+      "sha256": "66a0513cb2f7d5571c7af75e57d29f9b6175cd3a42cb407d758ddd6b731e6cea"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_little_1.STL": {
+      "bytes": 131,
+      "sha256": "7f89d5f278877311df700f809e59376322738b97cc0c8d59774b07ced9bacf5f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_little_2.STL": {
+      "bytes": 131,
+      "sha256": "bf3a90b1632bd746daf311ebc4e33fcf689f0517012203b445e3a952416f4d4f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_little_force_sensor_1.STL": {
+      "bytes": 131,
+      "sha256": "741a0698e48d8d1e3d310e585c623203b3011434cdd36d4a547382e8923bcb30"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_little_force_sensor_2.STL": {
+      "bytes": 131,
+      "sha256": "2fed855554dec5ca5118486b32c864bc11bdb2b70344ea746d6fb8bb2f98e022"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_little_force_sensor_3.STL": {
+      "bytes": 130,
+      "sha256": "dc9ef1317a65fb82b08347710002a3345330153c801c3d0b65b608bc1b886176"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_middle_1.STL": {
+      "bytes": 131,
+      "sha256": "3556af5ec4f7099253bb7d3f6a66d10dd17845e1528f287af15dda7308235eb2"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_middle_2.STL": {
+      "bytes": 131,
+      "sha256": "6d4350904710596fd3816f3117f47257a7aae94b13125ca372da96a1a0df347e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_middle_force_sensor_1.STL": {
+      "bytes": 131,
+      "sha256": "01524e089d8306faa369fad101a45abeee82fd1301a853496b9b1397015b81f2"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_middle_force_sensor_2.STL": {
+      "bytes": 131,
+      "sha256": "2e05c6e9a39db2fd68763e300c9949e1b7dfa24443fa5afaad9494039f351a91"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_middle_force_sensor_3.STL": {
+      "bytes": 130,
+      "sha256": "87c468845e5df6d912b5cd1e5616e2f4132ef29848c725528444aa0af173af6f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_palm_force_sensor.STL": {
+      "bytes": 132,
+      "sha256": "16d6645b070ca1196de6bddacf7346a64ee759a259a763da53aa8e5411d33fb5"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_ring_1.STL": {
+      "bytes": 131,
+      "sha256": "ed278a3962753e72188ee3f3c64b11f74bc2fc0cb8cd3c85a78ede5b9204dc68"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_ring_2.STL": {
+      "bytes": 131,
+      "sha256": "8e512c51090eb8f369acfbd09700c4023a5edb1f01c4515b1d05e9a36d23229b"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_ring_force_sensor_1.STL": {
+      "bytes": 131,
+      "sha256": "c82fa9f5eb6d21559b251de890d10bf573bd82ff58797b6b4a28768a79249da0"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_ring_force_sensor_2.STL": {
+      "bytes": 131,
+      "sha256": "dbfd97b60bd391f7a250e5052be47d818385427298a21be4befdfe9924279a64"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_ring_force_sensor_3.STL": {
+      "bytes": 130,
+      "sha256": "506db73ed74ca37aa775d36c34a9ac39ff3ecf2b288925e0952359033486c26f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_rubber_hand.STL": {
+      "bytes": 132,
+      "sha256": "dd44fe366eb6443fc8f9aa301e031de5ad9dcb305b1d3a3ef63a50f02c51fa66"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_shoulder_pitch_link.STL": {
+      "bytes": 131,
+      "sha256": "d02241e9fe4fe92203f426a166a548b7a79416f6c0d4b75d8755f4b8624ad987"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_shoulder_roll_link.STL": {
+      "bytes": 131,
+      "sha256": "a1577c6245b60bd7a74cba5ee784d279f8db66e36ee84d531e2859da98fa834c"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_shoulder_yaw_link.STL": {
+      "bytes": 131,
+      "sha256": "a1109f089c72cfcc0739daa68fab60a9131f978dbc774921bb2a52715cc573d2"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_thumb_1.STL": {
+      "bytes": 130,
+      "sha256": "44fb3ba93e460d1a958f850d1d5676baf969464a0ee63e9b60cdb93deba023d6"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_thumb_2.STL": {
+      "bytes": 131,
+      "sha256": "19ce41a2c5ac7ba952083ba30b96b98f89f920a8df3e966df5cfa09b8405615e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_thumb_3.STL": {
+      "bytes": 131,
+      "sha256": "32f864850199a5b4b7c1e27cb087c9b654ddb21248d82cb83e7ee7cda6a2d8e4"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_thumb_4.STL": {
+      "bytes": 131,
+      "sha256": "68b7047c843109c025f32826cb2bdf5e312072d659f8b7fe64ce0a96d03bda6f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_thumb_force_sensor_1.STL": {
+      "bytes": 131,
+      "sha256": "08d8a23bee8a43bcb8ac4afaf6376b1895b1565ec8438bd40ca417b86f0e9bca"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_thumb_force_sensor_2.STL": {
+      "bytes": 131,
+      "sha256": "597d90cf6e433680be77a9e7387ba81ca326dd629db2e1c05fd8950b0a7ace4a"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_thumb_force_sensor_3.STL": {
+      "bytes": 131,
+      "sha256": "22978136e937b133c14270098b09baaf96c03502bfecf333302f9ecd9c8ad95e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_thumb_force_sensor_4.STL": {
+      "bytes": 130,
+      "sha256": "dcea2b1ecdaf520629496b5a7a00885092d119ba1dab5b39cb32a20c688e31ed"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_wrist_pitch_link.STL": {
+      "bytes": 130,
+      "sha256": "96de31e81dbf46a68553ddd27bb3f7d123180d4e6d5f087daf6be594f464179c"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_wrist_roll_link.STL": {
+      "bytes": 131,
+      "sha256": "7707f5eee9bca47e0dbdf08ccc28c2b90b8dbf3a25844aa2b10f1343e795a6de"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_wrist_roll_rubber_hand.STL": {
+      "bytes": 132,
+      "sha256": "56995461f099775371a40d5af0ec431a60327670c1f15ff85737fb92dbd5cd58"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/right_wrist_yaw_link.STL": {
+      "bytes": 131,
+      "sha256": "8b0bdde5a0231706cc4668f15808376e7e52b173ef685864192e4224773e81cd"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/torso_constraint_L_link.STL": {
+      "bytes": 131,
+      "sha256": "6898d99105b246e31c39a0c0e5b0d519debdc9491557fb65d337b4311376db4b"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/torso_constraint_L_rod_link.STL": {
+      "bytes": 130,
+      "sha256": "86dc23b17f2c8822006e05594f75cdbcaee7e040f82adb4966c292a4d635de24"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/torso_constraint_R_link.STL": {
+      "bytes": 131,
+      "sha256": "634a391e739ff2e0b2fec42ffe78f5678d53b592111ba6db46b66c8548982c5f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/torso_constraint_R_rod_link.STL": {
+      "bytes": 130,
+      "sha256": "fdf015fd32cc99e79946d6857203d709cb43f81de9482405f8802963dd4b56bd"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/torso_link.STL": {
+      "bytes": 132,
+      "sha256": "53b039786e011665c10066e451f9c6d412fb0933d36b8f29951ab94e3a69c8d7"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/torso_link_23dof_rev_1_0.STL": {
+      "bytes": 132,
+      "sha256": "047d14b85c2fa9910754bece6e12c13d4771da7d55e9ceb56f148daa8351f542"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/torso_link_rev_1_0.STL": {
+      "bytes": 132,
+      "sha256": "b4bfe49843dd40a1f24ad1e7e84c6019521d4e0c5f7345ef89b71b27b1d99f7a"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/waist_constraint_L.STL": {
+      "bytes": 131,
+      "sha256": "e0c5f82409c1b7dcde97bdcebcf0c439a1ea5ebceb36e4e6470fb2a79df99cf1"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/waist_constraint_R.STL": {
+      "bytes": 131,
+      "sha256": "b9d764b6cdedf669233d2476ade0e00557c6a83864083f4223990b4cef7594b9"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/waist_roll_link.STL": {
+      "bytes": 130,
+      "sha256": "455f3924530a4a29919b4007b846f67db4f239bd65666e286028460b8d1b8498"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/waist_roll_link_rev_1_0.STL": {
+      "bytes": 130,
+      "sha256": "37842a44d68201c184b8e8c67432d27f9f68a64e8fee1f6f33b62a904c4ad88a"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/waist_support_link.STL": {
+      "bytes": 131,
+      "sha256": "f0647648be7398e0eed9a5413f4aecf843f5aa9b4540c988f5789167eafa5141"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/waist_yaw_link.STL": {
+      "bytes": 131,
+      "sha256": "f60658a7284efc389d7179bfb00d819eca76fd608547930fc5c1be85762a3a6d"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/waist_yaw_link_rev_1_0.STL": {
+      "bytes": 131,
+      "sha256": "a5cf8350e9bd4dc46f68cc9a2be5409ddee67663c9df59f5c5723b3c50e6ae80"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/meshes/xl330_link.STL": {
+      "bytes": 131,
+      "sha256": "02ff95b9b87429a2790a6d7d3750f51db81a7bf4a071523d3ab4c7a5b7d1134c"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/desc/mjcf/g1_29dof_rev_1_0.xml": {
+      "bytes": 130,
+      "sha256": "78e144fcf5e53ad537aed539a90a1e8c74c94a4ef80f1b1bd6d7f15a80512f98"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/g1/manifest.json": {
+      "bytes": 295,
+      "sha256": "a7b0f0783ada508c77f5a149b3b1c4f5da927c21f4ca7499561b9ee303b593e2"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/configs/h2_post_processing_config.json": {
+      "bytes": 1191,
+      "sha256": "c3e7cfeb19214534a36cb6819ed23d8c24a4b00ae5e83c7923de7bd863268e96"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/configs/soma_to_h2_retargeter_config.json": {
+      "bytes": 4517,
+      "sha256": "c1adf06e0212f6ed3f6012c0616042b5f1e826412defcb0143bf874ca4fd9212"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/configs/soma_to_h2_scaler_config.json": {
+      "bytes": 5073,
+      "sha256": "8521d8eb841aefd740d91d0e37062d2c5db9982143a195c7e2e9e384cab94a9d"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/H2.urdf": {
+      "bytes": 130,
+      "sha256": "528428f9dfb5403599ac2bb1479457eb295f407f7f2defb408b9cc9cbeaf60d9"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/head_pitch_link.stl": {
+      "bytes": 130,
+      "sha256": "ca75c9f1e2d5e043731c84007ccab5b20f874071011ce65e89a42cff55dfd6a6"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/head_yaw_link.stl": {
+      "bytes": 132,
+      "sha256": "37800f0edfddb1f755d9e7245f426f357ee384b197a06783db47f8c85df82809"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/left_ankle_pitch_link.stl": {
+      "bytes": 131,
+      "sha256": "5702f2086cdb4e08626dad6ad7b2a57ffe87024932268970b80e8b781e6f82be"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/left_ankle_roll_link.stl": {
+      "bytes": 130,
+      "sha256": "cb2712b5dba1003f6978b9e1163e9ea4c27b6934d0e88411b605ad84d6cb308b"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/left_elbow_link.stl": {
+      "bytes": 131,
+      "sha256": "201b675c65a0a1a6f85a028aa4c458b9e2bce361b0ac83eede91651a1492b2f6"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/left_hip_pitch_link.stl": {
+      "bytes": 131,
+      "sha256": "6309fa008aec17787a7d8c7cc5b0642f00501f0a2b0b6519957af8274e8676a1"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/left_hip_roll_link.stl": {
+      "bytes": 132,
+      "sha256": "641ab46f4874fb6ba21ef7b5e7e4c08855a0db9deaecde488b9fdb6ea9952f4e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/left_hip_yaw_link.stl": {
+      "bytes": 131,
+      "sha256": "8f54ed65c9783c045e45d02a65ee589d13c1e7130b0f35077ca162c02403c3d0"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/left_knee_link.stl": {
+      "bytes": 131,
+      "sha256": "e33fe9ae1d82631cfec8303b223b484725b51c8d33f2812c3d26e26000099ae4"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/left_shoulder_pitch_link.stl": {
+      "bytes": 131,
+      "sha256": "54805484d9bc80e250d13b47cc574c0962c94bfdc2920a62bace28f3369a9422"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/left_shoulder_roll_link.stl": {
+      "bytes": 131,
+      "sha256": "ea036bad50f8649ce837117ed7e911e6b860e2604dcf36c041c0eaaec8b5dabd"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/left_shoulder_yaw_link.stl": {
+      "bytes": 131,
+      "sha256": "b7f82b42920350c7d9dcd9781281be063797a5c8fa40dd9a30456190a048d001"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/left_wrist_pitch_link.stl": {
+      "bytes": 130,
+      "sha256": "a7aaeca88c4a1559442c679d9d926c72e0dc68bc043be0cccf8ba383c02555d7"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/left_wrist_roll_link.stl": {
+      "bytes": 131,
+      "sha256": "a67a78f3c11807086f5696e3db0c4d59d2a51fe826e66d908719ba6210ef48e8"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/left_wrist_yaw_link.stl": {
+      "bytes": 131,
+      "sha256": "c7bd8adc8c19719e3ebf6ecf37adfdb07c3ec4077cc20dabaff0402f4f170670"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/pelvis.stl": {
+      "bytes": 131,
+      "sha256": "edc0c8b2ed4c0d8a232b2f28e763b1a102a0d9b01eb664c3e00e580fca0efef4"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/right_ankle_pitch_link.stl": {
+      "bytes": 131,
+      "sha256": "5aa5470a36898f5b71c2692740df46300183badd937878b811e108f3d40dc120"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/right_ankle_roll_link.stl": {
+      "bytes": 130,
+      "sha256": "a3cacce58fa03807b154b5c55ec10198f6cd521f2c576b20eb7c5e46bec53e61"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/right_elbow_link.stl": {
+      "bytes": 131,
+      "sha256": "15484bdc0249eaa4304c6dc1fc6a6c80a6a4e8dd4e1a8149902a8cb89634e731"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/right_hip_pitch_link.stl": {
+      "bytes": 131,
+      "sha256": "6c581aa5d70a2cc1307bd8f890b3cc2d7cff112ec7a0253bc78c880508f70cbe"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/right_hip_roll_link.stl": {
+      "bytes": 132,
+      "sha256": "0830dab08af0e777e6863c5eed684bd25d2a8052601322b39c9834280e732595"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/right_hip_yaw_link.stl": {
+      "bytes": 131,
+      "sha256": "667672892eb5371822477b51d9c3cb81702fa16c375e2ad99deea33d3f691383"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/right_knee_link.stl": {
+      "bytes": 131,
+      "sha256": "672f192db3e9890013313d5b6eb1cb2e3a9ed58e8e6310dff1900acbda3a53ba"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/right_shoulder_pitch_link.stl": {
+      "bytes": 131,
+      "sha256": "31aa0aa7061b32b2213c04d81cbb381e9aec38075e74ed52bfb87f749e8f3467"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/right_shoulder_roll_link.stl": {
+      "bytes": 131,
+      "sha256": "41c4509bdf458e8e181ead9a37dd0aab640c3c804623f278ef1c1040fb4d3696"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/right_shoulder_yaw_link.stl": {
+      "bytes": 131,
+      "sha256": "d987c31fbf1976a6b893948c62bb834d7e6352421b56f1e0beba660bac8ca0c6"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/right_wrist_pitch_link.stl": {
+      "bytes": 130,
+      "sha256": "4e252aa9bda90c1c03ec879e3fd4fa9246af3181e87addfef97d95342f1a8e96"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/right_wrist_roll_link.stl": {
+      "bytes": 131,
+      "sha256": "e422fd8abe8cd1bb1fbcef49da213638bfafa3e873a55b2af6f17e42d42f844d"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/right_wrist_yaw_link.stl": {
+      "bytes": 131,
+      "sha256": "fd5b2666ad76318053eda3acd32aa9a018255e3ef2a9f413b1c26d1c211d52b5"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/torso_link.stl": {
+      "bytes": 131,
+      "sha256": "625f1ce7e369a8291f3ab5ae82a2d24faa691bd103a024a7e2e1d02583893c26"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/waist_roll_link.stl": {
+      "bytes": 130,
+      "sha256": "00eba78a4b9596137773e0acd7905fbe0f0b4de48872c59dd31999a6e9725f88"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/desc/meshes/waist_yaw_link.stl": {
+      "bytes": 130,
+      "sha256": "2e8b9b6b87f8f9896b25f9badf6253b3de45854d725990ee93349589c3370c8d"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/robotics/unitree/h2/manifest.json": {
+      "bytes": 179,
+      "sha256": "c82dbe430c1e8581ace68ee7b4411cb4c093d026bdae86547999ffb5b5a1b030"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/soma/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/soma/contact_processing/soma_contact_config.json": {
+      "bytes": 2304,
+      "sha256": "b1b10afd8eb770d9c1f1f9155d0008251976128d6383e19bb545c5c03313280b"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/soma/soma_base_skel_minimal.usd": {
+      "bytes": 2126540,
+      "sha256": "4074b8d830f53af246b4d93d1871af38c8825e6b6b6bbaf034d4612673c89266"
+    },
+    "vendor/soma-retargeter/soma_retargeter/assets/soma/soma_zero_frame0.bvh": {
+      "bytes": 29038,
+      "sha256": "103b407df5a74bcc1b0b1b55e3cd165d88af05f6ca249b2a528fd9c76cb11eb8"
+    },
+    "vendor/soma-retargeter/soma_retargeter/configs/soma/soma_base_skel_minimal.usd": {
+      "bytes": 132,
+      "sha256": "c729c3b1bfe21b7466335888f7eaa3ce63eaf9d17cdc8c9e175671323c4fdef2"
+    },
+    "vendor/soma-retargeter/soma_retargeter/configs/soma/soma_zero_frame0.bvh": {
+      "bytes": 130,
+      "sha256": "d689a475e2e7263170b4dd37f749f924dfed3538d5b0da1005c0073bdc437f4c"
+    },
+    "vendor/soma-retargeter/soma_retargeter/io/__init__.py": {
+      "bytes": 218,
+      "sha256": "ca4c80e831ed6b9fe49414d6ec7f586341b43d6e742e4a99a43d37848d19abb7"
+    },
+    "vendor/soma-retargeter/soma_retargeter/io/bvh.py": {
+      "bytes": 21176,
+      "sha256": "dbbbe6ea33c4e4ca9650d2a82a091bdac69dd364b5fd4fb32780c8e86fb926f9"
+    },
+    "vendor/soma-retargeter/soma_retargeter/io/csv.py": {
+      "bytes": 3456,
+      "sha256": "6437d309c30f7793abbc526d7748cdf97ea60cacb9690450da81aaff2a317571"
+    },
+    "vendor/soma-retargeter/soma_retargeter/io/usd.py": {
+      "bytes": 35168,
+      "sha256": "3a097d5284df696203bddb8ae640ac0680c3164f84168348744520cb781d1748"
+    },
+    "vendor/soma-retargeter/soma_retargeter/io/utils.py": {
+      "bytes": 1794,
+      "sha256": "df35f915363157c47dfd33fceab64204a555521b7acfa8f00a09ea75fe37c2ab"
+    },
+    "vendor/soma-retargeter/soma_retargeter/pipelines/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "vendor/soma-retargeter/soma_retargeter/pipelines/ik_objectives.py": {
+      "bytes": 10429,
+      "sha256": "7a2da398290dc9b3cbf494e84e2d223328fd53c20fe6cd803b9e5b3c980e582f"
+    },
+    "vendor/soma-retargeter/soma_retargeter/pipelines/ik_pass.py": {
+      "bytes": 6951,
+      "sha256": "176c4bdaf174125d2985926b509b72f320d15722d2809738a03535d88f1067d3"
+    },
+    "vendor/soma-retargeter/soma_retargeter/pipelines/ik_solver.py": {
+      "bytes": 8641,
+      "sha256": "dce5c9c9131d2dfc793b05f8409290f8a53a58cfeac2fb17735daefa838280dc"
+    },
+    "vendor/soma-retargeter/soma_retargeter/pipelines/joint_limit_clamper.py": {
+      "bytes": 2982,
+      "sha256": "fc9d54ffcc78fbf56654ebad6864e2f25f61764fe0645d0d142c63e7ba7f2180"
+    },
+    "vendor/soma-retargeter/soma_retargeter/pipelines/limb_stabilizer.py": {
+      "bytes": 16457,
+      "sha256": "85d56dc9502698d72ef7e001c50606be9dc49e35f31d0bd3d65e7061b9aa3286"
+    },
+    "vendor/soma-retargeter/soma_retargeter/pipelines/plant_correction_blender.py": {
+      "bytes": 29135,
+      "sha256": "88e0d9b32412ba1cffb7daa840cc8412b126883adf440abbcd5ebb10c7444de1"
+    },
+    "vendor/soma-retargeter/soma_retargeter/pipelines/plant_subsegment_detector.py": {
+      "bytes": 11557,
+      "sha256": "8bebc8e7cd0d24de1c6c83bef2a6b6447e7c03e308d91cb2a3d8b5404302bcad"
+    },
+    "vendor/soma-retargeter/soma_retargeter/pipelines/soma_retargeting_pipeline.py": {
+      "bytes": 29263,
+      "sha256": "0d48304577c557d1165dd3d185a05bb06c99cf6eec601ee110f2baff6806f9d8"
+    },
+    "vendor/soma-retargeter/soma_retargeter/pipelines/utils.py": {
+      "bytes": 8194,
+      "sha256": "5242e32083e66c660898b69a66fa0682a2bfe5311549d88b800c53e9433ade95"
+    },
+    "vendor/soma-retargeter/soma_retargeter/renderers/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "vendor/soma-retargeter/soma_retargeter/renderers/base_renderer.py": {
+      "bytes": 789,
+      "sha256": "9da929b78082bd5ed9a5f3b32e1653f48993b53da554e10164f071119f933b64"
+    },
+    "vendor/soma-retargeter/soma_retargeter/renderers/coordinate_renderer.py": {
+      "bytes": 2817,
+      "sha256": "3c9d8e9e88f64a4300e9ed6de5ec6c4d0cbb18d3265c6ef2565b2ecec41acb52"
+    },
+    "vendor/soma-retargeter/soma_retargeter/renderers/mesh_renderer.py": {
+      "bytes": 4773,
+      "sha256": "2fd4c20d61df13471ce582101c1ca6165eb776768927d941018aaf12b7569d62"
+    },
+    "vendor/soma-retargeter/soma_retargeter/renderers/skeleton_renderer.py": {
+      "bytes": 4939,
+      "sha256": "135a1e0fb6c4e9e6336dd3a45b4d16ab44e9535f02082d7919ca98465800827c"
+    },
+    "vendor/soma-retargeter/soma_retargeter/robotics/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "vendor/soma-retargeter/soma_retargeter/robotics/csv_animation_buffer.py": {
+      "bytes": 3646,
+      "sha256": "22294f31a67e0df4f24985748a6ca3bc677456d438aca00a1f485020c57b989a"
+    },
+    "vendor/soma-retargeter/soma_retargeter/robotics/human_to_robot_scaler.py": {
+      "bytes": 12183,
+      "sha256": "3f0bdd106ab648b9b31254a409346e7e231e19e18174f10bf0ef3c577cfe1d38"
+    },
+    "vendor/soma-retargeter/soma_retargeter/robotics/robot_registry.py": {
+      "bytes": 5637,
+      "sha256": "7ea1ee5fed80c52ede2e63b7d8fc38b00c8f2c981f79532c9de8866f24d68ed3"
+    },
+    "vendor/soma-retargeter/soma_retargeter/utils/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "vendor/soma-retargeter/soma_retargeter/utils/math_utils.py": {
+      "bytes": 3495,
+      "sha256": "16d3b8d1d8f476207653ecbd65bf57ff03d3e7409759596982b224fd37c6d9ca"
+    },
+    "vendor/soma-retargeter/soma_retargeter/utils/newton_utils.py": {
+      "bytes": 8505,
+      "sha256": "4fd6c311fb6585960280d130f7525c7d3f54cf793ce39bd3e31b7b1eccd03659"
+    },
+    "vendor/soma-retargeter/soma_retargeter/utils/pose_utils.py": {
+      "bytes": 10161,
+      "sha256": "991055ce0c563246f3e19760697fdf1f3634a522c81f24e34c1de7a6a415c829"
+    },
+    "vendor/soma-retargeter/soma_retargeter/utils/space_conversion_utils.py": {
+      "bytes": 3647,
+      "sha256": "bea666d07a2bf4af48fec397bd866b73e4d7315df642201ba0fdb08dbe03736e"
+    },
+    "vendor/soma-retargeter/soma_retargeter/utils/time_utils.py": {
+      "bytes": 1412,
+      "sha256": "674c8df130257d10724868d79587257b30d2081ba4176846501302564860469c"
+    },
+    "vendor/soma-retargeter/soma_retargeter.egg-info/PKG-INFO": {
+      "bytes": 1188,
+      "sha256": "0d0647cfe1c62128deb26e550e54463ae79870da051b2aaee1301c0032f00c47"
+    },
+    "vendor/soma-retargeter/soma_retargeter.egg-info/SOURCES.txt": {
+      "bytes": 32113,
+      "sha256": "31281c30fe48134e8728044573f80eb6bbf15bc024a9a40a13bdd90bd724e844"
+    },
+    "vendor/soma-retargeter/soma_retargeter.egg-info/dependency_links.txt": {
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "vendor/soma-retargeter/soma_retargeter.egg-info/requires.txt": {
+      "bytes": 197,
+      "sha256": "73824787b23a3db8593b53fdc4375787acb591b6adfe2f1388cfa7952cb12fc2"
+    },
+    "vendor/soma-retargeter/soma_retargeter.egg-info/top_level.txt": {
+      "bytes": 16,
+      "sha256": "e1fb5a349c2395bc05a5ba828e0cfe1ce8e80682c20157fb9ef7060df548d963"
+    },
+    "vendor/soma-retargeter/uv.lock": {
+      "bytes": 73328,
+      "sha256": "d29707751512b7b38c214760f17f73fbad342502072c2d54d60e9ea415f79a63"
+    },
+    "records/shutdown_recovery.json": {
+      "bytes": 388,
+      "sha256": "634cb665d058cd6724739ee4e223f669ccac352a917f817c06a6ca8388bdd076"
+    }
+  },
+  "updated_utc": "2026-11-29T16:02:11.557434+00:00"
+}

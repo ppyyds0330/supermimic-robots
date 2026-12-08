@@ -1,0 +1,20 @@
+# Dependencies, caches, experiment output and local datasets
+/.deps/
+/.venv/
+/data/
+/runs/
+/local_artifacts/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+MUJOCO_LOG.TXT
+
+# Local configuration and keys
+.env
+.env.*
+*.pem
+*.key
+*.ppk
+*.log

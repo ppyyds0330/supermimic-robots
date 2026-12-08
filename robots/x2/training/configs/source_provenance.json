@@ -1,0 +1,10 @@
+{
+  "supermimic": {
+    "commit": "5fb92297ab4fe3d86629d9f0c635334791bb0d5f",
+    "diff_sha256": "2ed7512b0b0c0ec78153d8a6cbf8e82ee7e1037301edfb55f8335f5a4fad4f94"
+  },
+  "mjlab_research": {
+    "commit": "379c55e88b1dec73f93943e524a879b2ebbf45c5",
+    "diff_sha256": "478690248350ab4ed4f3b01ea952f30a6754c2486ae75eba3ae25bb3132b5efb"
+  }
+}

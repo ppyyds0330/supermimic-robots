@@ -1,0 +1,311 @@
+{
+  "name": "x2_ultra_bones_official_paper_full_320k_20261203",
+  "status": "training_completed",
+  "sources": {
+    "supermimic": {
+      "commit": "5fb92297ab4fe3d86629d9f0c635334791bb0d5f"
+    },
+    "mjlab": {
+      "commit": "379c55e88b1dec73f93943e524a879b2ebbf45c5"
+    },
+    "paper": "https://arxiv.org/pdf/2610.28480v3",
+    "robot_revision": "575cc6b988f976c23550e0db85aa1e5475d3652d"
+  },
+  "preservation": {
+    "previous_weights_read_only": true,
+    "old_weights_loaded": false,
+    "inherited_data_read_only": true
+  },
+  "robot": {
+    "name": "x2_ultra",
+    "policy_joint_count": 29,
+    "head": "Fixed at zero in training model",
+    "policy_joint_names_source": "assets/x2_ultra/robot.json",
+    "xml": "assets/x2_ultra/x2_29dof.xml",
+    "model_sha256": "464e1326d147220c75038a1a0485e111d1cb524716aee5576f6860c8c4642936",
+    "tracking_anchor": "pelvis",
+    "gains_offsets_scales": "Read the existing X2 asset profile; do not inherit G1 values",
+    "hardware_variant_verified": true,
+    "hardware_variant_evidence": "User confirmed X2 Ultra nameplate in the existing project"
+  },
+  "data": {
+    "raw_clips": 142220,
+    "after_name_filter": 129647,
+    "clips": 129307,
+    "total_frames": 47299870,
+    "hours": 262.77705555555553,
+    "counts": {
+      "name:50cm_box_": 3402,
+      "name:_sit_": 190,
+      "name:fence": 24,
+      "name:_box_": 126,
+      "name:cartwheel": 120,
+      "name:sitting": 3719,
+      "name:sit_": 1576,
+      "name:chair": 686,
+      "name:crutch": 930,
+      "name:jump_over_obstacle_": 136,
+      "name:stair": 70,
+      "name:table": 646,
+      "name:kozak_dance": 90,
+      "name:handstand": 162,
+      "name:jump_to_shoulder_roll": 46,
+      "name:monkey_jump": 24,
+      "name:safety_roll": 48,
+      "name:fall_from": 4,
+      "name:jump_off_50cm": 24,
+      "name:off_1m": 24,
+      "name:box_": 96,
+      "name:climb": 180,
+      "name:ladder": 48,
+      "name:on_1m": 12,
+      "name:push_obstacle": 72,
+      "name:seat": 8,
+      "name:_ride_": 30,
+      "name:walking_on_edge": 80,
+      "kept": 129307,
+      "ground_penetration": 228,
+      "elevated_support": 102,
+      "floating_feet": 10
+    },
+    "elapsed_seconds": 67.60504878871143,
+    "source": "data/packed/x2_bones_all_50hz",
+    "output": "data/packed/x2_bones_paper_50hz",
+    "paper_exact_dataset": false,
+    "x2_standing_height_band": [
+      0.45,
+      0.85
+    ],
+    "upright_z": 0.8,
+    "still_root_speed": 0.15,
+    "still_joint_rms": 0.5,
+    "name_filter_reference": "Previously retained public reproduction-derived G1 semantic exclusions mapped by date and clip stem; G1 feasibility exclusions are NOT reused."
+  },
+  "runner": {
+    "task_id": "SuperMimic-GenCoord-X2-Paper-NoPos",
+    "task_registration_status": "Actual 16-env preflight, 4096-env 501-step H32 paper smoke and checkpoint readback passed",
+    "representation": "gencoord",
+    "actor_obs": "proprio",
+    "history_length": 10,
+    "buffer_size": 1000,
+    "replay_ratio": 16,
+    "sampling_mode": "return",
+    "termination_softness": 0.05,
+    "dynamics_hidden_dims": [
+      2048,
+      2048,
+      2048
+    ],
+    "actor_hidden_dims": [
+      2048,
+      1024,
+      512,
+      256
+    ],
+    "critic_hidden_dims": [
+      256,
+      128
+    ],
+    "latent_dim": 32,
+    "latent_bc_weight": 0.1,
+    "slot_mix": {
+      "motion": 1,
+      "velocity": 0
+    },
+    "policy": {
+      "type": "actor-critic",
+      "horizon": 32,
+      "batch_size": 4096,
+      "num_batches": 1,
+      "lr": 0.0002,
+      "gamma": 0.99,
+      "lam": 0.95,
+      "beta2": 0.95,
+      "grad_clip_value": 0.1
+    },
+    "wm": {
+      "horizon": 8,
+      "supervised_transitions_in_8_state_window": 7,
+      "batch_size": 2048,
+      "num_batches": 10,
+      "lr": 0.0002,
+      "nominal_error_root_pose_pos": 0.01,
+      "nominal_error_root_pose_ori": 0.02,
+      "nominal_error_joint_pos": 0.1,
+      "nominal_error_joint_vel": 3.14
+    },
+    "max_iterations": 320000,
+    "budget_note": "Fresh full-corpus paper Table A.5 budget; not resuming single-clip weights.",
+    "seed_requested": 0,
+    "rng_setup_status": "Must explicitly set Python/NumPy/Torch/environment seed in the X2 entrypoint",
+    "save_interval": 10000,
+    "final_checkpoint_required": true,
+    "checkpoint_note": "Official loop saves periodically; X2 wrapper must also save final weights/config and real completion status, without silently resuming with reset optimizer state."
+  },
+  "environment": {
+    "num_envs": 4096,
+    "physics_dt": 0.005,
+    "decimation": 4,
+    "control_hz": 50,
+    "episode_length_s": 10,
+    "active_randomizations": [
+      "foot_friction",
+      "base_com",
+      "encoder_bias"
+    ],
+    "randomization_source": "Pinned official GenCoord/tracking cfg with X2 geom/body selection",
+    "observation_noise_half_widths": {
+      "projected_gravity": 0.05,
+      "base_ang_vel": 0.2,
+      "joint_pos": 0.01,
+      "joint_vel": 0.5,
+      "actions": 0
+    },
+    "goal_noise": "Pinned official goal group has no corruption; no invented position-noise channel",
+    "global_position_rewards": "Keep official rewards and simulated privileged state; remove position only from actor inputs, not from training physics/critic/reward",
+    "velocity_reward": "Pinned official heading-reanchored linear/angular velocity targets"
+  },
+  "input_contract": {
+    "proprio_terms": [
+      [
+        "projected_gravity",
+        3
+      ],
+      [
+        "base_ang_vel",
+        3
+      ],
+      [
+        "joint_pos_rel",
+        29
+      ],
+      [
+        "joint_vel",
+        29
+      ],
+      [
+        "last_action",
+        29
+      ]
+    ],
+    "proprio_frame_dim": 93,
+    "history_frames": 10,
+    "history_flat_dim": 930,
+    "goal_frames": 10,
+    "goal_stride": 5,
+    "goal_lookahead_seconds": 0.9,
+    "goal_joint_dim": 580,
+    "goal_relative_orientation_dim": 60,
+    "actor_goal_dim": 640,
+    "actor_world_position_channels": 0,
+    "actor_goal_layout": "10*[joint_pos29,joint_vel29] followed by 10*relative_orientation_rot6d",
+    "wm_goal_dim": 670,
+    "wm_goal_position_dim": 30,
+    "wm_full_state_dim": 71,
+    "wm_rep_state_dim": 68,
+    "wm_prediction_dim": 35,
+    "sim_context_dim_expected": 33,
+    "critic_dim_expected": 771,
+    "onnx_inputs": {
+      "obs": [
+        1,
+        1570
+      ],
+      "time_step": [
+        1,
+        1
+      ]
+    },
+    "onnx_action_output": [
+      1,
+      29
+    ],
+    "onnx_other_outputs": [
+      "joint_pos",
+      "joint_vel",
+      "body_pos_w",
+      "body_quat_w",
+      "body_lin_vel_w",
+      "body_ang_vel_w"
+    ],
+    "hardware_inputs": [
+      "joint positions/velocities",
+      "pelvis-oriented IMU angular velocity and attitude",
+      "last policy action",
+      "offline reference motion"
+    ],
+    "xyz_localization_required_by_actor": false,
+    "orientation_alignment_required": true,
+    "absolute_xy_path_tracking_guaranteed": false,
+    "actor_only_onnx_inputs": {
+      "obs": [
+        1,
+        1570
+      ]
+    },
+    "clip_onnx_inputs": {
+      "obs": [
+        1,
+        1570
+      ],
+      "time_step": [
+        1,
+        1
+      ]
+    }
+  },
+  "execution": {
+    "shutdown_after_training": true,
+    "shutdown_gate": "Full completion, final evaluation and verified LOCAL backup required before /bin/bash /usr/bin/shutdown",
+    "training_started": true,
+    "hardware_commands_enabled": false,
+    "precision": "FP32 parameters and activations, TF32 matrix multiplication, no BF16 autocast",
+    "fresh_initialization": true,
+    "num_threads": 8,
+    "started_at_utc": "2026-12-03T15:39:38.680234+00:00",
+    "finished_at_utc": "2026-12-04T08:18:48.637455+00:00"
+  },
+  "acceptance": {
+    "pretrain": [
+      "Pinned official git sources plus recorded paper patches",
+      "SHA-256 of inherited dataset",
+      "84 targeted official tests",
+      "NoPos translation/common-yaw invariance and relative-heading sensitivity",
+      "4096 environments, 501 vector-step smoke, 198 updates of each learner",
+      "Finite metric and checkpoint CPU readback checks"
+    ],
+    "posttrain": [
+      "Complete 320000 vector iterations and 127997 updates per learner",
+      "Read final checkpoints on CPU and verify finite tensors",
+      "Evaluate fixed three clips with ONNX parity",
+      "Evaluate all retained training clips once from reference starts",
+      "Independent CPU MuJoCo and ONNX rollout",
+      "Render and fully decode video",
+      "Verify archive and every member SHA-256 locally before shutdown"
+    ],
+    "physical_validation_performed_by_this_run": false,
+    "quality_note": "Report actual completion and tracking metrics; no full-dataset or real-robot success claim from smoke alone."
+  },
+  "paper_overrides": {
+    "optimizer": "Adam",
+    "cosine_decay_iterations": 250000,
+    "cosine_min_ratio": 0.03,
+    "collection_action_noise": 0.1,
+    "frames_per_reset_bin": 50,
+    "return_mix": [
+      0.5,
+      0.4,
+      0.1
+    ],
+    "return_steepness": 25,
+    "history_length": 10,
+    "total_vector_iterations": 320000,
+    "exact_paper_replication": false,
+    "differences": [
+      "X2 Ultra model and retargeting instead of G1",
+      "Paper-derived semantic exclusions differ by 20 clips from reported G1 name-filter count",
+      "X2 geometry and standing-height band in feasibility checks",
+      "Single RTX 6000D instead of paper H100"
+    ]
+  }
+}

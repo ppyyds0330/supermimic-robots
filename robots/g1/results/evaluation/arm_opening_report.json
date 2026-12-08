@@ -1,0 +1,90 @@
+{
+  "motion": "symmetric outward arm opening, hold, and return",
+  "reference_source": "locally generated arm trajectory with fixed leg and waist references",
+  "policy_checkpoint_iteration": 320000,
+  "policy_sha256": "646d377103b5238b7b6fdadfa96bc2be6eb148e0e2c1a641724df07b342e6990",
+  "scene_sha256": "fc2f444744f77bd3e1164c5d5b0e554cbf7b8306e743c65c4b1b8136f0cafb51",
+  "stage": "training-scene closed-loop simulation",
+  "mujoco_version": "4.0.1",
+  "control_hz": 50,
+  "reference_phase_times_s": {
+    "open": [
+      1.3,
+      2.6
+    ],
+    "hold": [
+      2.6,
+      4.02
+    ],
+    "return": [
+      4.02,
+      5.45
+    ]
+  },
+  "stance_parameters_rad": [
+    0.84,
+    0.09,
+    0.09,
+    0.08
+  ],
+  "opening_parameters_rad": [
+    0.02,
+    0.78,
+    0.3
+  ],
+  "closed_loop": {
+    "frames": 326,
+    "both_feet_contact_ratio": 1.0,
+    "feet_max_xy_mm": [
+      11.15,
+      10.6
+    ],
+    "feet_max_clearance_mm": [
+      0.0,
+      0.0
+    ],
+    "legs_ref_range_deg": 0.0,
+    "legs_actual_range_deg": 14.35,
+    "legs_all_frames_range_deg": 18.96,
+    "max_tilt_deg": 3.64,
+    "arm_actual_range_deg": [
+      5.5,
+      49.1,
+      22.6,
+      17.3,
+      4.7,
+      9.3,
+      11.3
+    ],
+    "hand_range_mm": [
+      86.1,
+      245.8,
+      141.7
+    ],
+    "both_feet_contact_all_frames": true,
+    "feet_xy_mm_full": [
+      15.8,
+      14.26
+    ],
+    "rest_width_m": 0.3341,
+    "held_width_m": 0.8359,
+    "arm_opening_m": 0.5018,
+    "held_wrist_heights_relative_pelvis_m": [
+      0.0543,
+      0.0928
+    ],
+    "largest_leg_joint_all_frames": "left_knee_joint"
+  },
+  "video": {
+    "frames_decoded": 163,
+    "fps": 25.0,
+    "seconds": 6.52,
+    "width": 960,
+    "height": 592
+  },
+  "files": {
+    "artifacts/g1_320000/arm_opening_reference.npz": "e3d9ef22ca8b20e3651a7889f8f6bdcf0b9d23d1a1b0f6bfa71f1fd5a9bcc3c1",
+    "results/evaluation/arm_opening_trace.npz": "a52f8266c396c0ca2b1bca0e033a5b5a594fcf992914404fa3cfd6fc23b9d59f",
+    "results/evaluation/arm_opening_simulation.mp4": "4fa1128206887f154287f41d5393e193b3371f61b1ee367e164c73c6c1401fa4"
+  }
+}

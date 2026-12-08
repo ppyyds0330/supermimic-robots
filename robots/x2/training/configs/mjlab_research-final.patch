@@ -1,0 +1,39 @@
+diff --git a/src/mjlab/tasks/tracking/mdp/commands.py b/src/mjlab/tasks/tracking/mdp/commands.py
+index ecd3549..bbc1fb5 100644
+--- a/src/mjlab/tasks/tracking/mdp/commands.py
++++ b/src/mjlab/tasks/tracking/mdp/commands.py
+@@ -210,7 +210,9 @@ class MotionCommand(CommandTerm):
+     )
+     self.body_quat_relative_w[:, :, 0] = 1.0
+ 
+-    self.bin_count = int(self.motion.time_step_total // (0.2 / env.step_dt)) + 1
++    self.frames_per_bin = max(1, round(self.motion.fps))  # One second.
++    reset_frames = self.motion.time_step_total - 1
++    self.bin_count = (reset_frames + self.frames_per_bin - 1) // self.frames_per_bin
+     self.bin_failed_count = torch.zeros(
+       self.bin_count, dtype=torch.float, device=self.device
+     )
+@@ -378,7 +380,7 @@ class MotionCommand(CommandTerm):
+     episode_failed = self._env.termination_manager.terminated[env_ids]
+     if torch.any(episode_failed):
+       current_bin_index = torch.clamp(
+-        (self.time_steps * self.bin_count) // max(self.motion.time_step_total, 1),
++        self.time_steps // self.frames_per_bin,
+         0,
+         self.bin_count - 1,
+       )
+@@ -419,11 +421,10 @@ class MotionCommand(CommandTerm):
+     sampled_bins = torch.multinomial(
+       sampling_probabilities, len(env_ids), replacement=True
+     )
+-    # Bins map to frames with int64 multiply-first math, which is exact for any
+-    # bin count. Frames stay before ``total``, the last frame.
++    # Keep the final bin short when the usable frames are not a multiple of 50.
+     total = self.motion.time_step_total - 1
+-    lo = (sampled_bins * total) // self.bin_count
+-    hi = ((sampled_bins + 1) * total) // self.bin_count
++    lo = sampled_bins * self.frames_per_bin
++    hi = (lo + self.frames_per_bin).clamp(max=total)
+     jitter = sample_uniform(0.0, 1.0, (len(env_ids),), device=self.device)
+     self.time_steps[env_ids] = lo + (jitter * (hi - lo)).long()
+ 
