@@ -1,5 +1,7 @@
 # SuperMimic Robots
 
+**简体中文** · [English](README.en.md)
+
 <table>
   <tr>
     <th align="center">灵犀 X2 Ultra · MuJoCo 仿真</th>
@@ -24,6 +26,10 @@
 两段演示均来自 X2 的早期 NoPos 单动作实验。[完整原视频](https://github.com/ppyyds0330/supermimic-robots/releases/tag/v0.1.0)
 
 本项目在**灵犀 X2 Ultra** 和**宇树 G1** 上复现 SuperMimic 全身动作跟踪。训练在可微世界模型中优化策略，再通过闭环仿真、ONNX 导出和分阶段硬件验收评估部署结果。[论文](https://arxiv.org/abs/2610.28480) · [官方实现](https://github.com/HybridRobotics/supermimic)
+
+[![GitHub 星标](https://img.shields.io/github/stars/ppyyds0330/supermimic-robots?style=flat&logo=github)](https://github.com/ppyyds0330/supermimic-robots) [![MIT 许可](https://img.shields.io/github/license/ppyyds0330/supermimic-robots?style=flat)](LICENSE)
+
+如果这份复现对你有帮助，欢迎给项目点个 Star。
 
 ## 主要结果
 
@@ -60,7 +66,9 @@ python scripts/check_project.py
 
 ```text
 supermimic-robots/
-├── README.md                       项目首页、复现入口、致谢和许可
+├── README.md                       中文项目首页
+├── README.en.md                    英文项目说明
+├── LICENSE                         项目原创代码和文档的 MIT 许可
 ├── THIRD_PARTY_NOTICES.md          来源版本记录
 ├── docs/
 │   └── media/                      首页演示预览
