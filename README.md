@@ -104,4 +104,7 @@ Training data includes Motion Data by [Bones Studio](https://bones.studio/).
 
 ## 许可
 
-第三方代码和模型遵循各自的上游许可，动作数据按对应的数据集协议使用。项目原创代码和文档的开源许可尚未声明。[SuperMimic 许可](robots/g1/licenses/SuperMimic-Apache-2.0.txt) · [X2 模型许可](robots/x2/assets/x2_ultra/LICENSE) · [BONES-SEED 许可](https://huggingface.co/datasets/bones-studio/seed/blob/main/LICENSE.md) · [LAFAN1 许可](https://github.com/ubisoft/ubisoft-laforge-animation-dataset/blob/master/license.txt)
+
+项目维护者有权授权的原创代码和文档采用 [MIT License](LICENSE)。
+第三方代码、机器人模型、SDK、动作数据、训练权重及演示视频
+遵循各自适用的许可或授权条款。
